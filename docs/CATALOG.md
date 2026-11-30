@@ -30,6 +30,11 @@ reading*. Anything not marked as Jesse's decision is a proposal.
   the code progresses between conversations, you can see that I was rarely happy with the result
   that I got from the LLMs until this year and that the vast majority was me tweaking things until
   it made me happy."
+- **Authorship is told in general terms**, not line by line. In his words: "this is going to be an
+  exercise in futility. I have an awful memory. We don't need to be that specific. We can explain
+  that stuff through generalities." The evidence for those generalities is already in the backup:
+  his pastes, the assistant rewrites he turned down, and how the code changes from one
+  conversation to the next.
 
 ## The throughline (*agent's reading*)
 
@@ -128,30 +133,28 @@ is the seed for replacing the Stackblitz iframes.
 
 ## Waiting on Jesse
 
-1. **Whose lines are whose.** In the websocket (`wws.js`, the 10-30 types) and promise-stream
-   baselines, which lines did you write, and which were earlier assistant output pasted back? The
-   same question applies to reactive, template-dsl, jsx-loader and demoz.
-2. Did the websocket chat client or the promise-stream DSD demo ever run end to end? Which version
+1. Did the websocket chat client or the promise-stream DSD demo ever run end to end? Which version
    worked?
-3. Do the 2023 async-series articles exist as prose anywhere? Only the demos and Article 1 survive.
-4. Which of jessepence.com, jesseddit.com, jessedit.tech, jovialpenguin.com and electriclarrys.com
+2. Do the 2023 async-series articles exist as prose anywhere? Only the demos and Article 1 survive.
+3. Which of jessepence.com, jesseddit.com, jessedit.tech, jovialpenguin.com and electriclarrys.com
    still resolve, and where are they hosted?
-5. Is jessquery v4 meant to ship before January?
-6. Should the jessquery-to-statedom story be "I rejected my own queue" or "two different layers"?
+4. Is jessquery v4 meant to ship before January?
+5. Should the jessquery-to-statedom story be "I rejected my own queue" or "two different layers"?
    The v4 doc leans toward the second.
-7. Which 2022 repos were tutorial copies? The READMEs don't say, and size alone doesn't settle it.
-8. Was the BSON codec meant to be the websocket's binary format? Is a follow-up chat lost?
-9. Is `@jessepence/reflect` (the reactivity-benchmark adapter, 2025-12-09) an earlier name for
+6. Which 2022 repos were tutorial copies? The READMEs don't say, and size alone doesn't settle it.
+7. Was the BSON codec meant to be the websocket's binary format? Is a follow-up chat lost?
+8. Is `@jessepence/reflect` (the reactivity-benchmark adapter, 2025-12-09) an earlier name for
    statedom?
-10. Would you rather show the dense Match/type-check code (the most clearly yours) or the
+9. Would you rather show the dense Match/type-check code (the most clearly yours) or the
     architectural streaming and websocket stories?
-11. Is `recovery/ORM/1.js` really empty, or was something lost in the copy?
-12. Should the portfolio app be a make-a driving app the way pairwork is, with its friction going
+10. Is `recovery/ORM/1.js` really empty, or was something lost in the copy?
+11. Should the portfolio app be a make-a driving app the way pairwork is, with its friction going
     back to make-a between passes?
 
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
 **About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
 surveys. The 100 timeline and archive entries still carry one template sentence per `origin`. For
-chat-era work, `origin: 'mixed'` means only that the backup can't tell Jesse's lines from the
-assistant's. Both should be corrected as he walks through them.
+chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
+assistant. It is told in general terms, never line by line. Both should be corrected as he walks
+through them.

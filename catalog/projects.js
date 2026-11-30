@@ -784,7 +784,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['reactive', 'statedom', 'make-a/state', 'make-a/view'],
-    questions: ['Which myxa versions are owner-written and which are assistant rewrites?'],
+    questions: [],
   },
   {
     id: 'react-state-management',
@@ -1087,7 +1087,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['make-a/router'],
-    questions: ['Is wowter router code owner-written or iterated with Claude?'],
+    questions: [],
   },
   {
     id: 'snippet-claude_mvc-mvvm-mvp-todo',
@@ -1236,7 +1236,7 @@ export const projects = [
     demo: 'needs-server',
     lineage: ['make-a/serialization', 'make-a/view'],
     questions: [
-      'Is settle-order streaming done, and which assistant iterations does the final code keep?',
+      'Finish settle-order streaming before showing it, or show it as it stands?',
     ],
   },
   {
@@ -1256,7 +1256,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['make-a/transport'],
-    questions: ['Is the websocket server owner-written from the RFC or assistant-assisted?'],
+    questions: [],
   },
   {
     id: 'snippet-chatgpt_constructor-defaults',
