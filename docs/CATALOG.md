@@ -1,0 +1,157 @@
+# The catalog: every project, and how to show it
+
+This page goes with `catalog/projects.js`, which has one entry per project in the staged backup
+(`~/repos/recovery/tmp/stage/backup/`). That file holds the data. This page holds the story the data
+should tell, the decisions made so far, and what is still waiting on Jesse.
+
+It was written on 2026-11-30 from three read-only surveys of the backup, one per era: 2022–23,
+2024 to January 2025, and 2025–26. Where a surveyor drew a conclusion, it is marked *agent's
+reading*. Anything not marked as Jesse's decision is a proposal.
+
+## Jesse's decisions (2026-11-30)
+
+- **Several portfolios drawn from one catalog**, one per kind of job: frontend, full-stack,
+  devtools/DX, AI tooling, backend/security. In his words: "perhaps I publish 4-5 different
+  portfolios based on what type of job I am interviewing for? I don't really care if they find the
+  other portfolios because all this stuff bleeds into each other these days. I've also been getting
+  really into backend and security stuff."
+- **Built as a make-a app, with one catalog.** This repo is the 2023 Astro site, cloned from its
+  backup bundle with its history. It gets rebuilt in make-a piece by piece, the same way the CRA
+  version was once replaced.
+- **Domains.** jessepence.com is the portfolio. jessedit.tech is everything else: blog, timeline,
+  demos. jovialpenguin fronts his personal services and the LLC, "some day in the future".
+- **What may appear publicly in some form:**
+  - invoicing, scrubbed of client data
+  - wedding, as a write-up only (no media, no guest data, no repo)
+  - the hard-drive crash and the lost chats
+  - meagan-site stays out.
+- **AI assistance** is part of the story but not on every project. In his words: "I've always pushed
+  AI assistance as far as I could because I knew where this field was heading... If you look at how
+  the code progresses between conversations, you can see that I was rarely happy with the result
+  that I got from the LLMs until this year and that the vast majority was me tweaking things until
+  it made me happy."
+
+## The throughline (*agent's reading*)
+
+Jesse asked whether jessquery fits a progression from "imperative on the client" to "declarative on
+the client" to "isomorphic, declarative code". The evidence supports the first two steps:
+jessquery's imperative chains, then myxa's rendering in 2023–24, then statedom. It does not
+support the third as a straight line. myxa was entirely client-side (an 11-line static Express
+server), and the RSC repos studied React's design rather than building his own.
+
+Three motifs fit the evidence better, and each is visible in every year:
+
+1. **Rebuild it to understand it.**
+   - The terpene reference guide went through six versions (API demo, wiki, beta, server, ref-guide
+     v3) and the e-commerce store through five (ecommerce1, ecommerce-mongo, ecommerce2,
+     deno-real-store, electric-larrys). Then rsc-from-scratch, cra-killer (one app built six ways),
+     and react-state-management (one cart built three ways, "I picked Jotai").
+   - In 2024 he cloned zod (validator), express (wowter, cookies), `ws` (websocket), jest
+     (test-framework) and concurrently.
+   - That is his stated method: "the best way for me to learn about something is to build a version
+     of it myself."
+2. **Adopt platform APIs early.** He used the Navigation API and View Transitions while they still
+   needed Chrome flags (2023), plus streaming fetch uploads, Service Worker + BroadcastChannel,
+   WAAPI, Solid's `server$`, Declarative Shadow DOM and the CSS Custom Highlight API.
+3. **Own the small-library form.** jessquery (118★), astro-docs-template, droxy, then statedom,
+   no-decoration and make-a.
+
+**jessquery** isn't only an ancestor. The repo is v3 from July 2026, and its v4 design doc calls it
+"the client-side time layer for server-rendered HTML". That makes it a different layer from
+statedom, not an earlier stage. Its real invention was the async command queue on a live DOM
+handle: `.wait()`, `.transition()` and promise arguments sequence themselves. statedom does the
+opposite, treating async as a property of state.
+
+### What came back after the crash
+
+Jesse started his current projects from scratch, without the 2024 code. Several 2024 ideas came back
+anyway:
+
+| 2024–25 (hand-crafted era) | Today |
+|---|---|
+| promise-stream: a pending promise goes over the wire as a stand-in, `{__isPromise, __id}`, and is filled in when it settles (Oct 2024) | make-a `serialization` "later parts"; make-a `view` `later()` / `toStream` |
+| websocket: RFC 6455 by hand; 30 s ping, 10 s timeout, 1 MB message limit (`wws.js:24-32`) | make-a `transport/src/websocket` with the same defaults (`transport/README.md:273`). These are common values, so **check before claiming** this was carried over rather than rediscovered. |
+| HTTP/WebSocket/SSE transport strategies (promise-stream, 2024-10-25) | make-a transport's carriers (`src/sse`, `src/websocket`) |
+| A regex-free `Lexer` and a `TextStreamParser extends TransformStream` inside the cache code (Jan 2025) | `@make-a/parser`: "Zero-dependency, zero-regex, streaming-first" |
+| wowter's regex route matching, then a regex-less trie router (snippet, Oct 2024) | make-a `router/src/radix.js` |
+| validator, switched from TypeScript to JSDoc (2024-10-07) | make-a `schema`; JSDoc with `.d.ts` files across make-a and pairwork |
+| Match / type-check (Dec 2024 – Jan 2025) | statedom `guards.js`, `match.js` |
+| test-framework over `node:test`, BrowserTestController | make-a `runner`; pairwork's `node --test` suite |
+| example/ai-plan (2026-08) | maestro, then pairwork |
+
+*Agent's reading:* this is the strongest single story for the devtools and backend portfolios. In
+about a month in 2024 he built ideas by hand, lost them in the crash, rebuilt from scratch with
+agents in 2025–26, and arrived at the same designs.
+
+## The lenses (draft picks; *agent's proposal*)
+
+| Lens | Lead with | Then |
+|---|---|---|
+| Frontend / UI | jessquery; the View Transitions + Navigation API router; statedom | rsc-from-scratch; astro-docs-template; cra-killer; react-state-management; the jessedit.tech writing; the live demos below |
+| Full-stack product | electric-larrys (Next 15, Prisma, Stripe, Puck, Playwright); invoicing (zero dependencies, tested, in real use) | wedding write-up; promise-stream; rsc-from-scratch; open-feed |
+| Devtools / framework / DX | make-a (parser, transport, serialization); the "what came back" table | no-decoration; no-build-typescript; test-framework; streaming-parser; the Match work; jessquery |
+| AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
+| Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
+
+## Cleanup before a piece is shown
+
+- **promise-stream:** start from the 2024-10-13 single-file server. Stream in the order promises
+  settle (it awaits in source order today, `server.baseline.js:68`), then add the 2024-10-25 split
+  between transport and render as a second section. The surveyor estimates about a day.
+- **websocket:**
+  - Combine `wws.js` with the 2024-10-30 JSDoc message-map types.
+  - Handle fragmentation (`fin` is parsed but unused, `:280`).
+  - Send binary frames as binary (`:442`).
+  - Fix the close reason length (`:483`) and the `this.isAlive` typo (`:258`).
+  - The backup's `repo/server.js:214` calls `DataView.setUint64`, which doesn't exist
+    (`setBigUint64` does).
+  - The write-up, "RFC 6455 by hand + JSDoc-typed message maps", is the stronger half.
+- **The BSON codec** is an assistant answer and broken (wrong double offset, wrong array encoding).
+  It belongs on the timeline only.
+- **crypto:** `VALID.ACTIONS.reduce` is called on an object.
+- **invoicing:** remove `db.json` and its backups before anything goes public.
+
+## Live demos for jessedit.tech
+
+Single-file, runnable today:
+- `css-highlight-editor`: a textarea overlay with Custom Highlight API ranges, themes and search.
+- `css-reactive`: no JavaScript at all.
+- `call-stack-demo.html`: call stack, task queue and console with step and run.
+- The 28 async-series demos (`snippets/2023/2023-09-26_chatgpt_async-js-article-demos`).
+- `poot.html`: signals in one page.
+- `progressBar.html`.
+- `demos/expandable-table-rows.html`.
+- template-dsl's `four.html` and `benchmark.html`.
+
+`demoz` (2025-08) is an early in-page runner, with client or Node execution and console capture. It
+is the seed for replacing the Stackblitz iframes.
+
+## Waiting on Jesse
+
+1. **Whose lines are whose.** In the websocket (`wws.js`, the 10-30 types) and promise-stream
+   baselines, which lines did you write, and which were earlier assistant output pasted back? The
+   same question applies to reactive, template-dsl, jsx-loader and demoz.
+2. Did the websocket chat client or the promise-stream DSD demo ever run end to end? Which version
+   worked?
+3. Do the 2023 async-series articles exist as prose anywhere? Only the demos and Article 1 survive.
+4. Which of jessepence.com, jesseddit.com, jessedit.tech, jovialpenguin.com and electriclarrys.com
+   still resolve, and where are they hosted?
+5. Is jessquery v4 meant to ship before January?
+6. Should the jessquery-to-statedom story be "I rejected my own queue" or "two different layers"?
+   The v4 doc leans toward the second.
+7. Which 2022 repos were tutorial copies? The READMEs don't say, and size alone doesn't settle it.
+8. Was the BSON codec meant to be the websocket's binary format? Is a follow-up chat lost?
+9. Is `@jessepence/reflect` (the reactivity-benchmark adapter, 2025-12-09) an earlier name for
+   statedom?
+10. Would you rather show the dense Match/type-check code (the most clearly yours) or the
+    architectural streaming and websocket stories?
+11. Is `recovery/ORM/1.js` really empty, or was something lost in the copy?
+12. Should the portfolio app be a make-a driving app the way pairwork is, with its friction going
+    back to make-a between passes?
+
+The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
+
+**About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
+surveys. The 100 timeline and archive entries still carry one template sentence per `origin`. For
+chat-era work, `origin: 'mixed'` means only that the backup can't tell Jesse's lines from the
+assistant's. Both should be corrected as he walks through them.
