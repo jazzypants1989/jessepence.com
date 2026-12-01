@@ -65,11 +65,11 @@ and fun." So the third step was attempted in 2024 as separate pieces, and built 
 Three motifs fit the evidence better, and each is visible in every year:
 
 1. **Rebuild it to understand it.**
-   - The terpene reference guide went through six versions (API demo, wiki, beta, server, ref-guide
-     v3) and the e-commerce store through five (ecommerce1, ecommerce-mongo, ecommerce2,
-     deno-real-store, electric-larrys). Then rsc-from-scratch, cra-killer (one shop routed four
-     ways, which JLarky then ran unchanged under Vite and Astro), and react-state-management (one
-     cart built three ways, "I picked Jotai").
+   - The terpene reference guide was built three times in five repos (API demo and wiki, server
+     and beta, ref-guide "Version 3.0") and the e-commerce store five times (ecommerce1,
+     ecommerce-mongo, ecommerce2, deno-real-store, electric-larrys). Then rsc-from-scratch,
+     cra-killer (one shop routed four ways, which JLarky then ran unchanged under Vite and Astro),
+     and react-state-management (one cart built three ways, "I picked Jotai").
    - In 2024 he cloned zod (validator), express (wowter, cookies), `ws` (websocket), jest
      (test-framework) and concurrently.
    - That is his stated method: "the best way for me to learn about something is to build a version
@@ -203,11 +203,53 @@ lens sittings redo the "Lead with" column on that basis.
   - **Known gaps**, on every piece, in his words: "We note all of them as we find them and fix
     them before publishing JAN 1st." So each gap found goes in this file's cleanup list, and is
     fixed before the piece is published.
-- **electric-larrys** was built in 2022 for a close friend's store, which took real orders. The
+- **electric-larrys** was built in 2022 for a close friend's store, which took real orders. It
+  began from a fresh copy of Basir's next-amazona tutorial (`df03c06`), and its write-up opens with
+  the three earlier tries: ecommerce1, ecommerce-mongo and ecommerce2 (sitting 7). The
   plan to build it in several frameworks stands, in his words at `~/repos/pairwork/prompt.md:284`:
   "six versions of this using six frameworks: NextJS, Astro, Remix, Tanstack Start, and make-a".
 
+## The 2022 timeline (settled on sitting 7)
+
+His answers are in `decisions.md`, under "Sitting 7". The cards are the agent's proposal for
+display, and he overruled none. How cards are drawn is the `app` unit's.
+
+- **On the timeline, one line each:** 100devs-calculator, codewars-demo (by its span only,
+  because `amend.js` rewrote its commit dates), todo-list-express, binary-upload-boom, quotebook
+  (credited to "a 100Devs team", naming no classmate), jessbook, react-form-fun,
+  project-manager, strapping-young-lad, fastify-prisma-api and client-side-routing (the draft of
+  the series).
+- **Cards that gather repos:**
+  - technotes with technotes-frontend.
+  - "October 2–3, choosing a framework": remix-blog, next-js-test and next-meetup, quoting their
+    three descriptions.
+  - The terpene guide: terpene-api-demo is the card, and wiki, server, beta and ref-guide are
+    archived as its versions. He would keep it brief: "I don't know if this got anywhere
+    impressive enough to merit mentioning in much detail. I had big ideas!" He also said what it
+    was for: his first big project before Electric Larry's, from the knowledge gap he saw in the
+    industry.
+- **Archive:** the other course repos, and the three store tries, which are told inside
+  electric-larrys' write-up.
+- **Found on the way:** no terpene code reached electric-larrys (`git log -S`), and the store
+  sold ordinary goods. The client-side-routing series was first committed on 2022-12-08 to 14,
+  not in 2023 as the jesseddit entry says. Check that before the 2023 sitting.
+- **What 2022 taught him** is in his words in `decisions.md`: the frameworks' similarities, and
+  how hard it was "to just pick the popular framework and not worry about the underlying
+  abstractions". He invited follow-up questions: "Feel free to ask some leading questions if you
+  think we need more details." The timeline-2023 sitting carries a few, still neutral, with real
+  alternatives.
+
 ## Cleanup before a piece is shown
+
+- **The exposed 2022 strings** (sitting 7). He checks MongoDB Atlas first, deleting any user or
+  cluster still alive. Then one session he clears:
+  - removes the Atlas string from terpene-api-demo's `server.js:6`;
+  - removes react-portfolio's phone number (`src/components/contact/Contact.jsx:45`) and its CV;
+  - rewrites them out of terpene-api-demo's, crud-example's and react-portfolio's histories,
+    and force-pushes.
+
+  The backup keeps the originals. The course's `config/.env` in quotebook and todo-mvc-auth-local
+  and jessbook's Firebase web keys stay as they are. Never open the `.env` files.
 
 - **statedom's entry throws on import.** `src/match.js:9` imports `isReactiveGetter` from
   `./state.js`, but it lives in `./guards.js`, so `import "statedom"` fails (found on sitting 4,
@@ -401,7 +443,8 @@ is the first question of the `app` unit.
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
 **About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
-surveys. The 100 timeline and archive entries still carry one template sentence per `origin`. For
+surveys, and so do the 2022 entries (sitting 7). The other 66 timeline and archive entries still
+carry one template sentence per `origin`, until their year's sitting. For
 chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
 assistant. It is told in general terms, never line by line. Both should be corrected as he walks
 through them.

@@ -490,3 +490,81 @@ He chose **As proposed, nothing struck**:
 7. crypto and cookies, rebuilt together
 8. promise-stream, part of the rebuild
 9. match and type-check, part of the rebuild
+
+## Sitting 7: the 2022 timeline (2026-12-01, `sitting-1796142374893-ce8d`)
+
+The decided rows on that page were the agent's archaeology. They covered:
+- new summaries and authorship for the 32 unreviewed 2022 repos;
+- the course names found from code;
+- the two open questions (project-manager, technotes) settled as follow-alongs;
+- the framework-week and technotes cards;
+- client-side-routing's lineage;
+- the terpene repos losing the electric-larrys lineage;
+- ecommerce2 and electric-larrys starting from next-amazona.
+
+He overruled none, and wrote a note on one (below). They are in `catalog/projects.js` and
+`CATALOG.md`, not here.
+
+### A note on 100devs-calculator (written on its row)
+
+The row said the calculator was built along with a calculator video (Web Dev Simplified's, by its
+method names) in one commit. He wrote:
+
+> Yeah, I ended up changing a decent amount between the two calculators to make it my own, but I
+> wasn't skilled enough to really have much of an idea of what I was doing lol.
+
+### What happens to the exposed strings before January?
+
+As asked: two public repos carry a MongoDB Atlas user and password, terpene-api-demo at
+`server.js:6` and crud-example in its history. react-portfolio shows his phone number and a CV.
+quotebook and todo-mvc-auth-local carry a `config/.env` that the instructor and a classmate
+committed. jessbook's history holds Firebase web keys. Every option starts with him checking
+Atlas. Options: scrub what shows today; scrub and rewrite the history; make them private; delete
+them on GitHub; only the Atlas check.
+
+He chose **Scrub, and rewrite the history**. After his Atlas check, one session removes the
+strings, the phone number and the CV, and rewrites them out of terpene-api-demo's, crud-example's
+and react-portfolio's histories, then force-pushes. The backup keeps the originals.
+
+### Which 2022 course repos move to the timeline?
+
+The list proposed codewars-demo, binary-upload-boom and quotebook. He picked those three, plus
+100devs-calculator and todo-list-express, and answered "As I picked them above". The other eight
+stay in the archive.
+
+### How should the terpene guide appear?
+
+As asked: its open question was "Is the terpene guide worth showing, or only as the root of
+electric-larrys?". Options: one card with its versions; five entries as now; one card and a
+revive candidate; told inside the store's story; archive all five.
+
+He chose **One card with its versions**, and wrote:
+
+> Yeah, I don't know if this got anywhere impressive enough to merit mentioning in much detail. I
+> had big ideas!
+
+### What was the terpene guide for?
+
+He wrote (two names withheld here, because this repo is public):
+
+> It was going to be my first big project before I got in touch with [the store's owners] and got
+> involved with Electric Larry's. At the time, I was doing a part-time job at a dispensary, and I
+> could see the huge knowledge-gap in the industry. Leon from 100Devs is big about building on what
+> you know and trying to fill unpopulated niches, and it's the only thing I could think of.
+
+### How should the three store tries before electric-larrys appear?
+
+The three are ecommerce1, ecommerce-mongo and ecommerce2. Options: one card for the three tries;
+inside electric-larrys' story; three entries as now; archive the three.
+
+He chose **Inside electric-larrys' story**: its portfolio write-up opens with the three tries,
+and they go to the archive.
+
+### What did 2022 teach you?
+
+> Dang, that's a really open-ended question! It's hard to really look inside my brain from that
+> long ago with my terrible memory. I think one big thing was how I started seeing the
+> similarities between the frameworks, but everything still seemed so mystical and foreign to me.
+> It was hard for me to just pick the popular framework and not worry about the underlying
+> abstractions. I don't know. Feel free to ask some leading questions if you think we need more
+> details.

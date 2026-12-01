@@ -29,10 +29,12 @@ export const projects = [
     name: '100devs-calculator',
     started: '2022-03',
     backupPath: 'projects/2022-03_100devs-calculator',
-    origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of a 100Devs course calculator exercise.',
-    tier: 'archive',
+    origin: 'tutorial',
+    authorship: 'Built along with a calculator video (Web Dev Simplified\'s, by its method ' +
+      'names) for the 100Devs Project001 assignment, in one commit (0a7aba2), and changed "a ' +
+      'decent amount between the two calculators to make it my own" (sitting 7).',
+    summary: 'His answer to the first 100Devs assignment, a calculator in plain JavaScript.',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
@@ -45,10 +47,11 @@ export const projects = [
     started: '2022-05',
     backupPath: 'projects/2022-05_codewars-demo',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Codewars kata practice repository.',
-    tier: 'archive',
+    authorship: 'His own solutions to Codewars\' kata, with his notes and amend.js, a script ' +
+      'that sets commit dates by hand (89636bb).',
+    summary: '222 Codewars kata solutions with his notes, 2022 to 2024. Shown by its span only, ' +
+      'since its commit dates were set by hand.',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'none',
@@ -61,9 +64,8 @@ export const projects = [
     started: '2022-05',
     backupPath: 'projects/2022-05_jazzypants1989',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'GitHub profile configuration repository.',
+    authorship: 'His own text, on a profile-README generator\'s layout.',
+    summary: 'His GitHub profile README, edited 2022 to 2023.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -77,9 +79,10 @@ export const projects = [
     started: '2022-06',
     backupPath: 'projects/2022-06_crud-example',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Early CRUD learning exercise.',
+    authorship: 'A follow-along, likely the Star Wars quotes CRUD tutorial by its database ' +
+      'names; the commits and their messages are his.',
+    summary: 'His first Express and MongoDB CRUD app: "I am learning so much!" Its history holds ' +
+      'an Atlas password, to be rewritten out (sitting 7).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -93,15 +96,19 @@ export const projects = [
     started: '2022-06',
     backupPath: 'projects/2022-06_terpene-api-demo',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'First experiment with public APIs for the cannabis terpene reference guide.',
+    authorship: 'His alone (22 commits), as is terpene-wiki. The later versions lean on a course ' +
+      'template (terpene-server), create-react-app with a tutorial\'s auth hooks (terpene-beta), ' +
+      'and the next-auth and with-mongodb-mongoose examples (terpene-ref-guide).',
+    summary: 'The Cannabis Terpene Reference Guide, one card for its five repos, June to October ' +
+      '2022: his first big project, before Electric Larry\'s, meant to fill the knowledge gap he ' +
+      'saw in the cannabis industry (sitting 7). Told briefly, in his words: "I don\'t know if ' +
+      'this got anywhere impressive enough to merit mentioning in much detail. I had big ideas!"',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['terpene-beta'],
-    questions: ['Is the terpene guide worth showing, or only as the root of electric-larrys?'],
+    lineage: [],
+    questions: [],
   },
   {
     id: 'terpene-wiki',
@@ -109,14 +116,14 @@ export const projects = [
     started: '2022-06',
     backupPath: 'projects/2022-06_terpene-wiki',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Growing API-backed terpene wiki.',
-    tier: 'timeline',
+    authorship: 'His own plain-JavaScript page for the API.',
+    summary: 'A plain HTML page that looks a terpene up from the API. A version on the terpene ' +
+      'card (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['terpene-beta'],
+    lineage: ['terpene-api-demo'],
     questions: [],
   },
   {
@@ -125,9 +132,9 @@ export const projects = [
     started: '2022-07',
     backupPath: 'projects/2022-07_FullStackJS-demo',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Node demo built while learning full-stack JavaScript.',
+    authorship: 'A follow-along, likely the Full Stack Open phonebook exercise by its data; the ' +
+      'commits are his.',
+    summary: 'A small Express phonebook API, built in one day while learning Node.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -141,9 +148,10 @@ export const projects = [
     started: '2022-07',
     backupPath: 'projects/2022-07_todo-list-express',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of the 100Devs Express to-do list.',
-    tier: 'archive',
+    authorship: 'Leon Noel\'s 100Devs starter. His two commits (4370ebd, 995d128) comment every ' +
+      'line, the course\'s explain-the-code homework.',
+    summary: 'The 100Devs Express to-do app, with his comment on every line explaining it.',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -156,9 +164,9 @@ export const projects = [
     started: '2022-08',
     backupPath: 'projects/2022-08_fcc-react',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'freeCodeCamp React course exercises.',
+    authorship: 'A follow-along of an animated React portfolio video (its name says ' +
+      'freeCodeCamp); the personal text and links are his.',
+    summary: 'A React portfolio built along with a video, partly personalised.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -172,9 +180,9 @@ export const projects = [
     started: '2022-08',
     backupPath: 'projects/2022-08_first-react-project',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'First React project, built while learning the framework.',
+    authorship: 'A beginner to-do tutorial, typed along; the commits and their messages are his.',
+    summary: 'His first React app, a to-do list that saves to local storage: "New TECH, here we ' +
+      'GO!"',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -188,9 +196,9 @@ export const projects = [
     started: '2022-08',
     backupPath: 'projects/2022-08_react-portfolio',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'First React portfolio site, superseded by jessepence.com.',
+    authorship: 'Built from a portfolio template video; the personal content is his.',
+    summary: 'His first React portfolio site, replaced by jessepence.com. Its phone number and ' +
+      'CV are to be scrubbed from it and its history (sitting 7).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -204,8 +212,8 @@ export const projects = [
     started: '2022-08',
     backupPath: 'projects/2022-08_todo-mvc-auth-local',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of the 100Devs to-do app with local auth.',
+    authorship: 'The 100Devs starter, by the instructor and classmates. No commits of his.',
+    summary: 'The 100Devs to-do starter with local login, forked as quotebook\'s base.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -219,9 +227,9 @@ export const projects = [
     started: '2022-08',
     backupPath: 'projects/2022-08_traversy-demo',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'OAuth follow-along from a Traversy Media tutorial.',
+    authorship: 'A follow-along of a Traversy Media video ("changed to async from traversy", ' +
+      'routes/auth.js:26), with the callbacks changed to async as he typed.',
+    summary: 'A Google OAuth stories app, built along with a Traversy Media video.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -235,9 +243,12 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_binary-upload-boom',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of the 100Devs social network starter.',
-    tier: 'archive',
+    authorship: 'Leon Noel\'s 100Devs social-network starter. His four commits (02625c9 to ' +
+      '968fbe5) add threaded, votable comments, one of them after "mayanwolfe way", a ' +
+      'classmate\'s approach.',
+    summary: 'The 100Devs social network, where he added threaded, votable comments: "recursive ' +
+      'comments are EXTREMELY HARD on mongodb".',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -250,10 +261,11 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_ecommerce1',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'First design of the Electric Larry\'s store, which the owner meant to delete.',
-    tier: 'timeline',
+    authorship: 'His React front end with joke products, laid out like a common shop-clone ' +
+      'tutorial (unverified).',
+    summary: 'The first try at the store: "Old design of Electric Larry\'s... I should probably ' +
+      'delete this." Told inside electric-larrys\' write-up (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -266,15 +278,16 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_project-manager',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'GraphQL experiment, a project manager app.',
+    authorship: 'A GraphQL follow-along, by its sample data Traversy\'s crash course; the ' +
+      'commits are his.',
+    summary: 'A client and project tracker on Express, MongoDB and Apollo: "Experimenting with ' +
+      'GraphQL".',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Was project-manager a Traversy GraphQL follow-along?'],
+    questions: [],
   },
   {
     id: 'quotebook',
@@ -282,9 +295,12 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_quotebook',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of a quotes app exercise.',
-    tier: 'archive',
+    authorship: 'A 100Devs team project on the course\'s starter. The quote logic is mostly ' +
+      'classmates\'; 13 of the 17 commits to its stylesheet are his. Credited to "a 100Devs ' +
+      'team", naming no classmate.',
+    summary: 'A quote-storage app built by a small 100Devs team, with most of its styling and ' +
+      'mobile layout his.',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -297,15 +313,15 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_technotes',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Full-stack MERN notes app with JWT authentication.',
+    authorship: 'A MERN follow-along, by its files Dave Gray\'s techNotes course.',
+    summary: 'A MERN notes app with JWT login and roles. One card with technotes-frontend ' +
+      '(sitting 7).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['technotes-frontend'],
-    questions: ['Is technotes a course follow-along or an original design?'],
+    questions: [],
   },
   {
     id: 'technotes-frontend',
@@ -313,9 +329,9 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_technotes-frontend',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'React front end for the technotes MERN app.',
+    authorship: 'A follow-along, by its files Dave Gray\'s techNotes course.',
+    summary: 'The React and RTK Query front end for technotes. Its README: "RTK Query is weird, ' +
+      'and I don\'t think I actually like using it."',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -330,14 +346,15 @@ export const projects = [
     backupPath: 'projects/2022-09_terpene-beta',
     stars: 1,
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Trial of a different structure for the Cannabis Terpene Reference Guide.',
-    tier: 'timeline',
+    authorship: 'His create-react-app project, with a tutorial\'s auth hooks; its only terpene ' +
+      'content is the title.',
+    summary: 'A React and Redux front end for terpene-server, mostly login and roles. A version ' +
+      'on the terpene card (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['electric-larrys'],
+    lineage: ['terpene-api-demo'],
     questions: [],
   },
   {
@@ -346,14 +363,15 @@ export const projects = [
     started: '2022-09',
     backupPath: 'projects/2022-09_terpene-server',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Back-end server for the terpene reference guide.',
-    tier: 'timeline',
+    authorship: 'His, on the 100Devs auth template: middleware/auth.js and multer.js are ' +
+      'binary-upload-boom\'s.',
+    summary: 'A Mongoose and Passport server for the guide, every list its own collection. A ' +
+      'version on the terpene card (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['electric-larrys'],
+    lineage: ['terpene-api-demo'],
     questions: [],
   },
   {
@@ -362,10 +380,10 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_ecommerce-mongo',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Node REST API for an e-commerce app on MongoDB.',
-    tier: 'timeline',
+    authorship: 'His Express API, with JWT and Square, on the structure of the technotes course.',
+    summary: 'A REST API for the store, with no front end: "gonna delete this probably". Told ' +
+      'inside electric-larrys\' write-up (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -378,10 +396,11 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_ecommerce2',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Second e-commerce attempt, described by the owner as whoopsie doodles.',
-    tier: 'timeline',
+    authorship: 'Started from Basir\'s next-amazona tutorial in one commit (d8e9a78), then ' +
+      'reworked by him over five days.',
+    summary: 'The second try, in Next.js: "Whoopsie doodles...". Told inside electric-larrys\' ' +
+      'write-up (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -395,14 +414,16 @@ export const projects = [
     backupPath: 'projects/2022-10_electric-larrys',
     liveRepo: '~/repos/electric-larrys',
     origin: 'original',
-    authorship: 'Started by hand in 2022 for a close friend\'s store, which took real orders ' +
-      '(149 commits to 2023-04, no trailers). The 2026 rework (Next 16.3 preview, Prisma 7, ' +
-      'Stripe, Puck, Playwright, 128 commits, 125 with Claude trailers, a phased roadmap with ' +
-      '15 ADRs) is agent-built to his design, and not yet pushed.',
+    authorship: 'Begun on 2022-10-12 from a fresh copy of Basir\'s next-amazona tutorial ' +
+      '(df03c06), then built by hand for a close friend\'s store, which took real orders (149 ' +
+      'commits to 2023-04, no trailers). The 2026 rework (Next 16.3 preview, Prisma 7, Stripe, ' +
+      'Puck, Playwright, 128 commits, 125 with Claude trailers, a phased roadmap with 15 ADRs) ' +
+      'is agent-built to his design, and not yet pushed.',
     summary: 'Multi-tenant self-hosted storefront grown from a friend\'s since-closed shop: one ' +
       'deploy serves many stores, pages composed in Puck, payments through Stripe, manual or ' +
       'Adyen, tenants isolated by Postgres RLS. To be built in several frameworks as a ' +
-      'comparison (pairwork/prompt.md:284).',
+      'comparison (pairwork/prompt.md:284). Its write-up opens with the three earlier tries, ' +
+      'ecommerce1, ecommerce-mongo and ecommerce2 (sitting 7).',
     tier: 'portfolio',
     lenses: ['fullstack'],
     privacy: 'public',
@@ -416,9 +437,10 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_jessbook',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Social media guestbook built to play with Firebase.',
+    authorship: 'main follows Fireship\'s Next.js and Firebase app (README: "Fireship sucks, ' +
+      'dude."); branch better is a rewrite in React and TypeScript with no course found under ' +
+      'it.',
+    summary: 'A guestbook to learn Firebase, built twice in four days.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -432,9 +454,10 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_next-js-test',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'First Next.js app, written while learning the framework.',
+    authorship: 'A Next.js crash course, probably Traversy\'s, typed along; the jokes and the ' +
+      '2023 next-auth additions (6448cd3) are his.',
+    summary: 'His first Next.js app, a news site: "My first Next.Js App (I already love it.)" ' +
+      'Part of the October 2–3 framework card (sitting 7).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -448,9 +471,9 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_next-meetup',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Next.js meetup tutorial project.',
+    authorship: 'Academind\'s meetups app by its code, typed along in one day.',
+    summary: 'One more Next.js tutorial, the next day: "Okay, I picked Next.Js." Part of the ' +
+      'October 2–3 framework card (sitting 7).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -463,10 +486,11 @@ export const projects = [
     name: 'react-form-fun',
     started: '2022-10',
     backupPath: 'projects/2022-10_react-form-fun',
-    origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Pre-built multi-step React form component experiment.',
+    origin: 'tutorial',
+    authorship: 'By its names, Web Dev Simplified\'s multi-step form video. dcfd272 makes it ' +
+      '"slightly more accessible"; the form-generator library was his idea, and was dropped.',
+    summary: 'A multi-step React form in TypeScript, meant to grow into a form-generator ' +
+      'library.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -480,9 +504,9 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_remix-blog',
     origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
-    summary: 'Remix blog tutorial project, one of several framework trials.',
+    authorship: 'A Remix crash course, probably Traversy\'s, typed along and left unfinished.',
+    summary: 'A Remix blog with Prisma and login: "Okay, but I have to try Remix too... Last ' +
+      'Framework, I swear!!" Part of the October 2–3 framework card (sitting 7).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -496,9 +520,10 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_strapping-young-lad',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Strapi headless CMS trial.',
+    authorship: 'His, from a starter (sitting 1). His later commit 23000d4 adds Auth0 login and ' +
+      'Stripe checkout.',
+    summary: 'A Next.js 13 shop on a Strapi backend, with Stripe and Auth0: "It\'s pretty ' +
+      'powerful, but also a bit unwieldy."',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -512,14 +537,15 @@ export const projects = [
     started: '2022-10',
     backupPath: 'projects/2022-10_terpene-ref-guide',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Version 3.0 of the Cannabis Terpene Reference Guide.',
-    tier: 'timeline',
+    authorship: 'The next-auth example and, by its leftovers, Next.js\'s with-mongodb-mongoose ' +
+      'example (Pet renamed to Post), wired together by him in one day.',
+    summary: 'The guide\'s last version ("Version 3.0"), one Next.js app. A version on the ' +
+      'terpene card (sitting 7).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['electric-larrys'],
+    lineage: ['terpene-api-demo'],
     questions: [],
   },
   {
@@ -528,14 +554,14 @@ export const projects = [
     started: '2022-11',
     backupPath: 'projects/2022-11_client-side-routing',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Client-side routing demonstrated in a two-file setup.',
+    authorship: 'His own; no course or starter found.',
+    summary: 'His own router and shop in one HTML file and a 12-line Express server: the working ' +
+      'draft of the 15-post client-side-routing series, begun a week later.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['wowter'],
+    lineage: ['jesseddit'],
     questions: [],
   },
   {
@@ -562,9 +588,10 @@ export const projects = [
     started: '2022-11',
     backupPath: 'projects/2022-11_fastify-prisma-api',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'API built with Fastify, Prisma and PostgreSQL.',
+    authorship: 'His, from a starter (sitting 1). d4b6bd9 moves hashing to bcryptjs and adds ' +
+      'graceful shutdowns.',
+    summary: 'A typed REST API with Fastify, Prisma, PostgreSQL, zod validation, JWT login and ' +
+      'Swagger docs.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
