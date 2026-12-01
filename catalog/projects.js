@@ -1811,9 +1811,10 @@ export const projects = [
       'his, little of the code is hand-typed.',
     summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments. ' +
       'Devtools tells its parser: zero regex, grammars compiled to JavaScript, and LSP servers ' +
-      'to come, with optimization as the bundler\'s equivalent (sitting 4).',
+      'to come, with optimization as the bundler\'s equivalent (sitting 4). AI tells all of ' +
+      'its agent side: agent, harness, eval, devloop and sandbox, being built now (sitting 5).',
     tier: 'portfolio',
-    lenses: ['devtools', 'fullstack', 'frontend'],
+    lenses: ['devtools', 'fullstack', 'frontend', 'ai'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
@@ -2094,16 +2095,22 @@ export const projects = [
     backupPath: 'projects/2026-07_local-models',
     liveRepo: '~/repos/local-models',
     origin: 'mixed',
-    authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
-      'architecture and the decisions recorded in the repo; the design and the process are ' +
-      'his, little of the code is hand-typed.',
-    summary: 'Experiments running models locally.',
+    authorship: 'Built with agents (509 of 529 commits carry Claude trailers) to his questions, ' +
+      'seats and stances, kept in a hash-chained ledger of 129 owner decisions. In his words the ' +
+      'agents "repeatedly bulldozed me with huge diffs and little explanation" ' +
+      '(pairwork/prompt.md:132).',
+    summary: 'A measured study of what a fanless 24 GB MacBook Air M3 can serve with llama.cpp: ' +
+      'autocomplete (Qwen2.5-Coder-3B) beside a delegation model (Mellum2-12B-A2.5B), with its ' +
+      'own eval harness and a ledger of 129 owner decisions. Mixture-of-experts models won on ' +
+      'this hardware. Shown as the instrument and how it led to make-a\'s eval, not its findings ' +
+      '(sitting 5). Paused: the eval work moves into make-a, and local-models turns to agentic ' +
+      'education.',
     tier: 'portfolio',
     lenses: ['ai'],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
-    questions: ['What did local-models conclude, and on what hardware?'],
+    lineage: ['make-a'],
+    questions: [],
   },
   {
     id: 'example',
@@ -2113,7 +2120,9 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
       'recorded in the backup.',
-    summary: 'AI-plan prototype of pairwork.',
+    summary: 'AI-plan prototype of pairwork: the ai-plan folders of code (2026-08-27, by the ' +
+      'backup), before the five plans and syntheses in make-a/docs/research/agents/ai-plan ' +
+      '(2026-09-11 to 09-13, by file times).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -2128,16 +2137,18 @@ export const projects = [
     backupPath: 'projects/2026-09_chronicle',
     liveRepo: '~/repos/chronicle',
     origin: 'mixed',
-    authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
-      'architecture and the decisions recorded in the repo; the design and the process are ' +
-      'his, little of the code is hand-typed.',
-    summary: 'Chronicle project for recording agent work.',
+    authorship: 'Four agents\' plans, merged under his 12 answers of 2026-09-16 (PLAN.md:21-36); ' +
+      'all code by agents in parallel lanes. 61 of 62 commits carry Claude trailers. The one ' +
+      'without is the first, a bulk import, so the earlier Claude-only indexer is not in git.',
+    summary: 'Reads the session stores of five coding-agent harnesses into one ledger, and hands ' +
+      'the next agent, in any harness, an evidence-linked \'where we left off\'. Used a few ' +
+      'times, then paused until its link with pairwork is settled (sitting 5).',
     tier: 'portfolio',
     lenses: ['ai'],
     privacy: 'public',
     demo: 'none',
     lineage: [],
-    questions: ['What is chronicle in one sentence?'],
+    questions: [],
   },
   {
     id: 'leetcode',
@@ -2146,16 +2157,19 @@ export const projects = [
     backupPath: 'projects/2026-09_leetcode',
     liveRepo: '~/repos/leetcode',
     origin: 'mixed',
-    authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
-      'architecture and the decisions recorded in the repo; the design and the process are ' +
-      'his, little of the code is hand-typed.',
-    summary: 'LeetCode practice with AI.',
-    tier: 'portfolio',
-    lenses: ['ai'],
-    privacy: 'public',
+    authorship: 'The coach (rules, protocol, skills, tooling, curriculum) was built with agents ' +
+      'to his brief. Its first rule is that he writes the solutions. The one C file was ' +
+      'committed with the agent\'s scaffolding (fff086c), so git alone does not say who typed it.',
+    summary: 'Interview practice with Claude as a Socratic coach that may not write the ' +
+      'solutions: each problem is planned, then solved in C, Rust and JS, and a hook hides each ' +
+      'problem\'s LeetCode name until the retro. Not shown or discussed anywhere until it is ' +
+      'part of the study app in pairwork/prompt.md:285 (sitting 5).',
+    tier: 'archive',
+    lenses: [],
+    privacy: 'private',
     demo: 'none',
     lineage: [],
-    questions: ['What is the AI angle of leetcode?'],
+    questions: [],
   },
   {
     id: 'maestro',
@@ -2164,11 +2178,15 @@ export const projects = [
     backupPath: 'projects/2026-09_maestro',
     liveRepo: '~/repos/pairwork',
     origin: 'mixed',
-    authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
-      'architecture and the decisions recorded in the repo; the design and the process are ' +
-      'his, little of the code is hand-typed.',
-    summary: 'Agent orchestration, now named Pairwork: parallel worktrees, mechanical and ' +
-      'adversarial verification, a claims ratchet, mock-first spend caps, a web UI.',
+    authorship: 'Built with agents to his briefs and decisions, kept in his words. 1,148 of ' +
+      '1,210 commits carry Claude trailers; other model families worked as routed workers, ' +
+      'readers and experiment builders, and committed nothing under their names. He chose the ' +
+      'name pairwork on 2026-11-07.',
+    summary: 'Agent orchestration, now named Pairwork: an experiment in human-in-the-loop work ' +
+      'and verification, so that a human stays involved and can trust an agent\'s output ' +
+      '(sitting 5). Parallel worktrees, mechanical and adversarial verification, a claims ' +
+      'ratchet, a $0 mock run before any paid run, held to the owner\'s budget, sittings, a web ' +
+      'UI.',
     tier: 'portfolio',
     lenses: ['ai', 'devtools'],
     privacy: 'public',

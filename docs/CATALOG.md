@@ -110,7 +110,7 @@ anyway:
 | validator, switched from TypeScript to JSDoc (2024-10-07) | make-a `schema`; JSDoc with `.d.ts` files across make-a and pairwork |
 | Match / type-check (Dec 2024 – Jan 2025) | The same habit (JSDoc-typed guards in plain JS) in statedom's `guards.js`. No shared names or API. |
 | test-framework over `node:test`, BrowserTestController | The same goal in make-a's `runner` (Chrome over CDP) and `@make-a/test` (runs `node --test`, reads TAP). No shared names or API. |
-| example/ai-plan (2026-08) | maestro, then pairwork |
+| ai-plan: code in `~/repos/example` (2026-08-27, by the backup), then five plans and three syntheses in make-a's `docs/research/agents/ai-plan` (2026-09-11 to 09-13, by file times) | maestro (first commit 2026-09-13), renamed pairwork on 2026-11-07; make-a's agent modules, which pairwork is to move onto |
 
 *Agent's reading:* this is the strongest single story for the devtools and backend portfolios. In
 about a month in 2024 he built ideas by hand, lost them in the crash, rebuilt from scratch with
@@ -126,7 +126,7 @@ habit only. Tell it as echoes, with the parser as the one thread the files show.
 | Frontend / UI | statedom; make-a, through view | jessquery; the jessedit.tech writing; rsc-from-scratch; astro-docs-template; the live demos below |
 | Full-stack product | make-a: app's actions and refusals first, then the streaming story; electric-larrys (multi-tenant, Stripe, RLS) | wedding write-up and repo; invoicing; open-feed; promise-stream (finished); rsc-from-scratch; jessedit.tech's login and comments |
 | Devtools / framework / DX | make-a, told from the parser | no-decoration; no-build-typescript; the 2024–25 framework pieces, rebuilt (match, type-check, test-framework, streaming-parser); pairwork; statedom; jessquery; websocket; promise-stream |
-| AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
+| AI tooling / agentic | pairwork: human-in-the-loop work and verification (settled on sitting 5) | make-a's agent side; chronicle; local-models, as the instrument that led to make-a's eval |
 | Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
 
 Jesse on what leads (`decisions.md`, Q9): split by lens, but "None of this stuff should "lead"
@@ -154,6 +154,24 @@ lens sittings redo the "Lead with" column on that basis.
   promise-stream. make-a is told from the parser, in his words: "We're going to be building LSP
   servers with the parser and the optimization module will be doing the equivalent of a
   bundler." no-build-typescript and no-decoration stay two pieces.
+- **AI: settled on sitting 5.** He kept the order and struck leetcode: pairwork, make-a,
+  chronicle, local-models. Each is told as follows.
+  - **pairwork**, in his words: "pairwork is all about experimenting with HITL and verification--
+    how to best achieve human-agent cooperation to maximize the contribution of each. The human
+    needs to feel involved and like they can trust the agent's output." It opens on his ai-plan
+    brief, quoted as it is ("I ended up using my entire $200 plan in three days"). Spend caps
+    are not his design. His budget is, and the $0 mock run is still on by default.
+  - **make-a**: "All of them. We're finishing building them now", so agent, harness, eval,
+    devloop and sandbox. Only devloop was built on 2026-12-01. The rest were contracts agreed
+    on 2026-11-30.
+  - **chronicle**: the read side first. He used it a few times, and it is paused "until I have
+    that hammered out" with pairwork.
+  - **local-models**: "Don't focus on the findings too much, just the instrument and how it led
+    to the make-a stuff." It is paused while make-a rebuilds the website. Its eval work moves
+    into make-a, and local-models turns to agentic education (`pairwork/prompt.md:266`,
+    `:285`).
+  - **leetcode** is not shown or discussed anywhere, timeline included, until it is part of
+    the study app in `pairwork/prompt.md:285` (his words, `decisions.md`, sitting 5).
 - **The 2024–25 framework pieces.** Match, type-check, test-framework, the websocket and
   promise-stream were meant as parts of one framework grown from myxa (his words, under the
   throughline). He wants them "rebuilt and working together to some degree, but up to you how it
@@ -185,6 +203,15 @@ lens sittings redo the "Lead with" column on that basis.
 - **The chat-era folders:** every `NOTES.md` carries a private chat link, which comes out of any
   public copy. test-framework's `docs/` and the node-test-guide files reproduce Node's
   documentation, so leave them out.
+- **The AI lens, before any of it is public:**
+  - local-models: the hard-coded home paths (`scripts/next_edit.js:15`,
+    `scripts/fim_quality.js:14`), the ledger's transcript paths, and the mined eval tasks
+    (`evals/tasks-v2/workload/`), which hold wedding and electric-larrys code.
+  - chronicle: `tmp/`, built from real harness stores, and the `.maestro` handoff doc.
+  - pairwork: `research/clones` and `research/misses.jsonl`. His typed outbursts in its
+    histories are not quoted without asking.
+  - leetcode stays private (above). If it is ever published, its encoded mapping is the answer
+    key, so it stays out.
 - **make-a, before it is public:**
   - two parser `timed-check.js` files hold a local path;
   - `modules/router/src/validators copy.js` is a stray file;

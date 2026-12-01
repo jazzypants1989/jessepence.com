@@ -309,3 +309,94 @@ no strikes** (2026-12-01):
 7. jessquery
 8. websocket
 9. promise-stream
+
+## Sitting 5: the AI-tooling lens (2026-12-01, `sitting-1796137193318-3a74`)
+
+The decided rows on that page were the agent's archaeology, and he overruled none of them. They
+covered new summaries for pairwork, local-models and leetcode, chronicle's authorship, leetcode's
+authorship, and a cleanup list. They are in `catalog/projects.js` and `CATALOG.md`, not here. One
+row, which dated ai-plan to September only, was found wrong after the sitting (the backup's
+`2026-08_example` is the August half) and was not applied.
+
+### Which side of pairwork does the AI lens lead with?
+
+Options: verification (the claims ratchet and the gates); the origin (one plan burned, five
+plans, one tool); the human's place (sittings and the owner's words); measuring its own tooling;
+another lead, or an order of these.
+
+He chose none and wrote:
+
+> We're not where I want to be, but pairwork is all about experimenting with HITL and
+> verification-- how to best achieve human-agent cooperation to maximize the contribution of each.
+> The human needs to feel involved and like they can trust the agent's output.
+
+### May the pairwork write-up quote the opening of the ai-plan brief?
+
+As asked: the brief opens "I have grown tired of being dependent on Anthropic for my agentic
+workflows. I ended up using my entire $200 plan in three days..."
+(`make-a/docs/research/agents/ai-plan/INITIAL-PROMPT.md:1`). Options: quote it as it is; tell it
+without the quote; leave the origin out.
+
+He chose **Quote it as it is**.
+
+### Which side of make-a goes on the AI lens?
+
+Options: the agent modules (agent, harness, eval), as they are built; devloop; sandbox; none,
+pairwork carries make-a here; devloop now and the agent modules when built; another side.
+
+He chose none and wrote:
+
+> All of them. We're finishing building them now.
+
+### How does local-models appear on the AI lens?
+
+Options: a findings write-up; the instrument; inside the make-a story; timeline only; another
+way.
+
+He chose none and wrote:
+
+> Don't focus on the findings too much, just the instrument and how it led to the make-a stuff.
+
+### Where does local-models stand: finished, paused, or carried on somewhere else?
+
+He wrote:
+
+> Paused while we work on make-a so we can rebuild the website using it. The eval stuff will be
+> in make-a, and local-models will just become focused on education and such. I think I explain
+> my thinking in the pairwork/prompt.md
+
+The passages he means are `~/repos/pairwork/prompt.md:128-132` (local-models) and `:266`, `:285`
+(the eval work moving into make-a; local-models focused on agentic education).
+
+### Which sentence is chronicle's, for the catalog and the lens?
+
+Options: the README's ("A harness-neutral continuity ledger for AI coding sessions."); the read
+side first; his own sentence.
+
+He chose **The read side first**: "Reads the session stores of five coding-agent harnesses into
+one ledger, and hands the next agent, in any harness, an evidence-linked 'where we left off'."
+
+### Does chronicle run on your machine today?
+
+He wrote:
+
+> I've used it a few times, but I decided that I needed to be more intentional about how it would
+> interact with pairwork, so it's paused until I have that hammered out
+
+### How does leetcode appear, while it has one problem under way?
+
+Options: the coach's design, now; after some problems are done; timeline only; another way.
+
+He chose none and wrote:
+
+> We don't discuss it at all until it's built into the full study app mentioned in prompt.md
+
+The study app is in `~/repos/pairwork/prompt.md:285`. He also struck leetcode from the lens.
+
+### The order of the AI lens
+
+He moved no rows and struck leetcode, and chose **As I moved and struck it above**:
+1. pairwork
+2. make-a, its AI side
+3. chronicle
+4. local-models
