@@ -55,6 +55,13 @@ jessquery's imperative chains, then myxa's rendering in 2023–24, then statedom
 support the third as a straight line. myxa was entirely client-side (an 11-line static Express
 server), and the RSC repos studied React's design rather than building his own.
 
+The third step was the plan, though. In his words on sitting 4 (`decisions.md`), Match,
+type-check, test-framework, the websocket and promise-stream "was all intended to work together.
+Basically, between this stuff, the websocket stuff, and the promise stream stuff, I was trying
+to think of how to evolve myxa into a type-safe, full stack framework-- sorta the early version
+of what become make-a. I was trying to figure out how to do something like RSCs but more flexible
+and fun." So the third step was attempted in 2024 as separate pieces, and built only as make-a.
+
 Three motifs fit the evidence better, and each is visible in every year:
 
 1. **Rebuild it to understand it.**
@@ -95,19 +102,22 @@ anyway:
 
 | 2024–25 (hand-crafted era) | Today |
 |---|---|
-| promise-stream: a pending promise goes over the wire as a stand-in, `{__isPromise, __id}`, and is filled in when it settles (Oct 2024) | make-a `serialization` "later parts"; make-a `view` `later()` / `toStream` |
-| websocket: RFC 6455 by hand; 30 s ping, 10 s timeout, 1 MB message limit (`wws.js:24-32`) | make-a `transport/src/websocket` with the same defaults (`transport/README.md:273`). These are common values, so **check before claiming** this was carried over rather than rediscovered. |
-| HTTP/WebSocket/SSE transport strategies (promise-stream, 2024-10-25) | make-a transport's carriers (`src/sse`, `src/websocket`) |
-| A regex-free `Lexer` and a `TextStreamParser extends TransformStream` inside the cache code (Jan 2025) | `@make-a/parser`: "Zero-dependency, zero-regex, streaming-first" |
+| promise-stream: a pending promise goes over the wire as a stand-in, `{__isPromise, __id}`, and is filled in when it settles (Oct 2024) | The same idea in a new format: make-a `serialization` writes `{"$later": n}`, then a `{"$settled": n}` line as each settles (`modules/serialization/README.md:203-209`); `view`'s `later()` / `toStream` |
+| websocket: RFC 6455 by hand; 30 s ping, 10 s timeout, 1 MB message limit (`wws.js:24-32`) | **The same defaults reappear** in transport's server (`src/server/frames.js:19-20`, `upgrade.js:13`). These are common values, nothing in make-a cites the 2024 code, and its comments cite a "WebSocket synthesis" of 2025-12-17 (`src/websocket/heartbeat.js:20-23`). So do not say "carried over". |
+| HTTP/WebSocket/SSE transport strategies (promise-stream, 2024-10-25) | Transport's carriers: `pair`, `spawn`/`stdio`, `events` (SSE), `lines`, `socket` (WebSocket). HTTP is the server and `call`, not a carrier. `src/sse`, `src/websocket` are the earlier code. |
+| A regex-free `Lexer` and Match (Jan 2025), pasted into the 2025-12-23 streaming-parser chat | `@make-a/parser`, begun the next day (`818e2031`, 2025-12-24). Its classic layer keeps `Stream.from`, `Rule.create`, `Lexer.create`, `oneOrMore`; the stream class is `TransformParser`. **The one carryover the files prove.** |
 | wowter's regex route matching, then a regex-less trie router (snippet, Oct 2024) | make-a `router/src/radix.js` |
 | validator, switched from TypeScript to JSDoc (2024-10-07) | make-a `schema`; JSDoc with `.d.ts` files across make-a and pairwork |
-| Match / type-check (Dec 2024 – Jan 2025) | statedom `guards.js`, `match.js` |
-| test-framework over `node:test`, BrowserTestController | make-a `runner`; pairwork's `node --test` suite |
+| Match / type-check (Dec 2024 – Jan 2025) | The same habit (JSDoc-typed guards in plain JS) in statedom's `guards.js`. No shared names or API. |
+| test-framework over `node:test`, BrowserTestController | The same goal in make-a's `runner` (Chrome over CDP) and `@make-a/test` (runs `node --test`, reads TAP). No shared names or API. |
 | example/ai-plan (2026-08) | maestro, then pairwork |
 
 *Agent's reading:* this is the strongest single story for the devtools and backend portfolios. In
 about a month in 2024 he built ideas by hand, lost them in the crash, rebuilt from scratch with
-agents in 2025–26, and arrived at the same designs.
+agents in 2025–26, and arrived at similar designs. Checked on sitting 4, row by row: the parser
+is the one proven carryover. The promise and carrier rows are the same idea in new forms. The
+websocket numbers match but are unproven, and the Match and test-framework rows are the same
+habit only. Tell it as echoes, with the parser as the one thread the files show.
 
 ## The lenses (draft picks; *agent's proposal*)
 
@@ -115,7 +125,7 @@ agents in 2025–26, and arrived at the same designs.
 |---|---|---|
 | Frontend / UI | statedom; make-a, through view | jessquery; the jessedit.tech writing; rsc-from-scratch; astro-docs-template; the live demos below |
 | Full-stack product | make-a: app's actions and refusals first, then the streaming story; electric-larrys (multi-tenant, Stripe, RLS) | wedding write-up and repo; invoicing; open-feed; promise-stream (finished); rsc-from-scratch; jessedit.tech's login and comments |
-| Devtools / framework / DX | make-a (parser, transport, serialization); the "what came back" table | no-decoration; no-build-typescript; test-framework; streaming-parser; the Match work; jessquery |
+| Devtools / framework / DX | make-a, told from the parser | no-decoration; no-build-typescript; the 2024–25 framework pieces, rebuilt (match, type-check, test-framework, streaming-parser); pairwork; statedom; jessquery; websocket; promise-stream |
 | AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
 | Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
 
@@ -139,11 +149,50 @@ lens sittings redo the "Lead with" column on that basis.
   the streaming story from promise-stream to view's later parts. He added that homelab "is going
   to be a big part of the back-end piece of make-a (at least as inspiration if nothing else) and
   it will be done before january" (`decisions.md`, sitting 3).
+- **Devtools: settled on sitting 4.** He kept the proposed order and struck nothing: make-a,
+  no-decoration, no-build-typescript, the Match lineage, pairwork, statedom, jessquery, websocket,
+  promise-stream. make-a is told from the parser, in his words: "We're going to be building LSP
+  servers with the parser and the optimization module will be doing the equivalent of a
+  bundler." no-build-typescript and no-decoration stay two pieces.
+- **The 2024–25 framework pieces.** Match, type-check, test-framework, the websocket and
+  promise-stream were meant as parts of one framework grown from myxa (his words, under the
+  throughline). He wants them "rebuilt and working together to some degree, but up to you how it
+  is displayed" (sitting 4). *Agent's choice:* one rebuilt piece on the devtools lens, in the
+  Match lineage's row. It is a small working framework in the 2024 spirit (Match's checks,
+  type-check's guards, test-framework's `Expect({ this, fn, toBe })`, with the finished
+  promise-stream and the websocket as its wire), told openly as rebuilt. Its write-up walks the
+  2024–25 code as it was, and ends at make-a's parser. websocket and promise-stream keep their
+  own rows on the other lenses, and on this one, as parts of the same rebuild.
 - **electric-larrys** was built in 2022 for a close friend's store, which took real orders. The
   plan to build it in several frameworks stands, in his words at `~/repos/pairwork/prompt.md:284`:
   "six versions of this using six frameworks: NextJS, Astro, Remix, Tanstack Start, and make-a".
 
 ## Cleanup before a piece is shown
+
+- **statedom's entry throws on import.** `src/match.js:9` imports `isReactiveGetter` from
+  `./state.js`, but it lives in `./guards.js`, so `import "statedom"` fails (found on sitting 4,
+  reproduced with Node). It came in with the rename commit (`983a28d`, 2026-11-06). He fixes it in
+  his own session (`decisions.md`, sitting 4). statedom is also two commits ahead of GitHub, whose
+  remote is still named dom-signals.
+- **The 2024–25 framework rebuild** (agent's choice of display, above). It starts from:
+  - `match/versions/2025-01-09_claude_match-core-methods/Match.main.baseline.js`;
+  - `type-check/versions/2025-01-16_claude_type-checking-library/typeCheck.baseline.js`;
+  - test-framework's brief at `LRU.test.js:96-117`.
+
+  The pastes import a `./Utils.js` that is not in the backup. Match takes a regex `pattern`
+  (`Match.main.baseline.js:150`), which make-a's rule now forbids, so decide whether the rebuild
+  keeps it.
+- **The chat-era folders:** every `NOTES.md` carries a private chat link, which comes out of any
+  public copy. test-framework's `docs/` and the node-test-guide files reproduce Node's
+  documentation, so leave them out.
+- **make-a, before it is public:**
+  - two parser `timed-check.js` files hold a local path;
+  - `modules/router/src/validators copy.js` is a stray file;
+  - the parser's README documents only the classic layer;
+  - its suite did not finish on 2026-12-01 and printed five research-check failures first.
+- **di and nobuild-ts-experiments:** the TypeScript 7 port (di's `ts7-port` branch) and the June
+  2026 consolidation (one commit, 89 uncommitted paths) are not on GitHub yet. Push or commit them
+  before they are linked.
 
 - **promise-stream: finish it first** (his choice, sitting 3), as "alternate history" (above).
   Start from the 2024-10-13 paste. Neither version streams in settle order yet:

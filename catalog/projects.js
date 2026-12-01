@@ -1404,14 +1404,20 @@ export const projects = [
     ended: '2025-01',
     backupPath: 'projects/2024-12_match',
     origin: 'mixed',
-    authorship: 'The densest code that is clearly Jesse\'s: Match.baseline.js (626 lines) and ' +
-      'the .jesse.js files.',
-    summary: 'Pattern matching helper; shown with type-check as hand-rolled validation.',
+    authorship: 'The validation library he kept working on in chat (Dec 2024 – Jan 2025): he ' +
+      'pasted it in, the assistant reviewed and patched it, and some changes came back in his ' +
+      'next paste (useTest, then equality(comparator)). The 2025-01-08 Match.baseline.js is 521 ' +
+      'lines.',
+    summary: 'Match: a class of static checks driven by one options object (string, number, ' +
+      'char, range, enum, schema, sequence). One of the 2024–25 pieces meant to grow myxa into a ' +
+      'type-safe full-stack framework, with type-check, test-framework, websocket and ' +
+      'promise-stream; to be rebuilt working together (sitting 4). Its January copy seeded ' +
+      'streaming-parser, and so @make-a/parser.',
     tier: 'portfolio',
     lenses: ['devtools', 'backend-security'],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['statedom'],
+    lineage: ['streaming-parser', 'make-a/parser'],
     questions: [],
   },
   {
@@ -1421,14 +1427,19 @@ export const projects = [
     ended: '2025-01',
     backupPath: 'projects/2024-12_type-check',
     origin: 'mixed',
-    authorship: 'The densest code that is clearly Jesse\'s: typeCheck.baseline.js (455 lines) ' +
-      'and its reviews; shown with match as one piece.',
-    summary: 'Runtime type checker; shown with match as hand-rolled validation.',
+    authorship: 'Match\'s type() and guards half, worked the same way in chat: his pastes ' +
+      '(typeCheck.baseline.js, 455 lines; Match.baseline.js, 626 lines, in the ' +
+      '2025-01-13_claude_jsdoc-annotation-review folder) carry assistant output. The ' +
+      'isPlainObject he pasted under "Does allowedClasses make sense?" has the library\'s option ' +
+      'set. The only two .jesse.js files are each one function under a question.',
+    summary: 'Runtime type checks and guards (type(), isPlainObject, coercion with an opt-in ' +
+      'unsafe path), JSDoc-typed. Part of the same 2024–25 framework pieces as match, and ' +
+      'rebuilt with them.',
     tier: 'portfolio',
     lenses: ['devtools', 'backend-security'],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['statedom'],
+    lineage: ['match'],
     questions: [],
   },
   {
@@ -1501,15 +1512,18 @@ export const projects = [
     started: '2025-01',
     backupPath: 'projects/2025-01_test-framework',
     origin: 'mixed',
-    authorship: 'Jesse\'s merged baseline (1,620 lines, with his own Expect({ this, fn, toBe ' +
-      '}) shape); the final Fuzz file is cut off.',
+    authorship: 'His brief (LRU.test.js:96-117): five exports, an Expect({ this, fn, toBe }) ' +
+      'with his Match as the matcher. The assistant built it. He pasted five of its versions ' +
+      'back (1,620 lines) with "Take the best ideas from each of these". The final is broken: ' +
+      'fuzzing.js stops mid-line, and test-framework.js re-exports a Fuzz that mocking.js lacks.',
     summary: 'A jest-like layer over node:test (Expect, Build, Run, Mock, Fuzz) and a browser ' +
-      'test controller; leads to make-a/runner.',
+      'test controller sketch. The same goal as make-a\'s runner and @make-a/test, with no ' +
+      'shared code. Rebuilt with match (sitting 4).',
     tier: 'portfolio',
     lenses: ['devtools'],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['make-a/runner'],
+    lineage: ['make-a/runner', 'make-a/test'],
     questions: [],
   },
   {
@@ -1795,7 +1809,9 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments.',
+    summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments. ' +
+      'Devtools tells its parser: zero regex, grammars compiled to JavaScript, and LSP servers ' +
+      'to come, with optimization as the bundler\'s equivalent (sitting 4).',
     tier: 'portfolio',
     lenses: ['devtools', 'fullstack', 'frontend'],
     privacy: 'public',
@@ -1840,34 +1856,40 @@ export const projects = [
     name: 'no-build-typescript',
     started: '2025-12',
     backupPath: 'projects/2025-12_no-build-typescript',
+    liveRepo: '~/repos/nobuild-ts-experiments',
     origin: 'mixed',
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Ways to avoid a TypeScript build step.',
+    summary: 'A type-checked lab of four ways to ship typed JavaScript with no build step, and ' +
+      '13 JSDoc patterns verified under TypeScript 7 by tsc alone. GitHub no-build-typescript; ' +
+      'the June 2026 work is unpushed.',
     tier: 'portfolio',
     lenses: ['devtools'],
     privacy: 'public',
     demo: 'none',
     lineage: ['make-a', 'pairwork'],
-    questions: ['Does ~/repos/nobuild-ts-experiments belong to this entry?'],
+    questions: [],
   },
   {
     id: 'no-decoration',
     name: 'no-decoration',
     started: '2025-12',
     backupPath: 'projects/2025-12_no-decoration',
+    liveRepo: '~/repos/di',
     origin: 'mixed',
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Stand against decorator-based dependency injection.',
+    summary: 'Dependency injection with no decorators: one factory(name, (c) => ...) line per ' +
+      'service, a 411-line core typed by JSDoc, opt-in plugins and a playground. 313 tests ' +
+      'pass. The TypeScript 7 port is on an unpushed branch.',
     tier: 'portfolio',
     lenses: ['devtools'],
     privacy: 'public',
     demo: 'none',
     lineage: [],
-    questions: ['Does ~/repos/di belong to this entry?'],
+    questions: [],
   },
   {
     id: 'open-feed',
@@ -1935,9 +1957,11 @@ export const projects = [
     started: '2025-12',
     backupPath: 'projects/2025-12_streaming-parser',
     origin: 'mixed',
-    authorship: 'Three recovered fragments are Jesse\'s; the 2025-12 rebuild is assistant-written.',
+    authorship: 'Three fragments he pasted from before the crash, one of them the January ' +
+      '2025 Match byte for byte; the 2025-12-23 rebuild is assistant-written.',
     summary: 'Regex-free streaming parser framework (Match, Stream, Lexer, Rule, Parser), the ' +
-      'direct ancestor of @make-a/parser.',
+      'direct ancestor of @make-a/parser\'s classic layer: make-a\'s parser began the next ' +
+      'day, 2025-12-24.',
     tier: 'portfolio',
     lenses: ['devtools'],
     privacy: 'public',

@@ -231,3 +231,81 @@ He chose none and wrote:
 
 He moved make-a to the top: make-a, electric-larrys, wedding, invoicing, open-feed,
 promise-stream, rsc-from-scratch, jessedit.tech. He struck nothing from the lens.
+
+## Sitting 4: the devtools lens (2026-12-01, `sitting-1796134774905-303e`)
+
+The decided rows on that page were the agent's archaeology, and he overruled none of them. They
+covered:
+- the two "does this repo belong" questions, answered from the backup's `repo-info.json`;
+- new summaries for no-build-typescript and no-decoration;
+- authorship for match, type-check, test-framework and streaming-parser;
+- the corrected "what came back" table, make-a's commit figures, and pairwork's "T" commits
+  (his, under a second `user.name`);
+- a cleanup list.
+
+They are in `catalog/projects.js` and `CATALOG.md`, not here. He found the statedom bug on the
+page's bug hunt on his third guess.
+
+### What happens to statedom's broken entry?
+
+As asked: statedom's `src/match.js:9` imports `isReactiveGetter` from `./state.js`, which no
+longer exports it, so `import ... from "statedom"` throws. Options: fix it in its own statedom
+session; fix it with the clean-up before it goes public; leave it to him.
+
+He chose **Fix it in its own statedom session**. Asked in chat whether that session should be
+run from here by a subagent, he chose **My own session** (2026-12-01).
+
+### Which side of make-a does the devtools lens tell?
+
+Options: the parser; transport and serialization; how it is built; all three, in an order he
+gives; another side.
+
+He chose **The parser**, and wrote:
+
+> We're going to be building LSP servers with the parser and the optimization module will be
+> doing the equivalent of a bundler.
+
+### The Match lineage, as shown on the page
+
+On the diff of the 2025-12-23 streaming-parser README against make-a's parser README, he wrote:
+
+> Yes! Thank you. This is the kind of archaeology I'm looking for.
+
+### How do the four chat-era pieces appear on the devtools lens?
+
+As asked about match, type-check, test-framework and streaming-parser. Options: one piece (the
+Match lineage); one piece, rebuilt; two pieces; timeline only.
+
+He chose none and wrote:
+
+> It was all intended to work together. Basically, between this stuff, the websocket stuff, and
+> the promise stream stuff, I was trying to think of how to evolve myxa into a type-safe, full
+> stack framework-- sorta the early version of what become make-a. I was trying to figure out how
+> to do something like RSCs but more flexible and fun. Just like today, I was trying to
+> understand and perfect the individual pieces before joining them together.
+
+Asked in chat how they should show, given that (options: one 2024-framework piece; one
+Match-lineage piece; rebuilt, alternate history; timeline only), he wrote (2026-12-01):
+
+> I'm thinking rebuilt and working together to some degree, but up to you how it is displayed
+
+### no-build-typescript and no-decoration: one piece or two?
+
+Options: one piece, typed JavaScript with no build; two pieces, as the catalog has them;
+no-decoration on the lens and no-build-typescript on the timeline.
+
+He chose **Two pieces, as the catalog has them**.
+
+### The order of the devtools lens
+
+He moved no rows and struck nothing on the page. Asked in chat what to record, he chose **Order,
+no strikes** (2026-12-01):
+1. make-a
+2. no-decoration
+3. no-build-typescript
+4. the Match lineage
+5. pairwork
+6. statedom
+7. jessquery
+8. websocket
+9. promise-stream
