@@ -77,3 +77,55 @@ What the page's check printed when he ran it (2026-12-01, addresses left out her
 
 He moved three cards from "tutorial" to "Mine (even if from a starter)": codewars-demo,
 strapping-young-lad and fastify-prisma-api. He left the other thirteen as tutorial.
+
+## Sitting 2: the frontend lens (2026-11-30, `sitting-1796100407592-4087`)
+
+The decided rows on that page (cra-killer's authorship, the router's Chrome dates, rsc-from-scratch's
+credit to Dan Abramov, the RSC series' state, astro-docs-template's unmerged branch, statedom's and
+react-state-management's summaries, the CSS demos staying off the lens) were the agent's
+archaeology. He overruled none. They are in `catalog/projects.js` and `CATALOG.md`, not here.
+
+### Should make-a's view module go on the frontend lens?
+
+Options: add it, first on the lens; add it after statedom; keep make-a off this lens; add it once
+make-a is public.
+
+He chose none and wrote:
+
+> I feel like none of the make-a modules make that much sense in isolation. Maybe it's more of a
+> matter of figuring out how to talk about it from different perspectives by highlighting
+> different aspects of various modules, etc. does that make sense?
+
+### The order of the frontend lens, and what comes off it
+
+He kept the proposed order: statedom, make-a view, jessquery, the jessedit.tech writing,
+rsc-from-scratch, react-router-navigation-viewtransitions, astro-docs-template, cra-killer,
+react-state-management. He struck three from the lens: react-state-management, cra-killer and
+react-router-navigation-viewtransitions. They stay on the timeline.
+
+### Three lens repos are private on GitHub (statedom, make-a, the router). What happens before January?
+
+Options: make all three public now; public after each is read and cleaned up; keep them private;
+decide repo by repo.
+
+He chose **Public after each is read and cleaned up**.
+
+### What happens to the React Server Components series on jessedit.tech?
+
+Options: leave it as it is; show the three written posts and hide the stubs; write more of it;
+take it off the site.
+
+He chose none and wrote:
+
+> 10/15 chapters were written and lost. Like 80,000 words. Immense sadness. There's a couple
+> unedited chapters that accidentally got published momentarily that got stranded somewhere in the
+> git history of the blog, but other than that, all that writing is gone. It's part of what made me
+> stop publishing for a while. I was building up my magnum opus and I lost it all. My other
+> writing needs to be cleaned up a lot too though. I don't want to start the blog over from
+> scratch, but i think I could probably present a lot of that material in a better way now that
+> I've learned a lot more in the years after writing it.
+
+### Did you ever show the View Transitions router to React Router or Chrome?
+
+> No. By the time I put aside more time to clean it up, Noam had already published his. I was much
+> earlier, but I hate publishing unpolished work. I'm a perfectionist to a fault.

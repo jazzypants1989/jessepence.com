@@ -52,14 +52,17 @@ Three motifs fit the evidence better, and each is visible in every year:
 1. **Rebuild it to understand it.**
    - The terpene reference guide went through six versions (API demo, wiki, beta, server, ref-guide
      v3) and the e-commerce store through five (ecommerce1, ecommerce-mongo, ecommerce2,
-     deno-real-store, electric-larrys). Then rsc-from-scratch, cra-killer (one app built six ways),
-     and react-state-management (one cart built three ways, "I picked Jotai").
+     deno-real-store, electric-larrys). Then rsc-from-scratch, cra-killer (one shop routed four
+     ways, which JLarky then ran unchanged under Vite and Astro), and react-state-management (one
+     cart built three ways, "I picked Jotai").
    - In 2024 he cloned zod (validator), express (wowter, cookies), `ws` (websocket), jest
      (test-framework) and concurrently.
    - That is his stated method: "the best way for me to learn about something is to build a version
      of it myself."
-2. **Adopt platform APIs early.** He used the Navigation API and View Transitions while they still
-   needed Chrome flags (2023), plus streaming fetch uploads, Service Worker + BroadcastChannel,
+2. **Adopt platform APIs early.** He built on the Navigation API and View Transitions three weeks
+   after View Transitions shipped in Chrome 111 (March 2023), when no other browser had either. In
+   his words: "I was much earlier, but I hate publishing unpolished work" (`decisions.md`,
+   sitting 2). Also streaming fetch uploads, Service Worker + BroadcastChannel,
    WAAPI, Solid's `server$`, Declarative Shadow DOM and the CSS Custom Highlight API.
 3. **Own the small-library form.** jessquery (118★), astro-docs-template, droxy, then statedom,
    no-decoration and make-a.
@@ -102,7 +105,7 @@ agents in 2025–26, and arrived at the same designs.
 
 | Lens | Lead with | Then |
 |---|---|---|
-| Frontend / UI | jessquery; the View Transitions + Navigation API router; statedom | rsc-from-scratch; astro-docs-template; cra-killer; react-state-management; the jessedit.tech writing; the live demos below |
+| Frontend / UI | statedom; make-a, through view | jessquery; the jessedit.tech writing; rsc-from-scratch; astro-docs-template; the live demos below |
 | Full-stack product | electric-larrys (Next 15, Prisma, Stripe, Puck, Playwright); invoicing (zero dependencies, tested, in real use) | wedding write-up; promise-stream; rsc-from-scratch; open-feed |
 | Devtools / framework / DX | make-a (parser, transport, serialization); the "what came back" table | no-decoration; no-build-typescript; test-framework; streaming-parser; the Match work; jessquery |
 | AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
@@ -112,6 +115,15 @@ Jesse on what leads (`decisions.md`, Q9): split by lens, but "None of this stuff
 because none of it is as good as my recent code. ;)" So the 2024–25 pieces (websocket,
 promise-stream, Match/type-check) go under the recent work on each lens, not ahead of it. The
 lens sittings redo the "Lead with" column on that basis.
+
+- **Frontend: settled on sitting 2.** He kept the proposed order and struck the View Transitions
+  router, cra-killer and react-state-management from the lens. They stay on the timeline.
+- **make-a on every lens.** Asked whether view should join the frontend lens, he wrote: "I feel
+  like none of the make-a modules make that much sense in isolation. Maybe it's more of a matter of
+  figuring out how to talk about it from different perspectives by highlighting different aspects
+  of various modules". So make-a is on the frontend lens, and each lens tells it from its own side:
+  view here, the parser, transport and serialization on devtools. The other lens sittings pick
+  their side the same way.
 
 ## Cleanup before a piece is shown
 
@@ -131,6 +143,22 @@ lens sittings redo the "Lead with" column on that basis.
   It belongs on the timeline only.
 - **crypto:** `VALID.ACTIONS.reduce` is called on an object.
 - **invoicing:** remove `db.json` and its backups before anything goes public.
+- **Private repos:** statedom, make-a and react-router-navigation-viewtransitions are private on
+  GitHub. Each is read for what should not be public, cleaned up, then made public (his choice,
+  sitting 2). The revive unit schedules them.
+- **The RSC drafts in jesseddit's git history.** Ten of the fifteen chapters, "like 80,000 words",
+  were lost in the crash (`decisions.md`, sitting 2). What survives in git:
+  - "Reviving Thenables", 17,502 words at `b96c701` (2023-12-23). The next commit that day,
+    `2bab995` ("whoops lol"), cut it to the 432 live now. This is the "accidentally got published
+    momentarily" draft he remembers.
+  - "Chunks", 10,471 words at `279ce87` (2023-09-29): Node streams to WHATWG streams.
+  - "Flight Request", 6,155 words at `80783b3` (2023-08-27), a shorter 4,520 at `279ce87`.
+  - `99-rejects.mdx`, 891 words at `279ce87`.
+
+  He does not want to start the blog over, but "I could probably present a lot of that material in
+  a better way now". Restoring and reworking these is a revive candidate.
+- **astro-docs-template:** three Claude commits (2026-09-23, Astro 7 and Tailwind 4) sit unmerged
+  on `origin/branch/gallant-turing-kxl2k6`. Whether to merge them is for the revive unit.
 
 ## Live demos for jessedit.tech
 

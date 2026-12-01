@@ -540,16 +540,17 @@ export const projects = [
     started: '2022-11',
     backupPath: 'projects/2022-11_cra-killer',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'One app built six ways: React Router 5 and 6, data loaders, TanStack Router, a ' +
-      'Vite SPA and Astro.',
-    tier: 'portfolio',
-    lenses: ['frontend'],
+    authorship: 'With JLarky. By commit author, Jesse wrote the four routing versions ' +
+      '(2022-11-26) and the first Astro SPA; JLarky made 14 of the 20 commits: the pnpm ' +
+      'monorepo, the Tailwind Astro and Vite versions, and the start scripts.',
+    summary: 'One small React shop routed four ways (React Router 5, 6, 6.4 data loaders, ' +
+      'TanStack Router), then run unchanged under Vite and Astro: the "mystery afoot".',
+    tier: 'timeline',
+    lenses: [],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['What exactly is the mystery in cra-killer, and what does it replace?'],
+    questions: [],
   },
   {
     id: 'fastify-prisma-api',
@@ -576,14 +577,16 @@ export const projects = [
     origin: 'original',
     authorship: 'Jesse\'s own prose: about 65k words of MDX; Astro SSR with Solid islands and ' +
       'a Prisma-backed comment system.',
-    summary: 'The tech blog (jessedit.tech): client-side routing, into-the-future (9 parts), a ' +
-      '16-part React Server Components series, React Rally notes.',
+    summary: 'The tech blog (jessedit.tech, Astro 3.5, self-hosted on vps1 since 2026-11-05): ' +
+      'client-side-routing (15 posts) and into-the-future (9), 54k words written Apr-Dec 2023; ' +
+      'the RSC series has 3 posts live, over 30k more words of drafts in git history, and ' +
+      '10 of 15 chapters (about 80k words) lost in the crash.',
     tier: 'portfolio',
     lenses: ['frontend', 'fullstack'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['rsc-from-scratch', 'tiny-rsc'],
-    questions: ['Can the RSC series be republished?'],
+    questions: [],
   },
   {
     id: 'astro-docs-template',
@@ -592,8 +595,9 @@ export const projects = [
     backupPath: 'projects/2023-02_astro-docs-template',
     stars: 11,
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
+    authorship: 'Jesse\'s 32 commits (2023-02-02 to 02-21), made for QGP\'s docs, layout taken ' +
+      'from the T3 docs (README.md:37). Three Claude commits (2026-09-23, an Astro 7 upgrade) ' +
+      'sit unmerged on a branch.',
     summary: 'Astro Content Collections docs template: tables of contents built from the ' +
       'folder tree and each page\'s headings, search, OG cards; deployed on Netlify.',
     tier: 'portfolio',
@@ -641,17 +645,17 @@ export const projects = [
     started: '2023-03',
     backupPath: 'projects/2023-03_react-router-navigation-viewtransitions',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Under 100 lines wrapping the Navigation API and View Transitions around ' +
-      'React.lazy routes (2023, behind Chrome flags); the README candidly points to a better ' +
-      'library.',
-    tier: 'portfolio',
-    lenses: ['frontend'],
+    authorship: 'Jesse\'s own, 5 commits (2023-03-31 to 10-31). In his words: "I was much ' +
+      'earlier, but I hate publishing unpolished work." Noam\'s library came out first.',
+    summary: 'An 82-line App.tsx wrapping the Navigation API and View Transitions around ' +
+      'React.lazy routes, three weeks after View Transitions shipped in Chrome 111; the README ' +
+      'points to noamr/use-view-transitions. Private on GitHub.',
+    tier: 'timeline',
+    lenses: [],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Was it ever shared with the React Router or Chrome teams?'],
+    questions: [],
   },
   {
     id: 'astro-bug-report',
@@ -792,11 +796,11 @@ export const projects = [
     started: '2023-06',
     backupPath: 'projects/2023-06_react-state-management',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'One shopping cart built with Jotai, Zustand and Valtio, ending in an opinion: Jotai.',
-    tier: 'portfolio',
-    lenses: ['frontend'],
+    authorship: 'Jesse\'s own, one commit ("init", 2023-06-28), no README.',
+    summary: 'One shopping cart built with Jotai, Zustand and Valtio; only Jotai is wired in. ' +
+      'His GitHub description: "I was trying to see which one I liked best. I picked Jotai."',
+    tier: 'timeline',
+    lenses: [],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
@@ -809,9 +813,11 @@ export const projects = [
     backupPath: 'projects/2023-06_rsc-from-scratch',
     stars: 8,
     origin: 'original',
-    authorship: 'Jesse\'s walkthrough of the RSC-from-scratch challenges, with a YouTube video.',
-    summary: 'Nine chapters building React Server Components by hand: streaming, server ' +
-      'actions, client components, partial SSR.',
+    authorship: 'Jesse\'s answers to the challenges ending Dan Abramov\'s "RSC From Scratch. ' +
+      'Part 1" (his blog credits it, 1-background.mdx:138); chapter 1 is the article\'s blog ' +
+      '(agent\'s reading). YouTube walkthrough.',
+    summary: 'Nine chapters (17 runnable versions) building React Server Components by hand: ' +
+      'server actions, streaming, and client components through a runtime transform.',
     tier: 'portfolio',
     lenses: ['frontend', 'fullstack'],
     privacy: 'public',
@@ -1786,11 +1792,11 @@ export const projects = [
       'his, little of the code is hand-typed.',
     summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments.',
     tier: 'portfolio',
-    lenses: ['devtools', 'fullstack'],
+    lenses: ['devtools', 'fullstack', 'frontend'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Which make-a modules are the showcase, given they are agent-built?'],
+    questions: [],
   },
   {
     id: 'snippet-chatgpt_webdriver-bidi-no-deps',
@@ -1905,8 +1911,9 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'State-to-DOM binding library the owner calls a terrible name; first named ' +
-      'Reflect (2025-12-07), then dom-signals (2025-12-15), statedom since 2026-11-06.',
+    summary: 'Zero-dependency, no-build reactive UI framework for the browser: signals, html ' +
+      'templates, keyed lists, async status, routing. Reflect (2025-12-07), dom-signals ' +
+      '(2025-12-15), statedom since 2026-11-06; GitHub description "What a terrible name."',
     tier: 'portfolio',
     lenses: ['frontend', 'devtools'],
     privacy: 'public',
