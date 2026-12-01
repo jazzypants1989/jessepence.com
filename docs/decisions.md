@@ -568,3 +568,112 @@ and they go to the archive.
 > It was hard for me to just pick the popular framework and not worry about the underlying
 > abstractions. I don't know. Feel free to ask some leading questions if you think we need more
 > details.
+
+## Sitting 8: the 2023 timeline (2026-12-01, `sitting-1796145164664-cb42`)
+
+The decided rows on that page were the agent's archaeology. They covered:
+- new summaries and authorship for the 22 unreviewed 2023 entries;
+- the jesseddit entry's word count (client-side-routing was written in December 2022);
+- three open questions settled from the files (the router's first draft, the theme never
+  published, jessedit-prototype being the comments' prototype);
+- lineage changes for deno-real-store, node-streams, tiny-rsc and jessedit-prototype;
+- the View Transitions copies, the two framework repros and the async-JS chat;
+- the new exposures in the cleanup list.
+
+He overruled none. They are in `catalog/projects.js` and `CATALOG.md`, not here.
+
+### Which abstraction was the first to stop feeling mystical, if one did?
+
+As asked: a follow-up on his sitting-7 answer. By the files he rebuilt routing (December 2022),
+module systems and bundling (spring 2023), server components (summer 2023), and state and
+rendering (myxa, June 2023). Options: routing; modules and bundling; server rendering; state
+and reactivity; something else; none yet in 2023, or can't say.
+
+He chose **Routing**, and wrote:
+
+> Once I figure out how CSR basically boiled down to a hash table of functions, I wondered how
+> many other seemingly abstruse concepts were actually simple behind the scenes.
+
+### What, if anything, ended the stack-a-week stretch of autumn 2022?
+
+Options: Electric Larry's; writing the blog; picking Next.js, then leaving it; the job search;
+it didn't end; can't say.
+
+He chose **Writing the blog**, and wrote:
+
+> the initial plan for after into-the-future was to show the shop built in all the different
+> front-end frameworks. I had React, Solid, and Lit versions on the hard drive that got lost, but
+> I got distracted by understanding React Server Components before writing the blog articles for
+> them.
+
+### What happens to nextjs-test and jessedit-prototype before January?
+
+As asked: nextjs-test (public) has his email and a plaintext password in a commented-out login
+(`src/app/login/page.tsx:10-12`), and its metadata names the shop's owners and town.
+jessedit-prototype (public) tracks a `.env` and `prisma/dev.db`, neither opened. Every option
+starts with him changing that password wherever it is real. Options: add them to the sitting-7
+scrub; scrub what shows today; make the two private; delete them on GitHub; different for each.
+
+He chose **Add them to the sitting-7 scrub**: the same session removes the login comment and the
+shop details from nextjs-test and the `.env` and `dev.db` from jessedit-prototype, and rewrites
+both histories.
+
+### What should the new site show for contact, and what happens to the old files?
+
+As asked: `~/repos/jessepence.com` (public) still has the 2023 site's phone number and gmail
+(`src/components/Contact.astro:30-41`) and `public/cv.pdf`. Options: keep them public; email and
+CV, no phone; no phone, and rewrite history; not sure yet; a contact form only. The page said
+that keeping them means react-portfolio's scrub removes a number his own site still shows.
+
+He chose **Keep them public**. The new site shows phone, email and a CV, and nothing in
+jessepence.com is scrubbed.
+
+### A note on the year (written on the year's summary)
+
+The summary said many of the async-JS plan's topics turned up as headings of the RSC series'
+"Reviving Thenables" draft. He wrote:
+
+> Yeah, i was flirting with combining the series with the RSC stuff as the culmination.
+
+### Where do the 22 entries go?
+
+The board proposed six lines of their own, ten entries inside other cards and six in the
+archive. He answered **As proposed**, and wrote on the board:
+
+> a little messy, but pretty close to accurate and not worth correcting any of the little things
+
+### Where does the name myxa come from?
+
+> lol, i was just looking for free 4 letter names on npm. In my head, it worked because it "myxed
+> (sic) together elements of various different frameworks" or something like that lol.
+
+### Where did calling the server like a function first click?
+
+As asked: `server$` is SolidStart's own API, so the idea did not start in his code, and
+jessedit-prototype is the first place in the backup where he used one (April 2023). Options:
+Solid's `server$` in the prototype; React's server actions in rsc-from-scratch; somewhere else;
+can't say.
+
+He answered in words only, nearest "Somewhere else":
+
+> Watching Ryan Carniato's streams where he talked about his ideas behind server$ and how they
+> compared to RSC's. I started watching his streams somewhere around the client-side routing
+> article and got really into them at the beginning of the year of 2023. He was way ahead of his
+> time with most of his ideas.
+
+### Which kind of colour-blindness is vscode-theme for?
+
+> Mild Deutan
+
+### Did the writing or the demos teach him more (into-the-future, spring 2023)?
+
+Options: the writing; the demos; both, one feeding the other; neither; can't say.
+
+He chose **Both, one feeding the other**.
+
+### How did he use chat in autumn 2023?
+
+Options: as a tutor; for drafts he then fixed; as faster docs; all of those, by the day; barely,
+in 2023; can't say.
+
+He chose **All of those, by the day**.

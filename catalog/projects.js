@@ -610,14 +610,16 @@ export const projects = [
       'GitHub login and threaded comments on Prisma (2022-12 to 2023-11). 98 commits, two ' +
       'with a Claude trailer (the 2026-11-05 self-host and the 2026-11-30 comment fix).',
     summary: 'The tech blog (jessedit.tech, Astro 3.5, self-hosted on vps1 since 2026-11-05): ' +
-      'client-side-routing (15 posts) and into-the-future (9), 54k words written Apr-Dec 2023; ' +
-      'the RSC series has 3 posts live, over 30k more words of drafts in git history, and ' +
-      '10 of 15 chapters (about 80k words) lost in the crash.',
+      'client-side-routing (15 posts, about 29k words by 2022-12-18, revised through 2023) and ' +
+      'into-the-future (9, 2023-04-11 to 05-13, 27k); the RSC series (from 2023-08-17) has 3 ' +
+      'posts live, over 30k more words of drafts in git history, and 10 of 15 chapters (about ' +
+      '80k words) lost in the crash. Its card also tells into-the-future\'s demos, the async-JS ' +
+      'plan and the comments\' prototype (sitting 8).',
     tier: 'portfolio',
     lenses: ['frontend', 'fullstack', 'backend-security'],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['rsc-from-scratch', 'tiny-rsc'],
+    lineage: ['rsc-from-scratch'],
     questions: [],
   },
   {
@@ -645,9 +647,10 @@ export const projects = [
     started: '2023-02',
     backupPath: 'projects/2023-02_nextjs-test',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Minimal bug report repository for Next.js.',
+    authorship: 'His own, on create-next-app: a cut-down copy of the store\'s login and admin ' +
+      'pages.',
+    summary: 'Pushed as a Next.js bug report (2023-02-28 to 03-24); the bug is not recorded. Its ' +
+      'commented login and shop details are scrubbed first (sitting 8).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -661,15 +664,15 @@ export const projects = [
     started: '2023-03',
     backupPath: 'projects/2023-03_navigation-api-view-transitions',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Test of experimental routers using the Navigation API and View Transitions.',
-    tier: 'timeline',
+    authorship: 'His own, one commit (2023-03-15) on a Vite starter.',
+    summary: 'A 70-line React router on the Navigation API and View Transitions, the first draft ' +
+      'of the router 16 days later. Inside the React router\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
     lineage: ['react-router-navigation-viewtransitions'],
-    questions: ['Is this the predecessor of the React router piece?'],
+    questions: [],
   },
   {
     id: 'react-router-navigation-viewtransitions',
@@ -695,9 +698,8 @@ export const projects = [
     started: '2023-04',
     backupPath: 'projects/2023-04_astro-bug-report',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Minimal reproduction for an Astro bug report.',
+    authorship: 'His own, on the Astro starter: a cut-down copy of into-the-future chapter 5.',
+    summary: 'Pushed as an Astro bug report (2023-04-16); the bug is not recorded.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -711,14 +713,15 @@ export const projects = [
     started: '2023-05',
     backupPath: 'projects/2023-05_deno-real-store',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Deno versions of the demo store app.',
+    authorship: 'His own: the blog\'s shop demo, the same public/ folder as into-the-future ' +
+      'chapter 8\'s, pushed the same day with a 56-line Deno server and Stripe Checkout.',
+    summary: 'into-the-future chapter 8\'s vanilla-JS shop on Deno, the one 2023 demo his 2023 ' +
+      'site listed as a project (real-store.deno.dev).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['electric-larrys'],
+    lineage: ['jesseddit'],
     questions: [],
   },
   {
@@ -727,10 +730,11 @@ export const projects = [
     started: '2023-05',
     backupPath: 'projects/2023-05_into-the-future',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Collection of demos for the owner\'s blog.',
-    tier: 'timeline',
+    authorship: 'His own, 26 commits (2023-05-01 to 05-24): the demos behind his own prose.',
+    summary: 'The demos for the nine-chapter into-the-future series: one small shop rebuilt with ' +
+      'classic scripts, ES modules, the Navigation API, View Transitions, TypeScript, bundlers ' +
+      'and import maps, Deno and Astro. Inside the blog\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
@@ -745,9 +749,11 @@ export const projects = [
     liveRepo: '~/repos/jessepence.com',
     stars: 1,
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'This portfolio, built with Astro and UnoCSS, which the owner calls a bit much.',
+    authorship: 'His own site on an Astro starter (20 commits, 2023-05-14 to 10-27). By its ' +
+      'README it began as his first React project, "mostly a 1-1 copy of some Youtube tutorial" ' +
+      '(react-portfolio), and was replaced piece by piece.',
+    summary: 'The 2023 portfolio in Astro and UnoCSS: "It\'s... a bit much". Its contact details ' +
+      'stay public (sitting 8). The new portfolio is built in the same repo from 2026-11-30.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -762,14 +768,15 @@ export const projects = [
     backupPath: 'projects/2023-05_jovialpenguin.com',
     liveRepo: '~/repos/jovialpenguin.com',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Placeholder website while looking for a job.',
+    authorship: 'His own page on the Astro starter (2023-05-18); the 2025 commits are Google ' +
+      'Analytics tests.',
+    summary: 'A one-page placeholder for a small web studio, floated while job hunting. Inside ' +
+      'the 2023 site\'s line (sitting 8).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['jessepence.com'],
     questions: [],
   },
   {
@@ -778,9 +785,9 @@ export const projects = [
     started: '2023-06',
     backupPath: 'snippets/2023/2023-06-14_gist_code-js-test-js',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Gist with code.js and test.js.',
+    authorship: 'His own throwaway test.',
+    summary: 'A gist that tries three ways to import a module from another gist, ending with ' +
+      'esm.sh\'s build service.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -794,10 +801,10 @@ export const projects = [
     started: '2023-06',
     backupPath: 'projects/2023-06_astro-upload',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Persisting an upload component between pages with Astro.',
-    tier: 'timeline',
+    authorship: 'His own demo on the Astro starter (2023-06-26).',
+    summary: 'An upload that keeps running and reporting across page loads, through a service ' +
+      'worker and a BroadcastChannel. Inside fetch-upload-progress\'s line (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -812,9 +819,15 @@ export const projects = [
     backupPath: 'projects/2023-06_myxa',
     liveRepo: '~/repos/node/myxa',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Playground framework with a state primitive, slot processing and signals.',
+    authorship: 'simple-myxa (2023-06-30 to 07-05) is his, six commits under his account, before ' +
+      'the chat record begins. The 2024 history is 25 chat folders, each starting from his ' +
+      'latest paste; the code moves between chats in forms the replies did not contain. The 2025 ' +
+      'library in ~/repos/node/myxa grows from his 2024-08-05 useSignal paste.',
+    summary: 'His playground framework. In 2023, three versions of one toy framework with a ' +
+      'nested router on the Navigation API (package "shitty-remix"); in 2024, chats on slots, ' +
+      'signals, Reactively and stores; in 2025, a signal library (v1.0.9). The name: free four ' +
+      'letters on npm, because it "myxed (sic) together elements of various different ' +
+      'frameworks" (sitting 8). It shares names, not code, with statedom and make-a.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -863,13 +876,16 @@ export const projects = [
     started: '2023-06',
     backupPath: 'projects/2023-06_view-transitions-live-mpa',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Fork of Maxi Ferreira\'s view transitions demo using the meta tag.',
+    authorship: 'Maxi Ferreira\'s demo, copied in (not a GitHub fork): "I DIDN\'T MAKE 90% OF ' +
+      'THE CODE". His change swaps the navigation script for the view-transition meta tag and ' +
+      'compares three ways to keep the video across pages.',
+    summary: 'Maxi Ferreira\'s View Transitions demo as a multi-page app. Inside the React ' +
+      'router\'s card (sitting 8).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: [],
+    lineage: ['react-router-navigation-viewtransitions'],
     questions: [],
   },
   {
@@ -878,15 +894,15 @@ export const projects = [
     started: '2023-07',
     backupPath: 'projects/2023-07_vscode-theme',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'VS Code theme made for the owner\'s form of color-blindness.',
+    authorship: 'His own colours in the VS Code theme template, one commit (2023-07-25).',
+    summary: 'A dark green VS Code theme made for his mild deutan colour-blindness (sitting 8). ' +
+      'No sign it was published to the Marketplace.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'none',
     lineage: [],
-    questions: ['Was it published to the Marketplace?'],
+    questions: [],
   },
   {
     id: 'tiny-rsc',
@@ -894,10 +910,10 @@ export const projects = [
     started: '2023-08',
     backupPath: 'projects/2023-08_tiny-rsc',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Simplest possible RSC demo without Next.js.',
-    tier: 'timeline',
+    authorship: 'His own, four commits (2023-08-21, and two HTML tweaks on 11-09).',
+    summary: 'React Server Components in 75 lines: one Express route streaming a Flight payload ' +
+      'with an async component and Suspense. Inside rsc-from-scratch\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
@@ -910,13 +926,15 @@ export const projects = [
     started: '2023-08',
     backupPath: 'projects/2023-08_vt-live-astro',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Astro port of the view transitions demo.',
+    authorship: 'Maxi Ferreira\'s demo, copied in (not a GitHub fork): "99% of the code" is ' +
+      'upstream\'s. His change is Astro\'s built-in View Transitions.',
+    summary: 'The same demo on Astro\'s experimental View Transitions. Inside the React ' +
+      'router\'s card (sitting 8).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: [],
+    lineage: ['react-router-navigation-viewtransitions'],
     questions: [],
   },
   {
@@ -925,12 +943,13 @@ export const projects = [
     started: '2023-09',
     backupPath: 'snippets/2023/2023-09-26_chatgpt_async-js-article-demos',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Demo code for a 30-article series on the history of asynchronous JavaScript; ' +
-      'no article prose survives beyond RSC chapter 2 (intro and 2-1 written, 2-2 to 2-8 ' +
-      'stubs).',
-    tier: 'timeline',
+    authorship: 'His 25-to-30 article plan and format rules ("I\'ll provide the text files"); ' +
+      'every demo is the assistant\'s.',
+    summary: 'Demos from a September 2023 chat planning a history of asynchronous JavaScript. ' +
+      'Many of its topics went into the RSC series\' "Reviving Thenables" draft; he was ' +
+      '"flirting with combining the series with the RSC stuff as the culmination" (sitting 8). ' +
+      'Inside the blog\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
@@ -944,9 +963,11 @@ export const projects = [
     backupPath: 'projects/2023-09_fetch-upload-progress',
     stars: 1,
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Test of getting upload progress events from the fetch API.',
+    authorship: 'His own (20 commits, 2023-09-04); the README credits ChatGPT for the openssl ' +
+      'line, the first trace of chat use in the backup.',
+    summary: 'A small fetch wrapper that reports upload progress by streaming the request body, ' +
+      'with an HTTP/2 test server and tests; Chromium only. astro-upload, the June try with a ' +
+      'service worker, is told inside it (sitting 8).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -961,14 +982,17 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2023-09_node-streams',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Progressively expanded Node.js Writable, Transform and Duplex stream demos.',
+    authorship: 'Two halves. A 2023-09-21 ChatGPT chat seeded by his pastes of Node\'s stream ' +
+      'implementer docs, mostly the assistant\'s demos; one message pastes a rewritten JSON ' +
+      'validator, which the backup\'s notes call his. The 2025 half is files he copied by hand ' +
+      'from later chats, since deleted, including a copy of that validator with two bugs fixed.',
+    summary: 'Node.js and web streams learning demos: Writable, Duplex and Transform examples ' +
+      'from the 2023 chat, and a 2025 curriculum recovered by hand.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['promise-stream'],
+    lineage: [],
     questions: [],
   },
   {
@@ -977,8 +1001,7 @@ export const projects = [
     started: '2023-10',
     backupPath: 'snippets/2023/2023-10-31_chatgpt_class-desugaring-examples',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
+    authorship: 'Chat output answering his questions; he used it to learn.',
     summary: 'ES6 class syntax beside equivalent constructor and prototype code.',
     tier: 'archive',
     lenses: [],
@@ -996,13 +1019,14 @@ export const projects = [
     liveRepo: '~/repos/node/droxy',
     stars: 2,
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Smaller sibling of jessquery.',
-    tier: 'timeline',
+    authorship: 'His own, three commits (2023-10-16 to 21), cut down from jessquery of the same ' +
+      'weeks: its index.js keeps the queue and the Proxy, without the priority queue.',
+    summary: 'jessquery\'s "scrawny kid brother": 26 of its 43 methods in one 374-line file, ' +
+      'about 2kb. Inside jessquery\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
+    demo: 'none',
     lineage: ['jessquery'],
     questions: [],
   },
@@ -1014,7 +1038,7 @@ export const projects = [
     liveRepo: '~/repos/node/jessquery',
     stars: 118,
     origin: 'original',
-    authorship: 'Jesse\'s own library (2023; droxy\'s core.js keeps the 2023 queue and proxy). ' +
+    authorship: 'Jesse\'s own library (2023; droxy\'s index.js keeps the 2023 queue and proxy). ' +
       'The repo is now v3 (2026-07: signals, sanitizer, a v4 design doc), built with agents.',
     summary: 'Zero-dependency Proxy-wrapped DOM handle (~4.4kb); its real invention is a ' +
       'per-handle async command queue, so .wait(), .transition() and promise arguments ' +
@@ -1032,9 +1056,8 @@ export const projects = [
     started: '2023-11',
     backupPath: 'projects/2023-11_dontlookatme',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Joke repository with no recorded purpose.',
+    authorship: 'A Next 14 starter with Prisma and valibot installed; nothing written.',
+    summary: 'An unstarted project ("tingle"), private on GitHub.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1048,15 +1071,18 @@ export const projects = [
     started: '2023-11',
     backupPath: 'projects/2023-11_jessedit-prototype',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'SolidJS learning prototype of an editor, planned to become a template.',
-    tier: 'timeline',
+    authorship: 'His own, on a SolidStart scaffold, with nine server$ wrappers around Prisma ' +
+      'calls. He met the idea in Ryan Carniato\'s streams, from early 2023 (sitting 8).',
+    summary: 'SolidStart and Prisma prototype of the blog\'s threaded comments, built 2023-04-01 ' +
+      'to 03 (by its migrations) and pushed 2023-11-06; CommentItem moved into the blog on ' +
+      '2023-04-04. Its tracked .env and dev.db are scrubbed first (sitting 8). Inside the ' +
+      'blog\'s card (sitting 8).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['make-a/router'],
-    questions: ['Did the RPC idea from Solid\'s server$ originate here?'],
+    lineage: ['jesseddit'],
+    questions: [],
   },
   {
     id: 'snippet-chatgpt_pre-es6-constructors-vs-classes',
@@ -1064,8 +1090,8 @@ export const projects = [
     started: '2023-12',
     backupPath: 'snippets/2023/2023-12-25_chatgpt_pre-es6-constructors-vs-classes',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
+    authorship: 'Chat output answering his questions ("just code"); a follow-up to the October ' +
+      'chat, used to learn.',
     summary: 'Pre-ES6 constructors and prototype inheritance compared with ES6 classes.',
     tier: 'archive',
     lenses: [],

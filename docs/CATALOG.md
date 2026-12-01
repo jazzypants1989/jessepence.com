@@ -67,7 +67,10 @@ Three motifs fit the evidence better, and each is visible in every year:
 1. **Rebuild it to understand it.**
    - The terpene reference guide was built three times in five repos (API demo and wiki, server
      and beta, ref-guide "Version 3.0") and the e-commerce store five times (ecommerce1,
-     ecommerce-mongo, ecommerce2, deno-real-store, electric-larrys). Then rsc-from-scratch,
+     ecommerce-mongo, ecommerce2, electric-larrys, and the blog's demo shop, which
+     deno-real-store carries; no store code was found in it). After into-the-future the plan
+     was the shop "built in all the different front-end frameworks": React, Solid and Lit
+     versions were lost with the drive (sitting 8). Then rsc-from-scratch,
      cra-killer (one shop routed four ways, which JLarky then ran unchanged under Vite and Astro),
      and react-state-management (one cart built three ways, "I picked Jotai").
    - In 2024 he cloned zod (validator), express (wowter, cookies), `ws` (websocket), jest
@@ -78,7 +81,9 @@ Three motifs fit the evidence better, and each is visible in every year:
    after View Transitions shipped in Chrome 111 (March 2023), when no other browser had either. In
    his words: "I was much earlier, but I hate publishing unpolished work" (`decisions.md`,
    sitting 2). Also streaming fetch uploads, Service Worker + BroadcastChannel,
-   WAAPI, Solid's `server$`, Declarative Shadow DOM and the CSS Custom Highlight API.
+   WAAPI, Solid's `server$`, Declarative Shadow DOM and the CSS Custom Highlight API. He met
+   `server$` in Ryan Carniato's streams, from early 2023: "He was way ahead of his time with most
+   of his ideas" (sitting 8).
 3. **Own the small-library form.** jessquery (118★), astro-docs-template, droxy, then statedom,
    no-decoration and make-a.
 
@@ -232,24 +237,62 @@ display, and he overruled none. How cards are drawn is the `app` unit's.
   electric-larrys' write-up.
 - **Found on the way:** no terpene code reached electric-larrys (`git log -S`), and the store
   sold ordinary goods. The client-side-routing series was first committed on 2022-12-08 to 14,
-  not in 2023 as the jesseddit entry says. Check that before the 2023 sitting.
+  not in 2023 as the jesseddit entry said (corrected on sitting 8).
 - **What 2022 taught him** is in his words in `decisions.md`: the frameworks' similarities, and
   how hard it was "to just pick the popular framework and not worry about the underlying
   abstractions". He invited follow-up questions: "Feel free to ask some leading questions if you
-  think we need more details." The timeline-2023 sitting carries a few, still neutral, with real
-  alternatives.
+  think we need more details." Sitting 8 asked two, with
+  his answers in the 2023 section below.
+
+## The 2023 timeline (settled on sitting 8)
+
+His answers are in `decisions.md`, under "Sitting 8". The placing is the agent's proposal, which
+he took as proposed: "a little messy, but pretty close to accurate and not worth correcting any of
+the little things". How cards are drawn is the `app` unit's.
+
+- **On the timeline, one line each:** myxa, the 2023 jessepence.com, fetch-upload-progress,
+  vscode-theme (for his mild deutan colour-blindness), node-streams and deno-real-store.
+- **Inside other cards** (archived, named on the card, lineage pointing to it):
+  - the blog's card: into-the-future (its demo repo), the async-JS chat plan, and
+    jessedit-prototype (the comments' prototype, after its scrub);
+  - the React router's card: navigation-api-view-transitions (its first draft) and the two copies
+    of Maxi Ferreira's View Transitions demo;
+  - jessquery's card: droxy. rsc-from-scratch's card: tiny-rsc. fetch-upload-progress's line:
+    astro-upload. The 2023 site's line: jovialpenguin.com.
+- **Archive:** nextjs-test and astro-bug-report (repros, bug not recorded), dontlookatme, the
+  gist, and the two class chats.
+- **The year is the year he wrote** (*agent's reading*, not overruled). client-side-routing had
+  about 29k words by 2022-12-18; into-the-future about 26k by 2023-05-13; the RSC series'
+  "Reviving Thenables" draft reached 17,502 words on 2023-12-23 and was cut to its intro the same
+  day. Many of the async-JS plan's topics (2023-09-17) are that draft's headings by 09-29. He was
+  "flirting with combining the series with the RSC stuff as the culmination".
+- **In his words:** routing was the first abstraction to stop feeling mystical, once CSR "boiled
+  down to a hash table of functions". Writing the blog is what ended the stack-a-week autumn. The
+  writing and the demos fed each other. In autumn 2023 he used chat in all the ways offered, "by
+  the day".
+- **myxa's name:** "just looking for free 4 letter names on npm", read as "myxed together".
 
 ## Cleanup before a piece is shown
 
-- **The exposed 2022 strings** (sitting 7). He checks MongoDB Atlas first, deleting any user or
-  cluster still alive. Then one session he clears:
+- **The exposed 2022 and 2023 strings** (sittings 7 and 8). He checks MongoDB Atlas first,
+  deleting any user or cluster still alive. Then one session he clears:
   - removes the Atlas string from terpene-api-demo's `server.js:6`;
   - removes react-portfolio's phone number (`src/components/contact/Contact.jsx:45`) and its CV;
   - rewrites them out of terpene-api-demo's, crud-example's and react-portfolio's histories,
     and force-pushes.
 
+  The same session also takes the two 2023 repos (sitting 8):
+  - nextjs-test: the commented-out login with his email and a plaintext password
+    (`src/app/login/page.tsx:10-12`), and the shop's owners and town in its metadata
+    (`src/app/layout.tsx:8-13`). Before that he changes the password wherever it is real;
+  - jessedit-prototype: its tracked `.env` and `prisma/dev.db`, never opened here;
+  - and rewrites both histories.
+
   The backup keeps the originals. The course's `config/.env` in quotebook and todo-mvc-auth-local
   and jessbook's Firebase web keys stay as they are. Never open the `.env` files.
+
+  jessepence.com's own phone number, gmail and CV stay public: the new site shows them (sitting
+  8). He chose that knowing react-portfolio's scrub then removes a number his site still shows.
 
 - **statedom's entry throws on import.** `src/match.js:9` imports `isReactiveGetter` from
   `./state.js`, but it lives in `./guards.js`, so `import "statedom"` fails (found on sitting 4,
@@ -443,8 +486,8 @@ is the first question of the `app` unit.
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
 **About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
-surveys, and so do the 2022 entries (sitting 7). The other 66 timeline and archive entries still
-carry one template sentence per `origin`, until their year's sitting. For
+surveys, and so do the 2022 and 2023 entries (sittings 7 and 8). The other 44 timeline and
+archive entries still carry one template sentence per `origin`, until their year's sitting. For
 chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
 assistant. It is told in general terms, never line by line. Both should be corrected as he walks
 through them.
