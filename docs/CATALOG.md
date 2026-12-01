@@ -188,9 +188,9 @@ lens sittings redo the "Lead with" column on that basis.
     the schema defaults (`prisma/schema.prisma:580-608`).
   - Skip `.claude/worktrees/`, and leave one profane commit message about Vercel unquoted.
 - **jessedit.tech's comments:** the routes trusted an unsigned cookie and a `userId` from the
-  request body (`src/pages/api/comment.ts:58`, `:70`). The fix is on branch `fix/comment-auth`
-  in `~/repos/jesseddit`, uncommitted and not deployed (2026-11-30). The bug and its fix could be
-  a short piece on the backend/security lens.
+  request body (`src/pages/api/comment.ts:58`, `:70`). The fix is merged to jesseddit's main
+  (`111c802`), but not pushed or deployed (2026-11-30). The bug and its fix could be a short
+  piece on the backend/security lens.
 - **Private repos:** statedom, make-a and react-router-navigation-viewtransitions are private on
   GitHub. Each is read for what should not be public, cleaned up, then made public (his choice,
   sitting 2). The revive unit schedules them.
