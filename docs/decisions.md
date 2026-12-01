@@ -677,3 +677,88 @@ Options: as a tutor; for drafts he then fixed; as faster docs; all of those, by 
 in 2023; can't say.
 
 He chose **All of those, by the day**.
+
+## Sitting 9: the 2024 timeline (2026-12-01, `sitting-1796165838882-0372`)
+
+The decided rows on that page were the agent's archaeology. They covered:
+- new summaries and authorship for the 18 unreviewed 2024 entries, in general terms;
+- validator's open question (neither validator nor type-check continues the other), its
+  18 chats, and its lineage from rpc and to make-a's schema as an echo;
+- forms' lineage to validator dropped, and wowter's "runtime adapters" as built dropped;
+- wowter told as a named predecessor of make-a's router, with no code carried;
+- rpc as his design and three unfinished attempts, leading to validator;
+- sanitize-prollyfill's dates, concurrently to the archive, and web-components-ssr's lineage to
+  the streaming parser;
+- six snippets no longer called an assistant's answer, and the theme chats as one thread;
+- two cleanup notes.
+
+He overruled none, and moved one card on the board (below). They are in `catalog/projects.js`
+and `CATALOG.md`, not here.
+
+### What was the first half of 2024?
+
+As asked: the backup has 22 chats from January to July and no repo but the kata; the blog has
+no commit between 2023-12-23 and November 2026. Options: writing the RSC series; building in
+the editor, without chat; kata, reading and watching; mostly away from code; a mix of these;
+can't say.
+
+He chose **A mix of these**, and wrote:
+
+> mostly RSC series and experimenting with the react codebase
+
+### Do wowter, rpc and validator join the rebuilt 2024 framework, or stay timeline lines?
+
+As asked: the rebuild chosen after sitting 4 has no router, no typed calls and no schema
+validation, and the 2024 files hold a version of each. Options: all three join the rebuild;
+some of them join; none join; decide in the revive unit.
+
+He chose **All three join the rebuild**, and wrote:
+
+> Maybe we have a rebuilt version for each year where you see which parts were supposed to go
+> where and the progression of my vision/ambition?
+
+### Where do the 18 entries go?
+
+The board proposed four lines of their own (wowter, rpc, validator, forms), eight entries
+inside other cards and six in the archive. He answered **As I moved them on the board**. His
+board is the proposal with one move: concurrently from the archive to "inside another card".
+The board did not ask which card. Asked in chat (options: wowter's line; the rebuilt 2024
+framework; its own line after all; back to the archive), he chose **The rebuilt 2024
+framework** (2026-12-01).
+
+### Which library was the Sanitizer prollyfill for?
+
+As asked: its brief says "a dom manipulation library". Options: jessquery; droxy; another
+library; can't say.
+
+> jessquery
+
+### Was wowter published to npm?
+
+As asked: its `package.json` says version 1.0.11. Options: yes, and the line may link it; yes,
+but leave it unlinked; no; can't say.
+
+> Yes, and the line may link it
+
+### What was DynamicForm (forms) built for, if anything in particular?
+
+> An RSC native form library, but I was already thinking about how something like that would
+> fit into my budding framework. It naturally follows from type-safe RPC's.
+
+### Where did "no regex" come from, if you remember?
+
+> It's just one of those things where the more I learn it and understand it, the more I hate
+> it. There's no reason for it to be so abstruse.
+
+### What did 2024's work leave him with?
+
+As asked: on 2026-11-30 he said he "was rarely happy with the result that I got from the LLMs
+until this year"; in October 2024 he opened 137 chats. Options: how each part works inside;
+how to work with a model; what the framework should be; all three; something else; can't say.
+
+He chose none and wrote:
+
+> This was around the turning point when I felt like I was gaining some mastery as I was
+> digging deep into the intricacies of modern JS frameworks. After months of studying them, I
+> found that I actually didn't like how RSC's were implemented, but I didn't really have a
+> good idea of what I thought would be better.

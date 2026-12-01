@@ -62,6 +62,14 @@ to think of how to evolve myxa into a type-safe, full stack framework-- sorta th
 of what become make-a. I was trying to figure out how to do something like RSCs but more flexible
 and fun." So the third step was attempted in 2024 as separate pieces, and built only as make-a.
 
+The 2024 files put the aim on record by early September: the Wowter Claude Project's
+instructions end "Ultimately, this will serve as the backend for my full-stack framework"
+(`2024-07_wowter/versions/2024-09-04_claude-project_wowter-project-files/PROJECT_INSTRUCTIONS.md:22`).
+What the year was, in his words on sitting 9: "This was around the turning point when I felt
+like I was gaining some mastery as I was digging deep into the intricacies of modern JS
+frameworks. After months of studying them, I found that I actually didn't like how RSC's were
+implemented, but I didn't really have a good idea of what I thought would be better."
+
 Three motifs fit the evidence better, and each is visible in every year:
 
 1. **Rebuild it to understand it.**
@@ -111,8 +119,9 @@ anyway:
 | websocket: RFC 6455 by hand; 30 s ping, 10 s timeout, 1 MB message limit (`wws.js:24-32`) | **The same defaults reappear** in transport's server (`src/server/frames.js:19-20`, `upgrade.js:13`). These are common values, nothing in make-a cites the 2024 code, and its comments cite a "WebSocket synthesis" of 2025-12-17 (`src/websocket/heartbeat.js:20-23`). So do not say "carried over". |
 | HTTP/WebSocket/SSE transport strategies (promise-stream, 2024-10-25) | Transport's carriers: `pair`, `spawn`/`stdio`, `events` (SSE), `lines`, `socket` (WebSocket). HTTP is the server and `call`, not a carrier. `src/sse`, `src/websocket` are the earlier code. |
 | A regex-free `Lexer` and Match (Jan 2025), pasted into the 2025-12-23 streaming-parser chat | `@make-a/parser`, begun the next day (`818e2031`, 2025-12-24). Its classic layer keeps `Stream.from`, `Rule.create`, `Lexer.create`, `oneOrMore`; the stream class is `TransformParser`. **The one carryover the files prove.** |
-| wowter's regex route matching, then a regex-less trie router (snippet, Oct 2024) | make-a `router/src/radix.js` |
-| validator, switched from TypeScript to JSDoc (2024-10-07) | make-a `schema`; JSDoc with `.d.ts` files across make-a and pairwork |
+| wowter's regex route matching (2024), and a trie router an assistant wrote to his "no regex at all" (Oct 2024, never reused) | make-a `router/src/radix.js`. No code carried: make-a's router research cites Hono's trie. The backup's copy of make-a's roadmap names it ("Update wowter", `docs/ROADMAP.md:120`); today's does not. The rule came back as make-a's "No regular expressions, anywhere" (`docs/v1/STANDING.md:35`). |
+| validator, switched from TypeScript to JSDoc (2024-10-07) | make-a `schema`; JSDoc with `.d.ts` files across make-a and pairwork. The same `ValidationError` steps and `createSchema` (`validator.js:3-19`, `modules/schema/src/core.js:232-256`), and `safeParse`, `.strict()`, `.passthrough()`, which Zod also has. An echo: no handover is recorded. |
+| web-components-ssr: a component parser on a `TransformStream` (2024-12-31) | A second fragment in the 2025-12-23 streaming-parser chat (`recovered/original-parser-fragment.js`): the same `summarizeResources` and nested `processTemplate`, plus a `TemplateBoundaryFinder` that is also in make-a's archived `parser/prototypes/001.js:42`. *Agent's reading:* the same parser, further along. |
 | Match / type-check (Dec 2024 – Jan 2025) | The same habit (JSDoc-typed guards in plain JS) in statedom's `guards.js`. No shared names or API. |
 | test-framework over `node:test`, BrowserTestController | The same goal in make-a's `runner` (Chrome over CDP) and `@make-a/test` (runs `node --test`, reads TAP). No shared names or API. |
 | ai-plan: code in `~/repos/example` (2026-08-27, by the backup), then five plans and three syntheses in make-a's `docs/research/agents/ai-plan` (2026-09-11 to 09-13, by file times) | maestro (first commit 2026-09-13), renamed pairwork on 2026-11-07; make-a's agent modules, which pairwork is to move onto |
@@ -123,6 +132,11 @@ agents in 2025–26, and arrived at similar designs. Checked on sitting 4, row b
 is the one proven carryover. The promise and carrier rows are the same idea in new forms. The
 websocket numbers match but are unproven, and the Match and test-framework rows are the same
 habit only. Tell it as echoes, with the parser as the one thread the files show.
+
+Sitting 9 found that thread has a second strand. The component parser of New Year's Eve 2024
+shares two functions with the other fragment he pasted on 2025-12-23, and asked there whether
+it drove the design he answered: "Just one example that was one of the original driving
+forces." He also wrote in that chat: "I can't remember my original mindset!"
 
 ## The lenses (draft picks; *agent's proposal*)
 
@@ -187,6 +201,12 @@ lens sittings redo the "Lead with" column on that basis.
   promise-stream and the websocket as its wire), told openly as rebuilt. Its write-up walks the
   2024–25 code as it was, and ends at make-a's parser. websocket and promise-stream keep their
   own rows on the other lenses, and on this one, as parts of the same rebuild.
+
+  **wowter, rpc and validator join it** (his choice, sitting 9), so the rebuild gains a router,
+  typed calls and schemas, each written from its 2024 version. He added an idea, as a question:
+  "Maybe we have a rebuilt version for each year where you see which parts were supposed to go
+  where and the progression of my vision/ambition?" It is open, and the revive unit asks it.
+  concurrently is named on the rebuild's card (his choice, sitting 9); it is not rebuilt.
 - **Backend/security: settled on sitting 6.** He kept the proposed order and struck nothing:
   homelab, make-a, wedding, open-feed, jessedit.tech's comment fix, websocket, crypto and
   cookies, promise-stream, match and type-check. How each is told:
@@ -272,6 +292,55 @@ the little things". How cards are drawn is the `app` unit's.
   the day".
 - **myxa's name:** "just looking for free 4 letter names on npm", read as "myxed together".
 
+## The 2024 timeline (settled on sitting 9)
+
+His answers are in `decisions.md`, under "Sitting 9". The placing is the agent's proposal with
+one move of his: concurrently, from the archive to inside another card. How cards are drawn is
+the `app` unit's.
+
+- **The year is the year of the pieces** (*agent's reading*, not overruled). The exports hold
+  269 chats dated 2024: 22 from January to July and 137 in October. 125 left code in the
+  backup, and 132 more are empty shells. No repo has a 2024 commit of his but codewars-demo.
+  From late July he worked on his own version of a framework's parts, one at a time.
+- **January to July**, in his words: "mostly RSC series and experimenting with the react
+  codebase". The files add five January chats asking for a history of RPC, GUIs and
+  multithreading, and forms in March.
+- **On the timeline, one line each:**
+  - forms (March): "An RSC native form library, but I was already thinking about how something
+    like that would fit into my budding framework. It naturally follows from type-safe RPC's."
+  - wowter (July to September). It is on npm, and its line may link it.
+  - rpc (September 17 to 21).
+  - validator (September 25 to October 7).
+
+  The last three also join the rebuild (above).
+- **Inside other cards** (archived, named on the card, lineage pointing to it):
+  - wowter's line: the trie router.
+  - the rebuilt 2024 framework's card: concurrently, named as the command runner of the same
+    autumn (his move on the board, and his choice of card in chat).
+  - jessquery's card: sanitize-prollyfill, written for jessquery (his answer) in June 2024,
+    never imported, and overtaken by 3.0's own sanitizer.
+  - the streaming parser's card: web-components-ssr, as the earlier of its two recovered
+    fragments.
+  - type-check's card: the three theme-switcher chats of 2024-12-24 to 12-26. Its first chat
+    opens three hours after the first of them. No code crosses into the January library.
+  - codewars-demo's line: the two kata chats of December 2024.
+- **Archive:** the MVC explainer, async-blocking, destructuring-this-binding,
+  variable-name-logger and constructor-defaults.
+- **Authorship, in general terms** (*agent's reading* of the chats). In most of these he
+  brought code that ran or a written design, ran what came back, and said when it was wrong.
+  The last version in a chat often does not run: concurrently's is cut off at line 400, and
+  the component parser's prints no scripts. Four are an assistant's code to his brief: the
+  prollyfill, the trie router, the component parser and the MVC explainer.
+- **"No regex"** runs from the slots chat (2024-08-03) through the trie question and the
+  component parser to make-a's rule. In his words: "the more I learn it and understand it, the
+  more I hate it. There's no reason for it to be so abstruse."
+- **One working folder.** The editor errors he pasted place validator, promise-stream and, in
+  January 2025, the LRU and Match tests in a folder named wowter. The websocket files were in
+  another. On 2025-01-07 he described the whole as "a fully featured full-stack framework"
+  with "a fully-featured, type-safe websocket implementation and RPC system". *Agent's
+  reading:* that RPC system may be a later version than the three September chats, lost with
+  the drive.
+
 ## Cleanup before a piece is shown
 
 - **The exposed 2022 and 2023 strings** (sittings 7 and 8). He checks MongoDB Atlas first,
@@ -307,9 +376,23 @@ the little things". How cards are drawn is the `app` unit's.
   The pastes import a `./Utils.js` that is not in the backup. Match takes a regex `pattern`
   (`Match.main.baseline.js:150`), which make-a's rule now forbids, so decide whether the rebuild
   keeps it.
+
+  The three parts added on sitting 9 start from, and each has gaps to fix first:
+  - wowter: the 2024-09-04 Project files (`2024-07_wowter/versions/2024-09-04_claude-project_wowter-project-files/`),
+    which run on Node 26. The matcher builds a `RegExp` per route on every request
+    (`Router.baseline.js:212-240` in the 08-27 paste), the same regex question as Match's. The
+    two adapter chats' output does not run from what the backup holds.
+  - rpc: his design message (`2024-09_rpc/versions/2024-09-19_claude_rpc-architectures-and-lib/rpc-ceremony-design.md`).
+    In that folder's `server.js:68-79` the global `onError` reads `response.method`, which is
+    never set.
+  - validator: `2024-09_validator/versions/2024-10-07_claude_jsdoc-conversion/`. `validator.d.ts`
+    has no export, so it loads only when renamed; one type error is left at `validator.js:287`
+    (`literal`), and `literal.patch.js` was never folded in.
 - **The chat-era folders:** every `NOTES.md` carries a private chat link, which comes out of any
   public copy. test-framework's `docs/` and the node-test-guide files reproduce Node's
-  documentation, so leave them out.
+  documentation, so leave them out. Pasted editor errors carry his old machine's project path
+  (for one, `validator.baseline.js:155-225` in validator's `simple-validator-redesign` folder),
+  and the theme baselines hold his site's CSS: both stay out too (sitting 9).
 - **The AI lens, before any of it is public:**
   - local-models: the hard-coded home paths (`scripts/next_edit.js:15`,
     `scripts/fim_quality.js:14`), the ledger's transcript paths, and the mined eval tasks
@@ -480,14 +563,18 @@ Jesse asked for archaeology over recall ("your guess is going to be as good as m
 
 ## Waiting on Jesse
 
-Nothing cross-cutting. Q11 of the first list (whether the portfolio becomes a make-a driving app)
-is the first question of the `app` unit.
+1. **A rebuilt version for each year?** His idea on sitting 9, put as a question. The revive
+   unit asks it, against the time left before January.
+
+Q11 of the first list (whether the portfolio becomes a make-a driving app) is the first question
+of the `app` unit.
 
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
 **About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
-surveys, and so do the 2022 and 2023 entries (sittings 7 and 8). The other 44 timeline and
-archive entries still carry one template sentence per `origin`, until their year's sitting. For
+surveys, and so do the 2022, 2023 and 2024 entries (sittings 7 to 9). The other 26 timeline and
+archive entries (20 from 2025, 6 from 2026) still carry one template sentence per `origin`,
+until their year's sitting. For
 chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
 assistant. It is told in general terms, never line by line. Both should be corrected as he walks
 through them.

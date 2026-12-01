@@ -50,7 +50,8 @@ export const projects = [
     authorship: 'His own solutions to Codewars\' kata, with his notes and amend.js, a script ' +
       'that sets commit dates by hand (89636bb).',
     summary: '222 Codewars kata solutions with his notes, 2022 to 2024. Shown by its span only, ' +
-      'since its commit dates were set by hand.',
+      'since its commit dates were set by hand. Two kata chats of December 2024 are told inside ' +
+      'it (sitting 9).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -1107,30 +1108,42 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2024-03_forms',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'DynamicForm library generating fields and buttons from a schema.',
+    authorship: 'A React form library he pasted whole into two chats on 2024-03-31, "going ' +
+      'relatively well so far", asking how to add selects, radios and ranges. Both replies ' +
+      'sketched valibot features that do not exist ("that\'s not how valibot works."). Four more ' +
+      'files were copied out of deleted chats in 2025; two of them read as assistant drafts ' +
+      '(agent\'s reading).',
+    summary: 'DynamicForm: a React form (fields, labels, errors, action buttons) generated from ' +
+      'a valibot schema, with server-action style submits; March 2024. In his words (sitting 9): ' +
+      '"An RSC native form library, but I was already thinking about how something like that ' +
+      'would fit into my budding framework. It naturally follows from type-safe RPC\'s."',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
-    lineage: ['validator'],
+    demo: 'none',
+    lineage: [],
     questions: [],
   },
   {
     id: 'sanitize-prollyfill',
     name: 'sanitize-prollyfill',
     started: '2024-06',
+    ended: '2025-08',
     backupPath: 'projects/2024-06_sanitize-prollyfill',
-    origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Prollyfill attempt for the HTML Sanitizer API.',
+    origin: 'assistant-answer',
+    authorship: 'An assistant\'s code to his brief: he pasted MDN\'s text ("Browsers have ' +
+      'temporarily stopped allowing this API"), set the rules (no dependencies, fully featured, ' +
+      'check before touching the prototype), ran it and reported a failure. The kept file is the ' +
+      'reply to his one-minute return on 2025-08-29.',
+    summary: 'Dependency-free prollyfill of the HTML Sanitizer API (setHTML, Sanitizer, ' +
+      'parseHTML), 583 lines, written for jessquery (his answer, sitting 9) on 2024-06-18 and ' +
+      'revised against the 2025 draft. jessquery never imported it, and its 3.0 replaced setHTML ' +
+      'with its own sanitizer. Inside jessquery\'s card (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
-    lineage: [],
+    demo: 'none',
+    lineage: ['jessquery'],
     questions: [],
   },
   {
@@ -1141,9 +1154,17 @@ export const projects = [
     backupPath: 'projects/2024-07_wowter',
     liveRepo: '~/repos/node/wowter',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Router with route patterns, middleware and runtime adapters.',
+    authorship: 'His design and his router: "this router I built for Node", pasted into each ' +
+      'adapter chat, and a Claude Project whose instructions are his requirements (one adapter ' +
+      'per runtime, WHATWG streams, "the backend for my full-stack framework"). Assistants ' +
+      'drafted the adapter split and helpers. He turned down a draft that did not follow his ' +
+      'design, and the route matcher moves between chats in forms no surviving reply contains.',
+    summary: 'A Node router built from nested route objects keyed by path, with express-style ' +
+      'middleware and static serving (July to September 2024), reworked toward one adapter per ' +
+      'runtime; only Node ran. Published on npm (1.0.11), and the line may link it (sitting 9). ' +
+      'Three copies in three shapes: the 2024-09-04 Project files are the fullest router ' +
+      '(agent\'s reading). A named predecessor of make-a\'s router, with no code carried. Joins ' +
+      'the rebuilt 2024 framework (sitting 9).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -1157,13 +1178,14 @@ export const projects = [
     started: '2024-09',
     backupPath: 'snippets/2024/2024-09-01_claude_mvc-mvvm-mvp-todo',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'To-do examples contrasting MVC, MVVM and MVP.',
+    authorship: 'His question ("like I\'m a 10 year old who knows JS"); the assistant\'s ' +
+      'explanation and code.',
+    summary: 'Three small to-do apps contrasting MVC, MVVM and MVP in plain JavaScript. ' +
+      'mvc-todo.js never defines its Todo class.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1174,14 +1196,20 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2024-09_concurrently',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Concurrent command runner for Node with CLI and programmatic API.',
-    tier: 'timeline',
+    authorship: 'He arrived with a 182-line runner that runs (his paste opens the 2024-09-03 ' +
+      'chat) and asked for a programmatic API; an assistant added groups, retries and about ' +
+      'twenty options. He reported one version broken from his terminal. The chat\'s last file ' +
+      'is cut off at line 400 and does not parse.',
+    summary: 'Node command runner with a concurrency cap, coloured prefixed output and ' +
+      'timeouts, as a CLI and as runConcurrently(); one evening in September 2024. The 2025 ' +
+      'recovered one.js is a sibling from a deleted chat. Named on the rebuilt 2024 ' +
+      'framework\'s card, as the command runner of the same autumn (his choice, sitting 9); it ' +
+      'is not rebuilt.',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
-    lineage: [],
+    demo: 'none',
+    lineage: ['match'],
     questions: [],
   },
   {
@@ -1189,15 +1217,21 @@ export const projects = [
     name: 'rpc',
     started: '2024-09',
     backupPath: 'projects/2024-09_rpc',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Survey of RPC designs and a dependency-free JS RPC library.',
-    tier: 'archive',
+    origin: 'mixed',
+    authorship: 'His brief and his design: a 177-line message on per-call hooks, an onRevert ' +
+      'hook and the call shape, with a CORS server and tests pasted in. The three libraries are ' +
+      'assistants\' output, which he found lacking. Reading JSDoc from the source file was his ' +
+      'idea in one chat; two days later he questioned the same idea from another assistant.',
+    summary: 'Four days in September 2024 on a typed, dependency-free RPC system: a survey of ' +
+      'twelve RPC designs from Xerox Courier to React Server Components, then three unfinished ' +
+      'attempts with lifecycle hooks and runtime validation. Its "one source of truth" problem ' +
+      'carries into validator four days later (agent\'s reading; no code). Joins the rebuilt ' +
+      '2024 framework (sitting 9).',
+    tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['make-a/router'],
+    lineage: ['validator'],
     questions: [],
   },
   {
@@ -1207,15 +1241,22 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2024-09_validator',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'JSDoc-driven Zod-like runtime validation with inferred types.',
+    authorship: 'He set the goal (a Zod-like validator in JSDoc, types inferred from the schema, ' +
+      'one source of truth) and carried a working copy from chat to chat, re-pasting it as it ' +
+      'grew to 662 lines. The optional-inference types came in a paste of his; the files do not ' +
+      'say where he got them. Most first drafts of the rest are assistants\', merged, renamed ' +
+      'and reorganised between chats.',
+    summary: 'A small Zod-like runtime validator (string, number, object, optional, union and ' +
+      'more, with parse and safeParse) whose types are inferred from the schema: begun in JSDoc, ' +
+      'rebuilt in TypeScript, and converted back to JSDoc on 2024-10-07, over 18 chats. Its last ' +
+      'state runs, one type error from clean. make-a\'s schema echoes its names and shape, with ' +
+      'no recorded handover (agent\'s reading). Joins the rebuilt 2024 framework (sitting 9).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
     lineage: ['make-a/schema'],
-    questions: ['Does validator or type-check carry the final design?'],
+    questions: [],
   },
   {
     id: 'snippet-claude_async-blocking-demo',
@@ -1223,9 +1264,10 @@ export const projects = [
     started: '2024-10',
     backupPath: 'snippets/2024/2024-10-10_claude_async-blocking-demo',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Async function with an infinite loop still counted as concurrency.',
+    authorship: 'His question and his argument; the demo is the assistant\'s, after he turned ' +
+      'two down.',
+    summary: 'A demo that an async function which never finishes still leaves the event loop ' +
+      'running. It does not contain the blocking loop he asked about.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1239,9 +1281,9 @@ export const projects = [
     started: '2024-10',
     backupPath: 'snippets/2024/2024-10-16_chatgpt_destructuring-this-binding',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Destructured shorthand methods lose this; arrow functions do not.',
+    authorship: 'His questions about the language; the assistant\'s explainer code.',
+    summary: 'Four small files on why destructured methods lose this, with the bind and arrow ' +
+      'workarounds.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1255,14 +1297,17 @@ export const projects = [
     started: '2024-10',
     backupPath: 'snippets/2024/2024-10-17_chatgpt_regexless-trie-router',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Trie-based router with wildcards and params, no regex.',
+    authorship: 'His question and its rule ("no regex at all"); the assistant\'s code, in one ' +
+      'reply, never revised.',
+    summary: 'A trie route matcher with params and catch-alls. Its optional-segment demos print ' +
+      'undefined, and it keeps one regex. Inside wowter\'s line (sitting 9). On the rule, in his ' +
+      'words: "the more I learn it and understand it, the more I hate it. There\'s no reason for ' +
+      'it to be so abstruse."',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['wowter'],
     questions: [],
   },
   {
@@ -1271,9 +1316,10 @@ export const projects = [
     started: '2024-10',
     backupPath: 'snippets/2024/2024-10-31_claude_variable-name-logger',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Helpers logging a variable name with its value.',
+    authorship: 'The Object.keys({ x }) trick is in his question; the helper is the ' +
+      'assistant\'s.',
+    summary: 'A helper that logs a variable\'s name with its value. The arrow variant prints an ' +
+      'empty name.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1329,10 +1375,11 @@ export const projects = [
     name: 'chatgpt_constructor-defaults',
     started: '2024-11',
     backupPath: 'snippets/2024/2024-11-19_chatgpt_constructor-defaults',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Constructor options merged with DEFAULTS, with edge-case tests.',
+    origin: 'mixed',
+    authorship: 'A class and tests he pasted. He tested the assistant\'s warning and showed it ' +
+      'wrong ("That doesn\'t seem to be true:").',
+    summary: 'A test of whether a constructor needs options = DEFAULTS: spreading DEFAULTS and ' +
+      'then options already copes with undefined, null and NaN.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1345,15 +1392,16 @@ export const projects = [
     name: 'claude_sumdigpow-golf',
     started: '2024-12',
     backupPath: 'snippets/2024/2024-12-20_claude_sumdigpow-golf',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Recursive and golfed sumDigPow kata solutions.',
+    origin: 'mixed',
+    authorship: 'Kata solutions he pasted, recursive and then a while loop; the assistant found ' +
+      'a bug and shortened them.',
+    summary: 'Golfed variants of the sumDigPow kata. Inside codewars-demo\'s line (sitting 9), ' +
+      'as kata going on in chat after the repo.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['codewars-demo'],
     questions: [],
   },
   {
@@ -1361,15 +1409,16 @@ export const projects = [
     name: 'claude_uparray-compose',
     started: '2024-12',
     backupPath: 'snippets/2024/2024-12-23_claude_uparray-compose',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'upArray kata with a compose helper and BigInt increment.',
+    origin: 'mixed',
+    authorship: 'The compose helper and the direction are in his messages; the first working ' +
+      'solution and the last bug fix are the assistant\'s.',
+    summary: 'The upArray kata on a compose helper with a BigInt increment. Inside ' +
+      'codewars-demo\'s line (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['codewars-demo'],
     questions: [],
   },
   {
@@ -1377,15 +1426,16 @@ export const projects = [
     name: 'claude_theme-switcher-sync',
     started: '2024-12',
     backupPath: 'snippets/2024/2024-12-24_claude_theme-switcher-sync',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Theme switcher and a sync script for SSR theme initialization.',
+    origin: 'mixed',
+    authorship: 'A theme switcher he pasted; the assistant added a Proxy and createSyncScript.',
+    summary: 'A small theme switcher and a generator for the inline script that applies the ' +
+      'saved theme before first paint. The first chat of the thread. Part of the December 2024 ' +
+      'theme thread, inside type-check\'s card (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['type-check'],
     questions: [],
   },
   {
@@ -1393,15 +1443,16 @@ export const projects = [
     name: 'chatgpt_css-transition-inheritance',
     started: '2024-12',
     backupPath: 'snippets/2024/2024-12-26_chatgpt_css-transition-inheritance',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'HTML repro of inherited CSS transition timing mismatch, with fix.',
+    origin: 'mixed',
+    authorship: 'A repro page he pasted; the explanation is the assistant\'s, and unverified.',
+    summary: 'A minimal repro of a colour transition that runs at double speed one way when ' +
+      'transition is set on every element. Part of the December 2024 theme thread, inside ' +
+      'type-check\'s card (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['type-check'],
     questions: [],
   },
   {
@@ -1409,15 +1460,16 @@ export const projects = [
     name: 'claude_theme-color-transitions',
     started: '2024-12',
     backupPath: 'snippets/2024/2024-12-26_claude_theme-color-transitions',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Theme switcher with harmonized HSL CSS for consistent color transitions.',
+    origin: 'mixed',
+    authorship: 'His site\'s theme CSS and his account of the problem; the assistant harmonised ' +
+      'the HSL values.',
+    summary: 'Theme CSS reworked so colour transitions interpolate evenly. Part of the December ' +
+      '2024 theme thread, inside type-check\'s card (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['type-check'],
     questions: [],
   },
   {
@@ -1494,7 +1546,8 @@ export const projects = [
       'set. The only two .jesse.js files are each one function under a question.',
     summary: 'Runtime type checks and guards (type(), isPlainObject, coercion with an opt-in ' +
       'unsafe path), JSDoc-typed. Part of the same 2024–25 framework pieces as match, and ' +
-      'rebuilt with them.',
+      'rebuilt with them. Its first chat belongs to the December 2024 theme-switcher thread, ' +
+      'told inside it (sitting 9); no code crosses into the January library.',
     tier: 'portfolio',
     lenses: ['devtools', 'backend-security'],
     privacy: 'public',
@@ -1508,14 +1561,19 @@ export const projects = [
     started: '2024-12',
     backupPath: 'projects/2024-12_web-components-ssr',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Server-side rendering experiment for web components.',
+    authorship: 'An assistant\'s code to his idea and rules (no dependencies, no DOM, no regex, ' +
+      'WHATWG streams, small functions); he ran every version and reported back. The last file ' +
+      'still prints no scripts and keeps two regexes.',
+    summary: 'New Year\'s Eve 2024: a streaming parser that pulls styles, scripts and nested ' +
+      'template literals out of web-component source, for server rendering with no DOM. It ' +
+      'shares two functions with a fragment he pasted into the 2025-12-23 streaming-parser chat, ' +
+      'where he called it "one of the original driving forces" (agent\'s reading: the same ' +
+      'parser, further along). Inside the streaming parser\'s card (sitting 9).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
-    lineage: [],
+    demo: 'none',
+    lineage: ['streaming-parser', 'make-a/parser'],
     questions: [],
   },
   {
@@ -2023,8 +2081,9 @@ export const projects = [
     started: '2025-12',
     backupPath: 'projects/2025-12_streaming-parser',
     origin: 'mixed',
-    authorship: 'Three fragments he pasted from before the crash, one of them the January ' +
-      '2025 Match byte for byte; the 2025-12-23 rebuild is assistant-written.',
+    authorship: 'Three fragments he pasted from before the crash, one of them the January 2025 ' +
+      'Match byte for byte; another shares two functions with the 2024-12-31 web-components-ssr ' +
+      'parser. The 2025-12-23 rebuild is assistant-written.',
     summary: 'Regex-free streaming parser framework (Match, Stream, Lexer, Rule, Parser), the ' +
       'direct ancestor of @make-a/parser\'s classic layer: make-a\'s parser began the next ' +
       'day, 2025-12-24.',
