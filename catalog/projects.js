@@ -395,16 +395,20 @@ export const projects = [
     backupPath: 'projects/2022-10_electric-larrys',
     liveRepo: '~/repos/electric-larrys',
     origin: 'original',
-    authorship: 'Started by hand in 2022; the 2026 rework (Next 15, Prisma 7, Stripe, Puck, ' +
-      'Playwright, 273 commits, a 28-slice roadmap with ADRs) is agent-built to his design.',
-    summary: 'Multi-tenant self-hosted storefront, the e-commerce thread since 2022; to be ' +
-      'built in several frameworks as a comparison.',
+    authorship: 'Started by hand in 2022 for a close friend\'s store, which took real orders ' +
+      '(149 commits to 2023-04, no trailers). The 2026 rework (Next 16.3 preview, Prisma 7, ' +
+      'Stripe, Puck, Playwright, 128 commits, 125 with Claude trailers, a phased roadmap with ' +
+      '15 ADRs) is agent-built to his design, and not yet pushed.',
+    summary: 'Multi-tenant self-hosted storefront grown from a friend\'s since-closed shop: one ' +
+      'deploy serves many stores, pages composed in Puck, payments through Stripe, manual or ' +
+      'Adyen, tenants isolated by Postgres RLS. To be built in several frameworks as a ' +
+      'comparison (pairwork/prompt.md:284).',
     tier: 'portfolio',
     lenses: ['fullstack'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Was the store for a real shop, and did it ever ship?'],
+    questions: [],
   },
   {
     id: 'jessbook',
@@ -575,8 +579,9 @@ export const projects = [
     backupPath: 'projects/2022-11_jesseddit',
     stars: 2,
     origin: 'original',
-    authorship: 'Jesse\'s own prose: about 65k words of MDX; Astro SSR with Solid islands and ' +
-      'a Prisma-backed comment system.',
+    authorship: 'Jesse\'s own prose: about 65k words of MDX; Astro SSR with Solid islands, a ' +
+      'GitHub login and threaded comments on Prisma (2022-12 to 2023-11). 97 commits, one ' +
+      'with a Claude trailer (the 2026-11-05 self-host).',
     summary: 'The tech blog (jessedit.tech, Astro 3.5, self-hosted on vps1 since 2026-11-05): ' +
       'client-side-routing (15 posts) and into-the-future (9), 54k words written Apr-Dec 2023; ' +
       'the RSC series has 3 posts live, over 30k more words of drafts in git history, and ' +
@@ -1234,15 +1239,15 @@ export const projects = [
       'one-line catch. His 10-13 paste says both versions worked (server.baseline.js:1, ' +
       ':268).',
     summary: 'Out-of-order streaming: a page goes out with placeholders, each promise fills in ' +
-      'as it settles, over HTML, JSON, WebSocket or SSE; promises serialized as stand-ins.',
+      'as it settles, over HTML, JSON, WebSocket or SSE; promises serialized as stand-ins. ' +
+      'The 2024 versions await in source or array order; it is to be finished before it is ' +
+      'shown (his choice, sitting 3).',
     tier: 'portfolio',
     lenses: ['fullstack', 'devtools', 'backend-security'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['make-a/serialization', 'make-a/view'],
-    questions: [
-      'Finish settle-order streaming before showing it, or show it as it stands?',
-    ],
+    questions: [],
   },
   {
     id: 'websocket',
@@ -1766,18 +1771,18 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
-      'his, little of the code is hand-typed.',
+      'his, little of the code is hand-typed. 205 commits, 169 with trailers; the 36 without ' +
+      'are its first two days, and the first already holds a whole v1 (agent\'s reading: ' +
+      'from the 2025-10-07 chat version).',
     summary: 'Local invoicing app with zero dependencies (bare Node server, vanilla JS, JSON ' +
-      'database), unit and end-to-end tests, CSV import and export; in real use.',
+      'database), 14 unit and 6 end-to-end test files (headless Chrome through ../make-a), ' +
+      'CSV import and export; made for his own printed invoices, in real use.',
     tier: 'portfolio',
     lenses: ['fullstack'],
     privacy: 'scrubbed',
     demo: 'needs-server',
     lineage: [],
-    questions: [
-      'Can a seeded demo database replace the scrubbed client data?',
-      'May the hard-drive crash story be told alongside this project?',
-    ],
+    questions: [],
   },
   {
     id: 'make-a',
@@ -1875,7 +1880,10 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Yet another social media platform (YASMP).',
+    summary: 'A draft protocol for publishing signed, self-hosted feeds, where your identity ' +
+      'is a key and a hub (even a static file server) stores your posts but never speaks for ' +
+      'you; with a zero-dependency Node reference implementation. Redesigned from the ' +
+      '2025-12 chat spec; 233 commits, 2026-07 to 09, all with Claude trailers.',
     tier: 'portfolio',
     lenses: ['backend-security', 'fullstack'],
     privacy: 'public',
@@ -2013,17 +2021,15 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Production RSVP site with zero npm dependencies on node:sqlite and node:http: ' +
-      'email and Twilio services, media metadata, Docker deploys and backups.',
+    summary: 'Production RSVP site with zero npm dependencies and no regex, on node:sqlite and ' +
+      'node:http: Resend email and Twilio texts over native https, a media pipeline, hourly ' +
+      'VACUUM INTO snapshots, Docker deploys. 272 commits, 219 with trailers.',
     tier: 'portfolio',
     lenses: ['fullstack', 'backend-security'],
-    privacy: 'write-up-only',
+    privacy: 'scrubbed',
     demo: 'none',
     lineage: [],
-    questions: [
-      'What can the write-up say about guests and RSVP data?',
-      'May the hard-drive crash story be told alongside this project?',
-    ],
+    questions: [],
   },
   {
     id: 'writing-child-actors-blog-post',

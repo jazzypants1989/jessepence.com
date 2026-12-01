@@ -129,3 +129,99 @@ He chose none and wrote:
 
 > No. By the time I put aside more time to clean it up, Noam had already published his. I was much
 > earlier, but I hate publishing unpolished work. I'm a perfectionist to a fault.
+
+## Sitting 3: the full-stack lens (2026-11-30, `sitting-1796103423565-2a8e`)
+
+The decided rows on that page were the agent's archaeology, and he overruled none of them. They
+covered electric-larrys' figures and its scrub before a push, open-feed's summary, invoicing's
+and wedding's commit and test figures, the crash questions coming off invoicing and wedding, the
+blog's full-stack side, and promise-stream's array order. They are in `catalog/projects.js` and
+`CATALOG.md`, not here.
+
+### A note on the wedding app (written on the page's opening item)
+
+> the wedding app is being made to be anonymized. It's already made so that all the copy can be
+> changed out easily. I think I'm gonna find some fun stock footage to put in the new public repo
+> or something. I'll do that in separate sessions.
+
+### What happens to the live comment bug on jessedit.tech?
+
+Options: fix it in its own jesseddit session; turn comment writes off until it is fixed; leave it
+for the revive unit; take comments off the blog.
+
+He chose none and wrote:
+
+> Just send a sub-agent to fix it and finish merging the branch that updates it to the latest
+> version of astro.
+
+### The wedding repo is public on GitHub. What does "no repo" mean for it?
+
+Options: keep it public, never link it; make it private now; private now, then he looks through
+the tracked files; link it from the write-up.
+
+He chose **Link it from the write-up**, which overturns "no repo" (2026-11-30), and wrote:
+
+> Yeah, I'll finish removing all my stuff from the public repo in the next week or two,.
+
+### Three facts about electric-larrys
+
+A form, as asked: "What was the shop to you?", "Did the 2023 site take real orders?", and "The
+catalog says it is 'to be built in several frameworks as a comparison'. Is that still a plan?"
+
+> A close friend's store.
+
+Real orders: **Yes**. The frameworks comparison: **Yes, still a plan**. He added:
+
+> It's mentioned in some detail in ../pairwork/docs/plan/ and ../pairwork/prompt.md
+
+(`~/repos/pairwork/prompt.md:284`, his words: "I want to build six versions of this using six
+frameworks: NextJS, Astro, Remix, Tanstack Start, and make-a.")
+
+### Which side of make-a does the full-stack lens tell?
+
+Options: one program, server to form (app's actions and refusals); the streaming story, 2024 to
+now; both, actions first; wait until app streams; keep make-a off this lens.
+
+He chose **Both, actions first**, and wrote:
+
+> ../homelab is going to be a big part of the back-end piece of make-a (at least as inspiration
+> if nothing else) and it will be done before january.
+
+### promise-stream: finish settle-order streaming before showing it, or show it as it stands?
+
+Options: show it as it stands, as the 2024 sketch; finish it first; timeline only.
+
+He chose **Finish it first**, and wrote:
+
+> Much of these scraps that were recovered are broken, but there were working versions on my
+> hard drive that were lost. Basically, we're making alternate history in a way. We're not lying
+> and pretending like this was the code that was written a few years ago, but it's something
+> like it and maybe even a little better but in the same spirit. We can even combine a few of
+> the old projects into one new project while still openly talking about the inspirations and
+> such. Does that make sense?
+
+### invoicing: how is the demo shown, since the server has no login?
+
+Options: a live demo on vps1, reset every hour; a demo that runs in the browser; screenshots or a
+short video of a seeded run; write-up and code only.
+
+He chose none and wrote:
+
+> Hmm, whatever you think is prudent and shows off the app in the best way. It's not really super
+> polished. I just needed something that made nice printed invoices with a user interface that I
+> didn't hate haha. It's a little ugly and maybe not the best layou though. So yeah, maybe it
+> should be cleaned up a little bit like everything else.
+
+### wedding: what can the write-up say about guests and RSVP data?
+
+Options: engineering only; engineering plus the schema; schema plus round numbers; schema plus
+screenshots from the demo seed.
+
+He chose none and wrote:
+
+> We can talk about whatever you think is interesting.
+
+### The order of the full-stack lens
+
+He moved make-a to the top: make-a, electric-larrys, wedding, invoicing, open-feed,
+promise-stream, rsc-from-scratch, jessedit.tech. He struck nothing from the lens.

@@ -25,7 +25,8 @@ reading*. Anything not marked as Jesse's decision is a proposal.
   records (checked 2026-12-01; `decisions.md`, Q3).
 - **What may appear publicly in some form:**
   - invoicing, scrubbed of client data
-  - wedding, as a write-up only (no media, no guest data, no repo)
+  - wedding, as a write-up that links its public repo once he has finished anonymizing it
+    (sitting 3, overturning "no repo"; still no media and no guest data)
   - the hard-drive crash and the lost chats
   - meagan-site stays out.
 - **AI assistance** is part of the story but not on every project. In his words: "I've always pushed
@@ -38,6 +39,13 @@ reading*. Anything not marked as Jesse's decision is a proposal.
   that stuff through generalities." The evidence for those generalities is already in the backup:
   his pastes, the assistant rewrites he turned down, and how the code changes from one
   conversation to the next.
+- **Revived work is "alternate history", told openly** (sitting 3). Asked whether to finish
+  promise-stream before showing it, he chose to finish it and wrote: "we're making alternate
+  history in a way. We're not lying and pretending like this was the code that was written a few
+  years ago, but it's something like it and maybe even a little better but in the same spirit. We
+  can even combine a few of the old projects into one new project while still openly talking
+  about the inspirations and such." So a revived piece may be rebuilt or merged with others, and
+  its write-up says what it is rebuilt from and when.
 
 ## The throughline (*agent's reading*)
 
@@ -106,7 +114,7 @@ agents in 2025–26, and arrived at the same designs.
 | Lens | Lead with | Then |
 |---|---|---|
 | Frontend / UI | statedom; make-a, through view | jessquery; the jessedit.tech writing; rsc-from-scratch; astro-docs-template; the live demos below |
-| Full-stack product | electric-larrys (Next 15, Prisma, Stripe, Puck, Playwright); invoicing (zero dependencies, tested, in real use) | wedding write-up; promise-stream; rsc-from-scratch; open-feed |
+| Full-stack product | make-a: app's actions and refusals first, then the streaming story; electric-larrys (multi-tenant, Stripe, RLS) | wedding write-up and repo; invoicing; open-feed; promise-stream (finished); rsc-from-scratch; jessedit.tech's login and comments |
 | Devtools / framework / DX | make-a (parser, transport, serialization); the "what came back" table | no-decoration; no-build-typescript; test-framework; streaming-parser; the Match work; jessquery |
 | AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
 | Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
@@ -125,11 +133,27 @@ lens sittings redo the "Lead with" column on that basis.
   view here, the parser, transport and serialization on devtools. The other lens sittings pick
   their side the same way.
 
+- **Full-stack: settled on sitting 3.** He moved make-a to the top: make-a, electric-larrys,
+  wedding, invoicing, open-feed, promise-stream, rsc-from-scratch, jessedit.tech, and struck
+  nothing. make-a is told "both, actions first": app's actions and refusals in one program, then
+  the streaming story from promise-stream to view's later parts. He added that homelab "is going
+  to be a big part of the back-end piece of make-a (at least as inspiration if nothing else) and
+  it will be done before january" (`decisions.md`, sitting 3).
+- **electric-larrys** was built in 2022 for a close friend's store, which took real orders. The
+  plan to build it in several frameworks stands, in his words at `~/repos/pairwork/prompt.md:284`:
+  "six versions of this using six frameworks: NextJS, Astro, Remix, Tanstack Start, and make-a".
+
 ## Cleanup before a piece is shown
 
-- **promise-stream:** start from the 2024-10-13 paste. Its no-JS DSD version (`:145-268`) already
-  streams in settle order. Its client-script version awaits in source order (`:68`). Then add the
-  2024-10-25 split between transport and render as a second section. The surveyor estimates
+- **promise-stream: finish it first** (his choice, sitting 3), as "alternate history" (above).
+  Start from the 2024-10-13 paste. Neither version streams in settle order yet:
+  - the client-script version awaits in source order (`:68-69`);
+  - the no-JS DSD version (`:145-266`, his note at `:268`) awaits in array order (`:176-180`),
+    with a demo array written in the order its delays settle (`:240-247`).
+
+  Then add the 2024-10-25 split between transport and render as a second section. make-a view
+  now does real settle order with no inline script (`modules/view/src/text.js:53-80`,
+  `example/board.js:343`), which the write-up names as where it went. The surveyor estimates
   about a day.
 - **websocket:**
   - Combine `wws.js` with the 2024-10-30 JSDoc message-map types.
@@ -142,7 +166,31 @@ lens sittings redo the "Lead with" column on that basis.
 - **The BSON codec** is an assistant answer and broken (wrong double offset, wrong array encoding).
   It belongs on the timeline only.
 - **crypto:** `VALID.ACTIONS.reduce` is called on an object.
-- **invoicing:** remove `db.json` and its backups before anything goes public.
+- **invoicing:**
+  - `db.json` was never committed. Keep it, its backups and the tracked `test-csv-import.csv`
+    (not opened) out of any public copy.
+  - He calls it "a little ugly and maybe not the best layou" and wants it "cleaned up a little
+    bit like everything else". He left the demo to the agent: "whatever you think is prudent".
+  - *Agent's choice:* a demo that runs in the browser. The server is swapped for localStorage,
+    which the app already backs up to, so each visitor has their own copy. The server has no
+    login, and a shared instance would let one visitor overwrite the whole database
+    (`server.js:19-45`).
+  - The end-to-end tests import `../make-a`, so a public copy needs them to stand alone.
+- **wedding:**
+  - He is anonymizing the repo himself in his own sessions: swappable copy, stock footage. Then
+    the write-up links it.
+  - He left the write-up's content to the agent: "whatever you think is interesting".
+    *Agent's choice:* the engineering (zero dependencies, no regex, node:sqlite, the SQL rate
+    limiter, auth, the media pipeline, snapshots, the deploy) plus the schema, with no rows and
+    no counts.
+- **electric-larrys:**
+  - Before the 2026 work is pushed, the shop's real contact details come out of the seed and
+    the schema defaults (`prisma/schema.prisma:580-608`).
+  - Skip `.claude/worktrees/`, and leave one profane commit message about Vercel unquoted.
+- **jessedit.tech's comments:** the routes trusted an unsigned cookie and a `userId` from the
+  request body (`src/pages/api/comment.ts:58`, `:70`). The fix is on branch `fix/comment-auth`
+  in `~/repos/jesseddit`, uncommitted and not deployed (2026-11-30). The bug and its fix could be
+  a short piece on the backend/security lens.
 - **Private repos:** statedom, make-a and react-router-navigation-viewtransitions are private on
   GitHub. Each is read for what should not be public, cleaned up, then made public (his choice,
   sitting 2). The revive unit schedules them.
