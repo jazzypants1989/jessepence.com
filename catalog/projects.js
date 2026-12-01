@@ -580,14 +580,14 @@ export const projects = [
     stars: 2,
     origin: 'original',
     authorship: 'Jesse\'s own prose: about 65k words of MDX; Astro SSR with Solid islands, a ' +
-      'GitHub login and threaded comments on Prisma (2022-12 to 2023-11). 97 commits, one ' +
-      'with a Claude trailer (the 2026-11-05 self-host).',
+      'GitHub login and threaded comments on Prisma (2022-12 to 2023-11). 98 commits, two ' +
+      'with a Claude trailer (the 2026-11-05 self-host and the 2026-11-30 comment fix).',
     summary: 'The tech blog (jessedit.tech, Astro 3.5, self-hosted on vps1 since 2026-11-05): ' +
       'client-side-routing (15 posts) and into-the-future (9), 54k words written Apr-Dec 2023; ' +
       'the RSC series has 3 posts live, over 30k more words of drafts in git history, and ' +
       '10 of 15 chapters (about 80k words) lost in the crash.',
     tier: 'portfolio',
-    lenses: ['frontend', 'fullstack'],
+    lenses: ['frontend', 'fullstack', 'backend-security'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['rsc-from-scratch', 'tiny-rsc'],
@@ -1260,8 +1260,10 @@ export const projects = [
       'Jesse\'s pastes ("I love how type safe this system is"), carrying earlier assistant ' +
       'output. His 11-08 paste carries his terminal output of it running ' +
       '(example.baseline.js:82-110).',
-    summary: 'RFC 6455 by hand with no dependencies, plus JSDoc-typed message maps per side; ' +
-      'needs fragmentation, binary sends and the setUint64 bug (repo/server.js:214) fixed.',
+    summary: 'RFC 6455 by hand with no dependencies, plus JSDoc-typed message maps per side. ' +
+      'Run against a copy (2026-12-01), it accepted another site\'s handshake, a junk key and ' +
+      'unmasked frames, and lost every fragment after the first. Part of the 2024–25 rebuild; ' +
+      'on backend/security its write-up opens with that review, then the fixes (sitting 6).',
     tier: 'portfolio',
     lenses: ['backend-security', 'devtools'],
     privacy: 'public',
@@ -1371,14 +1373,16 @@ export const projects = [
     started: '2024-12',
     backupPath: 'projects/2024-12_cookies',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Dependency-free cookie handling for Node.',
-    tier: 'timeline',
-    lenses: [],
+    authorship: 'His whole files sent into ChatGPT and Claude on the same days, with partial ' +
+      'patches back; three ChatGPT rewrites are lost (Canvas).',
+    summary: 'Lazy cookie middleware and a strict Set-Cookie validator (the 400-day cap, ' +
+      'SameSite, Secure with None or Partitioned), from eleven chats over 2024-12-29 and 30, ' +
+      'never put together in one file. To be rebuilt with crypto as one library (sitting 6).',
+    tier: 'portfolio',
+    lenses: ['backend-security'],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: [],
+    lineage: ['crypto'],
     questions: [],
   },
   {
@@ -1389,13 +1393,16 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Jesse\'s base, Node and WebCrypto classes (568 lines) and the recovered ' +
       'crypto.js (428).',
-    summary: 'Hand-rolled crypto helpers; VALID.ACTIONS.reduce is called on an object, a live bug.',
+    summary: 'Node and WebCrypto classes for salted hashes and PBKDF2 + AES-CBC. As pasted it ' +
+      'cannot be constructed, compares hashes with ===, and the backends hash differently; the ' +
+      'recovered single-file version fixes the reduce. To be rebuilt with cookies as one ' +
+      'library: signed cookies, AES-GCM, constant-time checks (sitting 6).',
     tier: 'portfolio',
     lenses: ['backend-security'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Should the VALID.ACTIONS.reduce bug be fixed before showing, or told as-is?'],
+    questions: [],
   },
   {
     id: 'match',
@@ -1759,21 +1766,23 @@ export const projects = [
     id: 'homelab',
     name: 'homelab',
     started: '2025-10',
-    ended: '2026-08',
     backupPath: 'projects/2025-10_homelab',
     liveRepo: '~/repos/homelab',
     origin: 'mixed',
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Multi-server self-hosted network (two VPS and a home laptop over Tailscale), ' +
-      'being rebuilt in next/ after a long multi-model design review and spikes.',
+    summary: 'Four machines on one tailnet (production, a spare that restores the backup ' +
+      'weekly, an idle VPS, and a home backup target), run by next/, a library that renders ' +
+      'JavaScript descriptions into POSIX sh sent over ssh; designed through recorded ' +
+      'build-offs, spikes and reviews. Chats 2025-10 to 2026-01, the repo from 2026-08-26. ' +
+      'To be done by January and shown as a fresh, scrubbed public repo (sitting 6).',
     tier: 'portfolio',
     lenses: ['backend-security'],
     privacy: 'scrubbed',
     demo: 'none',
     lineage: [],
-    questions: ['What must be scrubbed from homelab before any public view?'],
+    questions: [],
   },
   {
     id: 'invoicing',
@@ -1812,9 +1821,12 @@ export const projects = [
     summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments. ' +
       'Devtools tells its parser: zero regex, grammars compiled to JavaScript, and LSP servers ' +
       'to come, with optimization as the bundler\'s equivalent (sitting 4). AI tells all of ' +
-      'its agent side: agent, harness, eval, devloop and sandbox, being built now (sitting 5).',
+      'its agent side: agent, harness, eval, devloop and sandbox (sitting 5); devloop and ' +
+      'sandbox were built on 2026-12-01. Backend/security tells all of its security side ' +
+      'through one rule, "security should be the default, but everything should be ' +
+      'configurable" (sitting 6).',
     tier: 'portfolio',
-    lenses: ['devtools', 'fullstack', 'frontend', 'ai'],
+    lenses: ['devtools', 'fullstack', 'frontend', 'ai', 'backend-security'],
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],

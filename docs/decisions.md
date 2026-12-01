@@ -400,3 +400,93 @@ He moved no rows and struck leetcode, and chose **As I moved and struck it above
 2. make-a, its AI side
 3. chronicle
 4. local-models
+
+## Sitting 6: the backend/security lens (2026-12-01, `sitting-1796139687466-6616`)
+
+The decided rows on that page were the agent's archaeology, and he overruled none of them. They
+covered:
+- new summaries for homelab, crypto and cookies, and homelab's dates;
+- homelab's scrub list;
+- the websocket security gaps for the rebuild;
+- sandbox built on 2026-12-01;
+- cleanup lists for make-a and open-feed;
+- two more notes on jessedit.tech's session code.
+
+They are in `catalog/projects.js` and `CATALOG.md`, not here.
+
+### A note on the 2024 websocket (written on its handshake excerpt)
+
+> Yep! I had no clue what I was doing lol. Building insecure crap is the best way to learn about
+> security as long as no one else is using it 😅
+
+### How does websocket appear on this lens?
+
+As asked: "On sitting 4 it became part of the one 2024–25 rebuild (with match, type-check,
+test-framework and promise-stream), and by your Q9 words it goes below the recent work."
+Options: the rebuilt piece only; a review of the 2024 code; both, as one piece (the rebuild's
+write-up opens with the review: what 2024 lacked, then the fixes); off this lens.
+
+He chose **Both, as one piece**.
+
+### How do crypto and cookies appear?
+
+As asked: "crypto's catalog question was "Should the VALID.ACTIONS.reduce bug be fixed before
+showing, or told as-is?". The digging widens it to both December pieces." Options: rebuild crypto
+and cookies together; show them as they are, reviewed; timeline only.
+
+He chose **Rebuild crypto and cookies together**: one small library in the 2024 spirit (signed
+cookies, AES-GCM, constant-time checks, one hash on both backends), whose write-up names what the
+2024 versions got wrong.
+
+### Which side of make-a does the backend/security lens tell?
+
+Options: the React2Shell thread (serialization); what it refuses (transport, app, schema);
+sandbox; all of them, through the one rule; keep make-a off this lens.
+
+He chose **All of them, through the one rule**: the write-up hangs serialization, the refusals and
+sandbox on "security should be the default, but everything should be configurable"
+(make-a `docs/v1/STANDING.md:19`).
+
+### How does homelab appear publicly?
+
+As asked: "Its catalog question was "What must be scrubbed before any public view?"." The page
+showed the scrub table, and the agent's reading that the repo's history cannot be shown as it is.
+Options: a write-up, no repo; a fresh public repo; decide once it is done.
+
+He chose **A fresh public repo**: `next/` and the decisions copied into a new repo with one
+squashed history, addresses and ids replaced by placeholders, and checked with a secret scanner.
+
+### What does "done before January" mean for homelab?
+
+As asked, with steps 15 to 20 of its plan listed. He wrote:
+
+> By hook or by crook, it will be done by January.
+
+### When are jessedit.tech's two OAuth gaps fixed?
+
+The gaps: no OAuth `state`, and the client secret in the token request's URL. Options: before
+the deploy, on the same branch; deploy `111c802` now and the gaps after.
+
+He chose **Before the deploy, on the same branch**: one session he clears adds both fixes to
+`fix/comment-auth`, then he deploys once.
+
+### Does a security piece name its own known gaps?
+
+Options: name them; fix the cheap ones first and name the rest; keep them in the repos' own docs.
+
+He chose none and wrote:
+
+> We note all of them as we find them and fix them before publishing JAN 1st.
+
+### The order of the backend/security lens
+
+He chose **As proposed, nothing struck**:
+1. homelab
+2. make-a, its security side
+3. wedding, the write-up
+4. open-feed
+5. jessedit.tech's comment fix
+6. websocket, part of the rebuild
+7. crypto and cookies, rebuilt together
+8. promise-stream, part of the rebuild
+9. match and type-check, part of the rebuild

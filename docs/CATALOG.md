@@ -127,7 +127,7 @@ habit only. Tell it as echoes, with the parser as the one thread the files show.
 | Full-stack product | make-a: app's actions and refusals first, then the streaming story; electric-larrys (multi-tenant, Stripe, RLS) | wedding write-up and repo; invoicing; open-feed; promise-stream (finished); rsc-from-scratch; jessedit.tech's login and comments |
 | Devtools / framework / DX | make-a, told from the parser | no-decoration; no-build-typescript; the 2024–25 framework pieces, rebuilt (match, type-check, test-framework, streaming-parser); pairwork; statedom; jessquery; websocket; promise-stream |
 | AI tooling / agentic | pairwork: human-in-the-loop work and verification (settled on sitting 5) | make-a's agent side; chronicle; local-models, as the instrument that led to make-a's eval |
-| Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
+| Backend / security | homelab, as a fresh public repo; make-a's security side, through "security should be the default" (settled on sitting 6) | wedding write-up; open-feed (signed feeds); jessedit.tech's comment fix; websocket (rebuilt, opening with the 2024 review); crypto and cookies (rebuilt together); promise-stream; match and type-check |
 
 Jesse on what leads (`decisions.md`, Q9): split by lens, but "None of this stuff should "lead"
 because none of it is as good as my recent code. ;)" So the 2024–25 pieces (websocket,
@@ -162,8 +162,9 @@ lens sittings redo the "Lead with" column on that basis.
     brief, quoted as it is ("I ended up using my entire $200 plan in three days"). Spend caps
     are not his design. His budget is, and the $0 mock run is still on by default.
   - **make-a**: "All of them. We're finishing building them now", so agent, harness, eval,
-    devloop and sandbox. Only devloop was built on 2026-12-01. The rest were contracts agreed
-    on 2026-11-30.
+    devloop and sandbox. devloop and sandbox were built on 2026-12-01 (sandbox's
+    `README.md:7`, commits `1683a44a` and `a2258f0c`). The rest were contracts agreed on
+    2026-11-30.
   - **chronicle**: the read side first. He used it a few times, and it is paused "until I have
     that hammered out" with pairwork.
   - **local-models**: "Don't focus on the findings too much, just the instrument and how it led
@@ -181,6 +182,27 @@ lens sittings redo the "Lead with" column on that basis.
   promise-stream and the websocket as its wire), told openly as rebuilt. Its write-up walks the
   2024–25 code as it was, and ends at make-a's parser. websocket and promise-stream keep their
   own rows on the other lenses, and on this one, as parts of the same rebuild.
+- **Backend/security: settled on sitting 6.** He kept the proposed order and struck nothing:
+  homelab, make-a, wedding, open-feed, jessedit.tech's comment fix, websocket, crypto and
+  cookies, promise-stream, match and type-check. How each is told:
+  - **homelab** as a fresh public repo: `next/` and the decisions in a new repo with one squashed
+    history, addresses and ids as placeholders, checked with a secret scanner. "By hook or by
+    crook, it will be done by January."
+  - **make-a**: all of its security side (serialization's own-field answer to the React2Shell
+    class of bug, the refusals in transport, app and schema, sandbox's places named by strength),
+    hung on his rule, "security should be the default, but everything should be configurable"
+    (`make-a/docs/v1/STANDING.md:19`). The 2025-12-07 resolver is the assistant's code, and
+    nothing in make-a uses it. Tell it as the week the CVE landed, not as code that shipped.
+  - **websocket**: the rebuild's write-up opens with the review of the 2024 code (the attacks
+    run against a copy, `recovery/tmp/scratch/websocket/t.mjs`), then the fixes. On the 2024
+    code, in his words: "Building insecure crap is the best way to learn about security as long
+    as no one else is using it 😅".
+  - **crypto and cookies** are rebuilt together as one small library in the 2024 spirit. Its
+    write-up names what the 2024 versions got wrong.
+  - **jessedit.tech's comment fix** is a short piece, so `jesseddit` joins this lens.
+  - **Known gaps**, on every piece, in his words: "We note all of them as we find them and fix
+    them before publishing JAN 1st." So each gap found goes in this file's cleanup list, and is
+    fixed before the piece is published.
 - **electric-larrys** was built in 2022 for a close friend's store, which took real orders. The
   plan to build it in several frameworks stands, in his words at `~/repos/pairwork/prompt.md:284`:
   "six versions of this using six frameworks: NextJS, Astro, Remix, Tanstack Start, and make-a".
@@ -216,7 +238,34 @@ lens sittings redo the "Lead with" column on that basis.
   - two parser `timed-check.js` files hold a local path;
   - `modules/router/src/validators copy.js` is a stray file;
   - the parser's README documents only the classic layer;
-  - its suite did not finish on 2026-12-01 and printed five research-check failures first.
+  - its suite did not finish on 2026-12-01 and printed five research-check failures first;
+  - `.claude/settings.local.json` is tracked and holds old local paths, and over 40 tracked files
+    hold a home path (DECISIONS.md:22 and :3902, the devloop skills, parser research notes);
+  - confirm the private-key block at `modules/devloop/tests/proxy.test.js:552` is a throwaway
+    fixture;
+  - transport's header helper defaults to a report-only CSP (`src/security/headers.js:47-50`)
+    while app enforces a nonce CSP.
+- **homelab, before the fresh public repo** (his choice, sitting 6). The repo is private on
+  GitHub (checked 2026-12-01), and its history carries what must not be public, so the public
+  repo starts from a copy with one squashed history. Leave out, or replace with placeholders:
+  - the VPSes' public addresses (259 tracked files; production's in 165 commits) and tailnet
+    addresses (215);
+  - his email (the ACME contact and the tailnet policy; 20 commits);
+  - ssh host-key pins and fingerprints, OVH ids, B2 bucket names and Cloudflare ids;
+  - home paths, usernames, and the home desktop's hardware, place and disks;
+  - the wedding domain, and meagan-site, which stays out;
+  - the sealed and sops files (encrypted, but their headers name recipients).
+
+  Never publish `local-backups/` or `tmp/` (ignored, on disk). Run a secret scanner before
+  anything is pushed. The counts are the survey's `git grep` and pickaxe counts
+  (`recovery/tmp/surveys/2026-12-01-backend-homelab.md`). No values were copied.
+- **open-feed, before it is shown on the backend lens:** the hub's `listen()` buffers a body with
+  no size cap or timeout (`src/hub.js:197-205`), and a profile PUT does not check that the new
+  chain extends the stored one (`:77-79`; readers do catch it).
+- **wedding, before the write-up is published:** the admin login is rate-limited per IP only
+  (`core/rate-limit.js:97-107`); compose has no `read_only`, `cap_drop` or limits; snapshots are
+  unencrypted copies in the same volume (`DEFERRED.md:64-68`; homelab's restic job covers
+  off-host).
 - **di and nobuild-ts-experiments:** the TypeScript 7 port (di's `ts7-port` branch) and the June
   2026 consolidation (one commit, 89 uncommitted paths) are not on GitHub yet. Push or commit them
   before they are linked.
@@ -231,8 +280,14 @@ lens sittings redo the "Lead with" column on that basis.
   now does real settle order with no inline script (`modules/view/src/text.js:53-80`,
   `example/board.js:343`), which the write-up names as where it went. The surveyor estimates
   about a day.
-- **websocket:**
+- **websocket:** its backend write-up opens with the review of the 2024 code, then the fixes
+  (sitting 6).
   - Combine `wws.js` with the 2024-10-30 JSDoc message-map types.
+  - Meet RFC 6455's MUSTs that the run on 2026-12-01 found missing: check Origin on the upgrade,
+    close on unmasked client frames, check the key as 16 bytes, hold control frames to 125
+    bytes and unfragmented, check UTF-8, and cap per message and per connection
+    (`wws.js:86-115`, `:265-271`, `:282`, `:385-410`). make-a's `transport/src/websocket` does
+    each.
   - Handle fragmentation (`fin` is parsed but unused, `:280`).
   - Send binary frames as binary (`:442`).
   - Fix the close reason length (`:483`) and the `this.isAlive` typo (`:258`).
@@ -241,7 +296,18 @@ lens sittings redo the "Lead with" column on that basis.
   - The write-up, "RFC 6455 by hand + JSDoc-typed message maps", is the stronger half.
 - **The BSON codec** is an assistant answer and broken (wrong double offset, wrong array encoding).
   It belongs on the timeline only.
-- **crypto:** `VALID.ACTIONS.reduce` is called on an object.
+- **crypto and cookies: rebuild them together** (his choice, sitting 6), as one small library in
+  the 2024 spirit: signed cookies, AES-GCM, constant-time checks, one hash on both backends. The
+  write-up names what the 2024 versions got wrong, from the runs in `recovery/tmp/scratch/crypto`
+  and `cookies`:
+  - crypto as pasted cannot be constructed (`base.js:52`, before the fields at `:114-123`);
+    `VALID.ACTIONS.reduce` on an object (`:28`) fails only with `inMemory: false` and no methods;
+    hashes are compared with `===` (`:204`); AES-CBC is unauthenticated (`node.js:99`); the Node
+    hash is an HMAC and the Web hash plain SHA-512 (`node.js:70`, `web.js:44`).
+  - the cookie validator lets `;` and CRLF through with a warning (`validateCookie.js:212`),
+    crashes on `max-age` (`:220-238`), rejects `lax` and apex domains, and never requires
+    HttpOnly.
+  - `cookie-handlers.jesse.js` has expletive log messages (`:9`, `:29`). Leave them unquoted.
 - **invoicing:**
   - `db.json` was never committed. Keep it, its backups and the tracked `test-csv-import.csv`
     (not opened) out of any public copy.
@@ -265,8 +331,17 @@ lens sittings redo the "Lead with" column on that basis.
   - Skip `.claude/worktrees/`, and leave one profane commit message about Vercel unquoted.
 - **jessedit.tech's comments:** the routes trusted an unsigned cookie and a `userId` from the
   request body (`src/pages/api/comment.ts:58`, `:70`). The fix is merged to jesseddit's main
-  (`111c802`), but not pushed or deployed (2026-11-30). The bug and its fix could be a short
-  piece on the backend/security lens.
+  (`111c802`), but not pushed or deployed (2026-11-30). It is a short piece on the
+  backend/security lens (sitting 6). Before he deploys it, one session he clears adds the two
+  remaining fixes to `fix/comment-auth` (his choice, sitting 6):
+  - an OAuth `state`, set in a short-lived cookie and checked in the callback (none today,
+    `src/pages/api/auth.ts:8-12`, `oauth-callback.ts:10-13`);
+  - the client secret moved from the token request's URL into its body
+    (`oauth-callback.ts:15-28`).
+
+  The piece can also say that the session key is derived from the OAuth secret
+  (`src/utils/session.ts:23-30`), so rotating one logs everyone out, and that the old owner
+  check compared a numeric id with a login name (`comment.ts:70` at `111c802^`).
 - **Private repos:** statedom, make-a and react-router-navigation-viewtransitions are private on
   GitHub. Each is read for what should not be public, cleaned up, then made public (his choice,
   sitting 2). The revive unit schedules them.
