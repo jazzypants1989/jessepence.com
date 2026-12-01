@@ -206,7 +206,8 @@ lens sittings redo the "Lead with" column on that basis.
   He does not want to start the blog over, but "I could probably present a lot of that material in
   a better way now". Restoring and reworking these is a revive candidate.
 - **astro-docs-template:** three Claude commits (2026-09-23, Astro 7 and Tailwind 4) sit unmerged
-  on `origin/branch/gallant-turing-kxl2k6`. Whether to merge them is for the revive unit.
+  on `origin/branch/gallant-turing-kxl2k6`. He wants that upgrade finished, and the blog upgraded
+  from Astro 3.5 the same way, both in their own sessions (`decisions.md`, sitting 3).
 
 ## Live demos for jessedit.tech
 

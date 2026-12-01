@@ -154,6 +154,12 @@ He chose none and wrote:
 > Just send a sub-agent to fix it and finish merging the branch that updates it to the latest
 > version of astro.
 
+No such branch exists for the blog. Asked in chat which branch he meant, he answered on
+2026-11-30:
+
+> oh lol duh yeah, that was astro-docs-template. Yeah, I got confused. We'll upgrade the blog and
+> finish updating the docs template in another session.
+
 ### The wedding repo is public on GitHub. What does "no repo" mean for it?
 
 Options: keep it public, never link it; make it private now; private now, then he looks through
