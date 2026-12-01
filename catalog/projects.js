@@ -44,9 +44,9 @@ export const projects = [
     name: 'codewars-demo',
     started: '2022-05',
     backupPath: 'projects/2022-05_codewars-demo',
-    origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
+    origin: 'original',
+    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
+      'audited line by line.',
     summary: 'Codewars kata practice repository.',
     tier: 'archive',
     lenses: [],
@@ -491,9 +491,9 @@ export const projects = [
     name: 'strapping-young-lad',
     started: '2022-10',
     backupPath: 'projects/2022-10_strapping-young-lad',
-    origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
+    origin: 'original',
+    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
+      'audited line by line.',
     summary: 'Strapi headless CMS trial.',
     tier: 'timeline',
     lenses: [],
@@ -556,9 +556,9 @@ export const projects = [
     name: 'fastify-prisma-api',
     started: '2022-11',
     backupPath: 'projects/2022-11_fastify-prisma-api',
-    origin: 'tutorial',
-    authorship: 'Follow-along of a course or tutorial; the structure is the instructor\'s, the ' +
-      'edits are the owner\'s.',
+    origin: 'original',
+    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
+      'audited line by line.',
     summary: 'API built with Fastify, Prisma and PostgreSQL.',
     tier: 'timeline',
     lenses: [],
@@ -583,7 +583,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['rsc-from-scratch', 'tiny-rsc'],
-    questions: ['Is the blog still hosted anywhere, and can the RSC series be republished?'],
+    questions: ['Can the RSC series be republished?'],
   },
   {
     id: 'astro-docs-template',
@@ -889,13 +889,15 @@ export const projects = [
     origin: 'assistant-answer',
     authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
       'paste is the baseline.',
-    summary: 'Demo code for a 30-article series on the history of asynchronous JavaScript.',
+    summary: 'Demo code for a 30-article series on the history of asynchronous JavaScript; ' +
+      'no article prose survives beyond RSC chapter 2 (intro and 2-1 written, 2-2 to 2-8 ' +
+      'stubs).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
-    questions: ['What is the status of the 30-article series?'],
+    lineage: ['jesseddit'],
+    questions: [],
   },
   {
     id: 'fetch-upload-progress',
@@ -983,12 +985,8 @@ export const projects = [
     lenses: ['frontend', 'devtools'],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['droxy'],
-    questions: [
-      'Is v4 meant to ship before January?',
-      'Tell it as "I rejected my own queue" (statedom) or as two layers (v4: a time layer for ' +
-        'server-rendered HTML)?',
-    ],
+    lineage: ['droxy', 'statedom'],
+    questions: [],
   },
   {
     id: 'dontlookatme',
@@ -1227,7 +1225,8 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Chat era (Oct 2024). The 10-13 server and the 328-line 10-25 baseline are ' +
       'Jesse\'s pastes; he turned down the assistant\'s large error-handling rewrite for a ' +
-      'one-line catch.',
+      'one-line catch. His 10-13 paste says both versions worked (server.baseline.js:1, ' +
+      ':268).',
     summary: 'Out-of-order streaming: a page goes out with placeholders, each promise fills in ' +
       'as it settles, over HTML, JSON, WebSocket or SSE; promises serialized as stand-ins.',
     tier: 'portfolio',
@@ -1248,7 +1247,8 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Chat era (Oct–Nov 2024). wws.js (501 lines) and the 10-30 JSDoc types are ' +
       'Jesse\'s pastes ("I love how type safe this system is"), carrying earlier assistant ' +
-      'output.',
+      'output. His 11-08 paste carries his terminal output of it running ' +
+      '(example.baseline.js:82-110).',
     summary: 'RFC 6455 by hand with no dependencies, plus JSDoc-typed message maps per side; ' +
       'needs fragmentation, binary sends and the setUint64 bug (repo/server.js:214) fixed.',
     tier: 'portfolio',
@@ -1401,7 +1401,7 @@ export const projects = [
     privacy: 'public',
     demo: 'single-file',
     lineage: ['statedom'],
-    questions: ['Which files in match are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'type-check',
@@ -1418,7 +1418,7 @@ export const projects = [
     privacy: 'public',
     demo: 'single-file',
     lineage: ['statedom'],
-    questions: ['Which files in type-check are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'web-components-ssr',
@@ -1481,7 +1481,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'needs-server',
-    lineage: ['reactive'],
+    lineage: ['reactive', 'statedom'],
     questions: ['Is this a fork of an upstream benchmark, and did the owner add anything?'],
   },
   {
@@ -1499,7 +1499,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: ['make-a/runner'],
-    questions: ['Which files in test-framework are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'snippet-local_simplefileserver-js',
@@ -1591,7 +1591,8 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
       'recorded in the backup.',
-    summary: 'ORM experiment.',
+    summary: 'Dependency-free type-safe query builder on node:sqlite (chat, 2025-08-27); ' +
+      'recovery/ORM/1.js was empty.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1874,7 +1875,7 @@ export const projects = [
     privacy: 'public',
     demo: 'needs-server',
     lineage: [],
-    questions: ['Which files in open-feed are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'reflection',
@@ -1885,12 +1886,13 @@ export const projects = [
     origin: 'mixed',
     authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
       'recorded in the backup.',
-    summary: 'Reflection experiment.',
+    summary: 'Plan for an AI journaling app (2025-12), to be built on Reflect, statedom\'s ' +
+      'first name.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['statedom'],
     questions: [],
   },
   {
@@ -1903,13 +1905,14 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'State-to-DOM binding library the owner calls a terrible name.',
+    summary: 'State-to-DOM binding library the owner calls a terrible name; first named ' +
+      'Reflect (2025-12-07), then dom-signals (2025-12-15), statedom since 2026-11-06.',
     tier: 'portfolio',
     lenses: ['frontend', 'devtools'],
     privacy: 'public',
     demo: 'single-file',
     lineage: [],
-    questions: ['Which files in statedom are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'streaming-parser',
@@ -1925,7 +1928,7 @@ export const projects = [
     privacy: 'public',
     demo: 'none',
     lineage: ['parser', 'make-a/parser'],
-    questions: ['Which files in streaming-parser are the owner\'s own writing?'],
+    questions: [],
   },
   {
     id: 'snippet-claude_css-layer-imports',
@@ -2134,6 +2137,6 @@ export const projects = [
     privacy: 'public',
     demo: 'none',
     lineage: ['pairwork'],
-    questions: ['Which files in maestro are the owner\'s own writing?'],
+    questions: [],
   },
 ]

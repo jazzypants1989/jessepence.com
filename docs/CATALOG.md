@@ -20,6 +20,9 @@ reading*. Anything not marked as Jesse's decision is a proposal.
   version was once replaced.
 - **Domains.** jessepence.com is the portfolio. jessedit.tech is everything else: blog, timeline,
   demos. jovialpenguin fronts his personal services and the LLC, "some day in the future".
+  All three are served from one OVH VPS (homelab's vps1) since 2026-11-05/06, moved from Netlify,
+  with Cloudflare DNS. jesseddit.com redirects (308) to jessedit.tech. electriclarrys.com has no DNS
+  records (checked 2026-12-01; `decisions.md`, Q3).
 - **What may appear publicly in some form:**
   - invoicing, scrubbed of client data
   - wedding, as a write-up only (no media, no guest data, no repo)
@@ -67,6 +70,13 @@ statedom, not an earlier stage. Its real invention was the async command queue o
 handle: `.wait()`, `.transition()` and promise arguments sequence themselves. statedom does the
 opposite, treating async as a property of state.
 
+How the two connect, in Jesse's words (`decisions.md`, Q5): "I was trying to add signals to
+jessquery and I didn't fully understand how they worked, so I dove deep. I'm still kinda playing
+around with the idea of "imperative signals" but I don't fully know if that is even a thing that
+can exist lol." statedom began as Reflect (first commit 2025-12-07), became dom-signals on
+2025-12-15 and statedom on 2026-11-06. jessquery v4 is to ship before January, "not that exact
+roadmap" (Q4). Its v3 work (July 2026) is not yet committed: every branch ends at 2023-10-23.
+
 ### What came back after the crash
 
 Jesse started his current projects from scratch, without the 2024 code. Several 2024 ideas came back
@@ -98,11 +108,17 @@ agents in 2025–26, and arrived at the same designs.
 | AI tooling / agentic | pairwork (and how it was built: claims ratchet, mock-first spend caps, bake-offs) | chronicle; local-models; leetcode; the example/ai-plan origin |
 | Backend / security | websocket from RFC 6455; wedding (production, zero deps, `node:sqlite`, Twilio) | homelab; crypto (Node + WebCrypto); cookie validation; open-feed (signed feeds); the React2Shell prototype-pollution analysis and safe reference resolver (make-a version, 2025-12-07) |
 
+Jesse on what leads (`decisions.md`, Q9): split by lens, but "None of this stuff should "lead"
+because none of it is as good as my recent code. ;)" So the 2024–25 pieces (websocket,
+promise-stream, Match/type-check) go under the recent work on each lens, not ahead of it. The
+lens sittings redo the "Lead with" column on that basis.
+
 ## Cleanup before a piece is shown
 
-- **promise-stream:** start from the 2024-10-13 single-file server. Stream in the order promises
-  settle (it awaits in source order today, `server.baseline.js:68`), then add the 2024-10-25 split
-  between transport and render as a second section. The surveyor estimates about a day.
+- **promise-stream:** start from the 2024-10-13 paste. Its no-JS DSD version (`:145-268`) already
+  streams in settle order. Its client-script version awaits in source order (`:68`). Then add the
+  2024-10-25 split between transport and render as a second section. The surveyor estimates
+  about a day.
 - **websocket:**
   - Combine `wws.js` with the 2024-10-30 JSDoc message-map types.
   - Handle fragmentation (`fin` is parsed but unused, `:280`).
@@ -131,25 +147,28 @@ Single-file, runnable today:
 `demoz` (2025-08) is an early in-page runner, with client or Node execution and console capture. It
 is the seed for replacing the Stackblitz iframes.
 
+## Settled from the backup (2026-11-30)
+
+Jesse asked for archaeology over recall ("your guess is going to be as good as mine",
+`decisions.md`). These were shown to him as conclusions on sitting 1, and he overruled none:
+
+- **Both 2024 demos ran.** promise-stream: his 2024-10-13 paste opens "This works really well"
+  (`server.baseline.js:1`) and says of the no-JS DSD version "Works without javascript" (`:268`).
+  websocket: his 2024-11-08 paste carries his terminal output of a working run on 2024-10-31
+  (`example.baseline.js:82-110`). Both run on Node 26 when copied to `recovery/tmp/scratch/`.
+  The 10-28 `chat-client.html` imports files that don't exist and was not what he ran.
+- **No async-series prose survives.** The async-history prose is RSC chapter 2, "Reviving
+  Thenables" (Aug 2023). Its intro and 2-1 are written, and 2-2 to 2-8 are "Coming Soon!" stubs.
+- **The BSON codec is unrelated to the websocket** as far as anything surviving shows. Its chat is
+  the only BSON mention in either export, and the prompt never mentions the websocket.
+- **Reflect is statedom's first name.** `~/repos/reflection` is a plan for an AI journaling app
+  built on it.
+- **`recovery/ORM/1.js` was empty** in his own recovery folder too. Nothing was lost.
+
 ## Waiting on Jesse
 
-1. Did the websocket chat client or the promise-stream DSD demo ever run end to end? Which version
-   worked?
-2. Do the 2023 async-series articles exist as prose anywhere? Only the demos and Article 1 survive.
-3. Which of jessepence.com, jesseddit.com, jessedit.tech, jovialpenguin.com and electriclarrys.com
-   still resolve, and where are they hosted?
-4. Is jessquery v4 meant to ship before January?
-5. Should the jessquery-to-statedom story be "I rejected my own queue" or "two different layers"?
-   The v4 doc leans toward the second.
-6. Which 2022 repos were tutorial copies? The READMEs don't say, and size alone doesn't settle it.
-7. Was the BSON codec meant to be the websocket's binary format? Is a follow-up chat lost?
-8. Is `@jessepence/reflect` (the reactivity-benchmark adapter, 2025-12-09) an earlier name for
-   statedom?
-9. Would you rather show the dense Match/type-check code (the most clearly yours) or the
-    architectural streaming and websocket stories?
-10. Is `recovery/ORM/1.js` really empty, or was something lost in the copy?
-11. Should the portfolio app be a make-a driving app the way pairwork is, with its friction going
-    back to make-a between passes?
+Nothing cross-cutting. Q11 of the first list (whether the portfolio becomes a make-a driving app)
+is the first question of the `app` unit.
 
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
