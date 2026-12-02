@@ -1967,7 +1967,7 @@ export const projects = [
     backupPath: 'projects/2025-09_meagan-site',
     origin: 'original',
     authorship: 'His repository, two commits on 2025-09-15. Private by his decision ' +
-      '(2026-11-30), and not opened.',
+      '(2026-11-30), and not opened. Deleted from GitHub on 2026-12-02 (sitting 14).',
     summary: 'Checklist site for someone else, kept private.',
     tier: 'archive',
     lenses: [],

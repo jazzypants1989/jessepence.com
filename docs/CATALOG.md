@@ -420,7 +420,8 @@ which he took as proposed. How cards are drawn is the `app` unit's.
     plan documents with file times of 2025-12-09, never built.
 - **Archive:** jsx-loader (from the 2024 React experiments, his answer; none of the six files
   runs), orm, webrtc-video-chat, webdriver-bidi-no-deps, readable-bookmarklet,
-  simpleFileServer.js, sqlite (private) and meagan-site (private, not opened).
+  simpleFileServer.js, sqlite (private) and meagan-site (not opened;
+  deleted from GitHub on 2026-12-02, sitting 14).
 - **Lineages dropped** (*agent's reading*, not overruled): template-dsl to make-a's view, wiz
   to make-a's kernel, reactive to make-a's state, and cache to make-a's parser. wiz's marked
   buttons and the `m-action` attribute of December 2025 are told as an echo.
@@ -505,6 +506,18 @@ demos; astro-docs-template's Astro upgrade (the blog's was dropped on sitting 13
 the blog is rebuilt on make-a); promise-stream; websocket; crypto and cookies; the rest of the
 framework rebuild; the RSC drafts.
 
+**The road** to January 1 is `~/repos/recovery/docs/roadmap.js`: every step once, in his order, with
+what it waits on and how it is checked. `node scripts/status.js --net` there shows what is done.
+Settled on sitting 14 (`decisions.md`):
+
+- The launch waits on make-a being on npm, and then both sites install it by version.
+- Eight more write-ups are a step each: electric-larrys, the framework by year, promise-stream,
+  websocket, crypto and cookies, the comment fix, make-a's security side and pairwork.
+- The Atlas check is off the road. The strings still come out of the repos.
+- demoz gets a repo of its own.
+- The comment fixes go live only in jessedit.tech's rebuild.
+- Everything the wedding repo needs is in one document, `recovery/docs/prompts/wedding.md`.
+
 ## The app (settled on sitting 13)
 
 His answers are in `decisions.md`, under "Sitting 13". Building starts after this, in its own
@@ -527,8 +540,8 @@ Claude Code sessions, cleared for jessepence.com.
   timeline. The blog's Astro upgrade is dropped. *Agent's reading:* comments need sign-in and a
   database, which make-a's road puts in milestone 3 (`make-a/docs/ROADMAP.md:104-108`), so the
   rebuild either pulls that work forward or keeps the comments on something smaller until
-  then. That is the first question of the rebuild's session. The comment fix and its OAuth
-  `state` still apply to the Astro site while it is live.
+  then. That is the first question of the rebuild's session. The comment fixes
+  go live only in the rebuild (sitting 14).
 - **The archive tier is not shown** on either site. Archive entries stay in the catalog and the
   backup, and appear only where a card names them.
 - **The two timeline lines became entries** (2025 section, above).
@@ -547,8 +560,14 @@ Settled by the agent on the page, and not overruled:
 
 ## Cleanup before a piece is shown
 
-- **The exposed 2022 and 2023 strings** (sittings 7 and 8). He checks MongoDB Atlas first,
-  deleting any user or cluster still alive. Then one session he clears:
+- **This repo's own docs, before it is pushed** (*agent's reading*, 2026-12-02; not asked yet).
+  jessepence.com is public, and `main` is 16 commits ahead of GitHub. Those commits hold the
+  catalog and these docs, which give the path and line of strings still public in other repos, and
+  name repos that stay out or stay private. The scrub should land before the push, and the docs
+  should be read once for what should not be public. homelab builds the site from GitHub, so the
+  push cannot be skipped.
+- **The exposed 2022 and 2023 strings** (sittings 7 and 8). His Atlas check came off the road on
+  sitting 14: "the atlas stuff hasn't been active for years." One session he clears:
   - removes the Atlas string from terpene-api-demo's `server.js:6`;
   - removes react-portfolio's phone number (`src/components/contact/Contact.jsx:45`) and its CV;
   - rewrites them out of terpene-api-demo's, crud-example's and react-portfolio's histories,
@@ -557,7 +576,8 @@ Settled by the agent on the page, and not overruled:
   The same session also takes the two 2023 repos (sitting 8):
   - nextjs-test: the commented-out login with his email and a plaintext password
     (`src/app/login/page.tsx:10-12`), and the shop's owners and town in its metadata
-    (`src/app/layout.tsx:8-13`). Before that he changes the password wherever it is real;
+    (`src/app/layout.tsx:8-13`). The password is not used anywhere any more (his
+    answer after sitting 14);
   - jessedit-prototype: its tracked `.env` and `prisma/dev.db`, never opened here;
   - and rewrites both histories.
 
@@ -570,8 +590,9 @@ Settled by the agent on the page, and not overruled:
 - **statedom's entry throws on import.** `src/match.js:9` imports `isReactiveGetter` from
   `./state.js`, but it lives in `./guards.js`, so `import "statedom"` fails (found on sitting 4,
   reproduced with Node). It came in with the rename commit (`983a28d`, 2026-11-06). He fixes it in
-  his own session (`decisions.md`, sitting 4). statedom is also two commits ahead of GitHub, whose
-  remote is still named dom-signals.
+  his own session (`decisions.md`, sitting 4). statedom is also two commits ahead of GitHub. The
+  repo there is already named statedom (`gh`, 2026-12-02), but the local `origin` still says
+  dom-signals.
 - **The 2024–25 framework rebuild** (agent's choice of display, above). It starts from:
   - `match/versions/2025-01-09_claude_match-core-methods/Match.main.baseline.js`;
   - `type-check/versions/2025-01-16_claude_type-checking-library/typeCheck.baseline.js`;
@@ -603,7 +624,8 @@ Settled by the agent on the page, and not overruled:
   - `simpleFileServer.js:7` holds his home path, and the server stops on a missing path when
     there is no `404.html`.
   - demoz's `/run` takes any file name it is sent (`runScript.js:5-45`), so a name with `../`
-    leaves the demos folder. Fix it before demoz is revived or shown running.
+    leaves the demos folder. Fix it before demoz is revived or shown running: in a repo of its own,
+    with a 1.0.2 on npm (his choice, sitting 14).
   - The January 2025 pastes carry the old machine's project path, as the 2024 ones do.
 - **Two from the 2026 folders** (sitting 11):
   - naked-node: old home paths in `CLAUDE.md`, `HANDOFF.md` and the phase 1 document, and a
@@ -717,8 +739,9 @@ Settled by the agent on the page, and not overruled:
 - **jessedit.tech's comments:** the routes trusted an unsigned cookie and a `userId` from the
   request body (`src/pages/api/comment.ts:58`, `:70`). The fix is merged to jesseddit's main
   (`111c802`), but not pushed or deployed (2026-11-30). It is a short piece on the
-  backend/security lens (sitting 6). Before he deploys it, one session he clears adds the two
-  remaining fixes to `fix/comment-auth` (his choice, sitting 6):
+  backend/security lens (sitting 6). The Astro site is not deployed again for it: all the fixes go
+  live in the rebuild on make-a (his choice, sitting 14, overturning sitting 6's one deploy). The
+  rebuild carries `111c802`'s signed cookie and database checks, and the two still missing:
   - an OAuth `state`, set in a short-lived cookie and checked in the callback (none today,
     `src/pages/api/auth.ts:8-12`, `oauth-callback.ts:10-13`);
   - the client secret moved from the token request's URL into its body
@@ -760,8 +783,8 @@ Single-file, runnable today:
 
 `demoz` is an in-page runner, with client or Node execution and console capture, published to npm
 and built on wowter. He wrote it for "Runnable demos for the blog's articles" (sitting 10), so it
-is the seed for replacing the Stackblitz iframes. Its `/run` endpoint has a gap to fix first
-(cleanup, above).
+is the seed for replacing the Stackblitz iframes. Its `/run` endpoint has a gap to fix first,
+in a repo of its own (cleanup, above).
 
 ## Settled from the backup (2026-11-30)
 

@@ -1112,3 +1112,93 @@ Options: one prompt document per piece; one per group (such as the cleanups, the
 the rebuilds); none; something else.
 
 He chose **One per group**.
+
+## Sitting 14: the roadmap (2026-12-02, `sitting-1796232744636-2ab7`)
+
+The page put the 38 steps of `recovery/docs/roadmap.js`, with the links between them and how each is
+checked. He overruled none of the decided rows (twelve links, five checks, one new step and one
+new link). They are the agent's, and are recorded in `roadmap.js`, not here.
+
+### Which order does the road take?
+
+As asked: a board of every step but the launch, in three lanes (first; next; then, as each one's
+wait ends) and a fourth, "Off the road". Options: as proposed; as I moved them on the board; no
+order, only the links; another way.
+
+He chose **As I moved them on the board**. He moved three cards: "make-a read and cleaned for the
+public" and "homelab done" from the first lane to the third, and "Check MongoDB Atlas, and change
+the nextjs-test password where it is real" off the road.
+
+### A note on the Atlas check (written on the table of links from his own answers)
+
+> the atlas stuff hasn't been active for years.
+
+### Does the comment fix go live on the Astro site before the rebuild replaces it?
+
+Options: yes, and the rebuild's launch waits on it; yes, but nothing waits on it; no, only in the
+rebuild; something else. The first half is written (`111c802`) and not deployed.
+
+He chose **No, only in the rebuild** (the two steps come off, and the rebuild's sign-in has to have
+all three fixes), and wrote:
+
+> No one has commented in a while. :)
+
+That overturns sitting 6's one deploy of the Astro site.
+
+### Does the launch wait on make-a being on npm?
+
+Options: the launch waits on it; homelab's change waits on it; public on GitHub is enough; nothing
+waits on it; something else.
+
+He chose **The launch waits on it** (on January 1 both sites install make-a from npm by version),
+and wrote:
+
+> I'm going to be very busy this month, but it will all happen.
+
+### Eight more write-ups are named, with no step. Where do they get written?
+
+The eight: electric-larrys; the framework by year; promise-stream; websocket; crypto and cookies;
+jessedit.tech's comment fix; make-a's security side; pairwork. Options: a step each; part of the
+step that builds each; one writing step, near the end; no write-ups for these; something else.
+
+He chose **A step each**, and wrote:
+
+> I would rather have more steps if it makes sure that we do everything thoroughly.
+
+### Where does demoz get its fix?
+
+Options: a repo of its own (the fix and a 1.0.2 on npm, which the blog then uses); rebuilt inside
+the new jessedit.tech; make-a's sandbox instead; something else.
+
+He chose **A repo of its own**.
+
+### Which session fixes the wedding repo's three gaps?
+
+As asked: the same three were in two prompts. Options: your anonymizing session; the write-up's
+session; a session of their own, at any time; something else. He chose none and wrote:
+
+> I have other stuff I need to do in that repo, so just make sure everything we need here is clearly
+> stated in a markdown file somewhere and I know where to find it when I do it.
+
+### A repo that stays out of the portfolio was public on GitHub. What happens to it?
+
+The repo is not named here, as this file is public. Options: make it private; leave it public,
+never linked; look, or ask, first; delete it on GitHub; something else.
+
+He chose **Delete it on GitHub**, and wrote:
+
+> It's gone.
+
+### Which of the steps done on his word does a script measure?
+
+Ten could be measured, some only in part. Options: as proposed (six of them); as I picked them; all
+on my word; measured, and then my word; something else.
+
+He chose **As proposed**: astro-docs-template, homelab's public repo, the three framework stages,
+crypto and cookies, the live demos, and open-feed's gaps.
+
+### Is the password in nextjs-test's commented-out login still used anywhere? (asked in chat after the sitting)
+
+It was the other half of the Atlas card, and his note on the sitting covered Atlas only.
+
+> No.
