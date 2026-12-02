@@ -762,3 +762,127 @@ He chose none and wrote:
 > digging deep into the intricacies of modern JS frameworks. After months of studying them, I
 > found that I actually didn't like how RSC's were implemented, but I didn't really have a
 > good idea of what I thought would be better.
+
+## Sitting 10: the 2025 timeline (2026-12-01, `sitting-1796169354713-6f1d`)
+
+The decided rows on that page were the agent's archaeology. They covered:
+- new summaries and authorship for the 20 unreviewed 2025 entries, in general terms;
+- the four "local copies" of 2025-08-20 (wowter, droxy, myxa, demoz) told as an npm install of
+  that day, and the recovery told as three sources: GitHub, npm and chats;
+- cache as the January 2025 parser's token store, inside the streaming parser's card, and
+  doc-sync beside type-check;
+- js-reactivity-benchmark moved from 2025-01 to 2025-12, as a clone made 38 minutes before
+  statedom's first commit;
+- reactive as the try before statedom, with no code carried;
+- template-dsl's lineage to make-a's view and wiz's to make-a's kernel dropped, and jsx-loader
+  as six tries that do not run;
+- demoz as a demo runner whose 2025-08 date is the day it came back from npm;
+- orm and webview-app keeping the month of their first question;
+- reflection as a plan never built, with open-feed added to its lineage;
+- the seven snippets' authorship, sqlite made private, and the loose files' question answered;
+- four cleanup notes.
+
+He overruled none, and left the board as it was. They are in `catalog/projects.js` and
+`CATALOG.md`, not here.
+
+### When did the drive fail?
+
+As asked: the files only bound it. January's work is on a Windows path, the last January chat
+is the 16th, a file timed 2025-03-27 has a Mac path, and the first hand-copied file is saved on
+2025-08-14. Options: January 2025, about where the chats stop; between February and April;
+between May and mid-August; can't say.
+
+He chose **January 2025, about where the chats stop**.
+
+### What were February to July 2025?
+
+As asked: the files hold nine chats, five with text, and no commit in the repos checked.
+Options: stepping back after the loss; a job, with the code somewhere else; building on his
+own, outside chat and git; reading, writing and studying, with little code; away from code for
+other reasons; a mix of these; can't say.
+
+He chose **Stepping back after the loss**, and wrote:
+
+> A lot of weeping and cursing
+
+### When did the better idea than RSC arrive?
+
+As asked: on sitting 9 he said 2024 left him disliking how RSCs were implemented without "a
+good idea of what I thought would be better"; on 2025-12-04 he wrote "It's not RSCs because it
+doesn't require a bundler and there's no concept of client vs. server components." Options: in
+autumn 2025, with make-a's design; earlier, already in the work the drive took; later, in 2026;
+it is still open; can't say.
+
+He chose **In autumn 2025, with make-a's design**, and wrote:
+
+> I couldn't stop thinking about this stuff over the summer
+
+### Where do the 20 entries go?
+
+The board proposed two lines of their own (reactive, demoz), the loose files inside a new line
+for the drive and the recovery, five entries inside a new line for the summer's no-build
+questions (html-partials-dsd, tree-shaking-no-bundler, webview-app, template-dsl, wiz), four
+inside existing cards (cache in the streaming parser's, doc-sync in type-check's,
+js-reactivity-benchmark in statedom's, reflection in open-feed's), and eight archived. Options:
+as proposed; as I moved them on the board; no new lines; another way.
+
+He chose **As proposed**.
+
+### Was the July 2025 ORM brief a real task at a job?
+
+As asked: the brief says "I've been tasked" and "My company doesn't allow any outside
+libraries". Options: a real task at a job; a way of framing the prompt; something else; can't
+say.
+
+> A real task at a job
+
+### What was demoz for, and roughly when was it written?
+
+As asked: its `package.json` lists the keywords "demo framework" and "stackblitz", and the copy
+is version 1.0.1 from npm, installed 2025-08-20. Options for its purpose: runnable demos for
+the blog's articles; teaching or talks; showing off wowter; something else; can't say.
+
+> Runnable demos for the blog's articles
+
+> During the async article series. So, 2024ish?
+
+(The backup dates that series' demos to September 2023. The catalog keeps his words.)
+
+### Where are the six jsx-loader files from?
+
+As asked: their file times are 2025-08-20 to 08-22, from a chat that is gone, and they hook
+React's react-server-dom-esm loader. Options: the 2024 React experiments, copied out in August
+2025; new in August 2025; can't say.
+
+> The 2024 React experiments, copied out in August 2025
+
+### What did the name wiz mean?
+
+> The internal Google framework that inspired Misko to write Qwik. They've released a few
+> aspects of it such as jsaction.
+
+### Was make-a the first thing he built with Claude Code?
+
+As asked: make-a's scaffold commit of 2025-11-07 says "three Claude Code agent sessions".
+Options: yes, make-a was the first; no, something came before it; can't say.
+
+> Yes, make-a was the first
+
+### Did the Agent Council come from October 2025's prompts that ask for several perspectives?
+
+As asked: six of his October messages ask for "three angles" or "four perspectives", and the
+council's list starts with a Frontend Veteran and a Curious Junior. Options: yes; no, it came
+from somewhere else; can't say.
+
+> Yes
+
+### What did 2025 leave him with?
+
+As asked: in January he called the work "a fully featured full-stack framework"; by August he
+was copying files out of chats; in November and December five repos took 318 commits. Options:
+what losing the work taught; how he works; what the framework should be; all three, in that
+order or another; something else; can't say.
+
+He chose **All three, in that order or another**, and wrote:
+
+> The importance of backing up your stuff lol

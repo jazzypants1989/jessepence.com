@@ -70,6 +70,12 @@ like I was gaining some mastery as I was digging deep into the intricacies of mo
 frameworks. After months of studying them, I found that I actually didn't like how RSC's were
 implemented, but I didn't really have a good idea of what I thought would be better."
 
+The better idea came in autumn 2025, with make-a's design (his answer on sitting 10): "I
+couldn't stop thinking about this stuff over the summer". The summer's surviving chats are
+about building without a build step, and his message of 2025-12-04 sets the design against
+RSCs by name: "It's not RSCs because it doesn't require a bundler and there's no concept of
+client vs. server components." (`tmp/chats/records/claude_0c448ef5…`, message 0).
+
 Three motifs fit the evidence better, and each is visible in every year:
 
 1. **Rebuild it to understand it.**
@@ -110,8 +116,9 @@ roadmap" (Q4). Its v3 work (July 2026) is not yet committed: every branch ends a
 
 ### What came back after the crash
 
-Jesse started his current projects from scratch, without the 2024 code. Several 2024 ideas came back
-anyway:
+The drive failed in January 2025, about where that month's chats stop (his answer, sitting 10).
+Jesse started his current projects from scratch that autumn, without the 2024 code. Several 2024
+ideas came back anyway:
 
 | 2024–25 (hand-crafted era) | Today |
 |---|---|
@@ -137,6 +144,13 @@ Sitting 9 found that thread has a second strand. The component parser of New Yea
 shares two functions with the other fragment he pasted on 2025-12-23, and asked there whether
 it drove the design he answered: "Just one example that was one of the original driving
 forces." He also wrote in that chat: "I can't remember my original mindset!"
+
+Sitting 10 found a third paste of the same parser. The 760-line module he pasted on 2025-01-02
+(`2025-01_cache/versions/2025-01-02_chatgpt_cache-metrics-module/cache-metrics.baseline.js`)
+has a `Build` class and a `ParserError` constructor (`:162-176`, `:282`) that share lines with
+the December fragment (`recovered/metrics-and-lexer-fragment.js:150-165`, `:96`). The cache
+entry is that parser's token and node store. The parser the December chat produced has no
+cache.
 
 ## The lenses (draft picks; *agent's proposal*)
 
@@ -341,6 +355,81 @@ the `app` unit's.
   reading:* that RPC system may be a later version than the three September chats, lost with
   the drive.
 
+## The 2025 timeline (settled on sitting 10)
+
+His answers are in `decisions.md`, under "Sitting 10". The placing is the agent's proposal,
+which he took as proposed. How cards are drawn is the `app` unit's.
+
+- **The year has three parts** (*agent's reading*, not overruled): sixteen days of January in
+  the old working folder, a quiet stretch to mid-August, and a recovery that turns into a
+  restart in October. The exports hold 236 chats dated 2025: 131 in January (51 opened on the
+  2nd, none after the 16th), nine from February to July, 38 in October. 155 of the 236 are
+  empty shells. In what he left to say about the year: "The importance of backing up your stuff
+  lol".
+- **January.** The 26 chats that left code are type-check (14), Match (4), test-framework (3),
+  cache (3) and doc-sync (2). Errors he pasted place the cache and Match tests in the wowter
+  folder, on a Windows path. On 2025-01-07 he called the whole "a fully featured full-stack
+  framework".
+- **The drive failed in January 2025** (his answer). The files alone only bound it: after the
+  last January chat on the 16th, and before the first hand-copied file on 2025-08-14 at 16:51.
+  A file timed 2025-03-27 has a Mac path, and by August he called Mac and Linux "my main
+  development OS's".
+- **February to July**, in his words: "A lot of weeping and cursing", stepping back after the
+  loss. No repo checked under `~/repos` has a commit in those months. What is there: a file
+  server (March), a private repo holding a sample database (April), three no-build questions
+  (May and June), and in July the ORM brief, which was a real task at a job (his answer), and a
+  question about what full-stack frameworks in other languages have.
+- **The recovery had three sources** (*agent's reading* of the files, not overruled):
+  - GitHub kept what was pushed.
+  - npm kept his published packages. `~/repos/node` is the `node_modules` folder of an install
+    of 2025-08-20: its hidden `.package-lock.json` lists demoz 1.0.1, droxy 1.0.2, jessquery
+    2.4.7, myxa 1.0.9 and wowter 1.0.11, each from the registry. So the backup's four "local
+    copies" of that date (wowter, droxy, myxa, demoz) are what npm had.
+  - Chats kept the rest: 108 files in 13 folders, copied out by hand from 2025-08-14 to 09-25,
+    49 of them on August 28. Only 16 match a chat that still exists. In his words on
+    2025-12-22: "The stuff I could recover was unfortunately all from old conversations with
+    LLMs and much of it is out of context."
+- **Two new lines, each without a catalog entry of its own** (the `app` unit decides whether
+  they become entries):
+  - *The drive and the recovery.* The loose recovered files are named on it.
+  - *The summer's no-build questions* (*agent's reading* of the thread): html-partials-dsd ("I
+    love JSX, but I hate build steps."), tree-shaking-no-bundler, webview-app, template-dsl and
+    wiz. wiz is named, in his words, for "The internal Google framework that inspired Misko to
+    write Qwik. They've released a few aspects of it such as jsaction."
+- **On the timeline, one line each:**
+  - reactive (September): two signal engines behind one `reactive()` call, then a template that
+    renders on the server and hydrates. The try before Reflect: none of the names special to
+    it is anywhere in statedom's history.
+  - demoz: a one-page demo runner on wowter, written for "Runnable demos for the blog's
+    articles", "During the async article series. So, 2024ish?" (his answers). The backup dates
+    that series' demos to September 2023, so its year is asked again in the revive unit, where
+    it is a candidate.
+- **Inside other cards** (archived, named on the card, lineage pointing to it):
+  - the streaming parser's card: cache, as the same parser's token store in January 2025.
+  - type-check's card: doc-sync, the same evening's idea for keeping tests, types and docs in
+    step.
+  - statedom's card: js-reactivity-benchmark, cloned on 2025-12-07 at 22:33, 38 minutes before
+    statedom's first commit, with an uncommitted adapter for Reflect. None of its 120 commits
+    is his, and its 2025-01 folder date is the upstream's.
+  - open-feed's card: reflection, the journaling app the protocol was first drawn for. Three
+    plan documents with file times of 2025-12-09, never built.
+- **Archive:** jsx-loader (from the 2024 React experiments, his answer; none of the six files
+  runs), orm, webrtc-video-chat, webdriver-bidi-no-deps, readable-bookmarklet,
+  simpleFileServer.js, sqlite (private) and meagan-site (private, not opened).
+- **Lineages dropped** (*agent's reading*, not overruled): template-dsl to make-a's view, wiz
+  to make-a's kernel, reactive to make-a's state, and cache to make-a's parser. wiz's marked
+  buttons and the `m-action` attribute of December 2025 are told as an echo.
+- **The restart.** On 2025-10-08 he asked for "a radical new web framework". The principles
+  are headed "Myxa Framework" on 10-31, the scaffold is committed as make-me on 11-07, and it
+  becomes make-a on 12-15. make-a was the first thing he built with Claude Code, and its Agent
+  Council came from October's prompts that ask for a critique from several named perspectives
+  (his answers). Five repos hold 318 commits dated November and December 2025: make-a 196,
+  invoicing 78, statedom 27, no-decoration 15, no-build-typescript 2.
+- **Authorship, in general terms** (*agent's reading*). For most of the 20 the chat is gone or
+  was never there. Where one survives, the pattern is a short brief of his with firm rules (no
+  dependencies, no build, no regex) and an assistant's code. reactive, template-dsl and the
+  bookmarklet show the most steering and reworking.
+
 ## Cleanup before a piece is shown
 
 - **The exposed 2022 and 2023 strings** (sittings 7 and 8). He checks MongoDB Atlas first,
@@ -393,6 +482,14 @@ the `app` unit's.
   documentation, so leave them out. Pasted editor errors carry his old machine's project path
   (for one, `validator.baseline.js:155-225` in validator's `simple-validator-redesign` folder),
   and the theme baselines hold his site's CSS: both stay out too (sitting 9).
+- **Four from the 2025 folders** (sitting 10):
+  - jsx-loader's `1.js:179` on is a pasted error report with another person's machine path.
+    It stays out of any public copy.
+  - `simpleFileServer.js:7` holds his home path, and the server stops on a missing path when
+    there is no `404.html`.
+  - demoz's `/run` takes any file name it is sent (`runScript.js:5-45`), so a name with `../`
+    leaves the demos folder. Fix it before demoz is revived or shown running.
+  - The January 2025 pastes carry the old machine's project path, as the 2024 ones do.
 - **The AI lens, before any of it is public:**
   - local-models: the hard-coded home paths (`scripts/next_edit.js:15`,
     `scripts/fim_quality.js:14`), the ledger's transcript paths, and the mined eval tasks
@@ -540,8 +637,10 @@ Single-file, runnable today:
 - `demos/expandable-table-rows.html`.
 - template-dsl's `four.html` and `benchmark.html`.
 
-`demoz` (2025-08) is an early in-page runner, with client or Node execution and console capture. It
-is the seed for replacing the Stackblitz iframes.
+`demoz` is an in-page runner, with client or Node execution and console capture, published to npm
+and built on wowter. He wrote it for "Runnable demos for the blog's articles" (sitting 10), so it
+is the seed for replacing the Stackblitz iframes. Its `/run` endpoint has a gap to fix first
+(cleanup, above).
 
 ## Settled from the backup (2026-11-30)
 
@@ -572,9 +671,9 @@ of the `app` unit.
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
 **About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
-surveys, and so do the 2022, 2023 and 2024 entries (sittings 7 to 9). The other 26 timeline and
-archive entries (20 from 2025, 6 from 2026) still carry one template sentence per `origin`,
-until their year's sitting. For
+surveys, and so do the 2022 to 2025 entries (sittings 7 to 10). The other 6 timeline and
+archive entries, from 2026, still carry one template sentence per `origin`, until their year's
+sitting. For
 chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
 assistant. It is told in general terms, never line by line. Both should be corrected as he walks
 through them.

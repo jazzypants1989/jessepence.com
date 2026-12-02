@@ -1547,7 +1547,9 @@ export const projects = [
     summary: 'Runtime type checks and guards (type(), isPlainObject, coercion with an opt-in ' +
       'unsafe path), JSDoc-typed. Part of the same 2024–25 framework pieces as match, and ' +
       'rebuilt with them. Its first chat belongs to the December 2024 theme-switcher thread, ' +
-      'told inside it (sitting 9); no code crosses into the January library.',
+      'told inside it (sitting 9); no code crosses into the January library. doc-sync, the idea ' +
+      'of 2025-01-15 for keeping tests, types and docs in step, is told inside it too (sitting ' +
+      '10).',
     tier: 'portfolio',
     lenses: ['devtools', 'backend-security'],
     privacy: 'public',
@@ -1582,14 +1584,20 @@ export const projects = [
     started: '2025-01',
     backupPath: 'projects/2025-01_cache',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Small cache implementation.',
-    tier: 'timeline',
+    authorship: 'Three ChatGPT chats of 2025-01-02 and 01-03. He pasted a 760-line parser module ' +
+      'and an LRU cache with failing tests from his own machine, and asked whether the ' +
+      'implementation or the tests were wrong. The assistant\'s rewrites were in a Canvas the ' +
+      'export omits. No part is attributable line by line.',
+    summary: 'The token and node cache of the January 2025 parser: an LRU cache under a ' +
+      'CacheManager, beside a Lexer and a TextStreamParser, with a node:test suite that never ' +
+      'ran against the saved code. Its Build and ParserError share lines with a fragment pasted ' +
+      'into the 2025-12-23 streaming-parser chat. Named on the streaming parser\'s card (sitting ' +
+      '10).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
-    lineage: ['parser', 'make-a/parser'],
+    demo: 'none',
+    lineage: ['streaming-parser'],
     questions: [],
   },
   {
@@ -1598,31 +1606,39 @@ export const projects = [
     started: '2025-01',
     backupPath: 'projects/2025-01_doc-sync',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Document synchronization experiment.',
+    authorship: 'His idea and brief, sent to ChatGPT and to Claude two minutes apart on the ' +
+      'evening of 2025-01-15 (01-16 UTC). Both scripts are the assistants\'.',
+    summary: 'An idea for keeping chosen tests, their types and the docs in step: tests marked ' +
+      'for documentation are copied into a d.ts\'s JSDoc and into markdown. Neither answer ' +
+      'works: one finds no tests in his own sample, and the other stops on an undefined name. ' +
+      'Named on type-check\'s card, as the same evening\'s JSDoc work (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['type-check'],
     questions: [],
   },
   {
     id: 'js-reactivity-benchmark',
     name: 'js-reactivity-benchmark',
-    started: '2025-01',
+    started: '2025-12',
     backupPath: 'projects/2025-01_js-reactivity-benchmark',
     liveRepo: '~/repos/js-reactivity-benchmark',
     origin: 'fork',
-    authorship: 'Fork of someone else\'s repository; the upstream code is not the owner\'s.',
-    summary: 'Benchmark of JS reactivity libraries.',
+    authorship: 'A clone of the upstream js-reactivity-benchmark: none of its 120 commits is ' +
+      'his. Five uncommitted files date from his clone of 2025-12-07: an adapter for Reflect, ' +
+      'three edits and a lockfile.',
+    summary: 'The reactivity benchmark he cloned on 2025-12-07 at 22:33, 38 minutes before ' +
+      'statedom\'s first commit, to measure Reflect (statedom\'s first name) against other ' +
+      'signal libraries. The folder\'s 2025-01 date is the upstream\'s last commit. Named on ' +
+      'statedom\'s card (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
-    lineage: ['reactive', 'statedom'],
-    questions: ['Is this a fork of an upstream benchmark, and did the owner add anything?'],
+    demo: 'none',
+    lineage: ['statedom'],
+    questions: [],
   },
   {
     id: 'test-framework',
@@ -1649,10 +1665,13 @@ export const projects = [
     name: 'local_simplefileserver-js',
     started: '2025-03',
     backupPath: 'snippets/2025/2025-03-28_local_simplefileserver-js',
-    origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Small static file server in one JS file.',
+    origin: 'mixed',
+    authorship: 'Not recorded: a local file with no chat and no repository. Its core follows a ' +
+      'common no-framework Node server pattern (agent\'s reading, not checked against a source); ' +
+      'the directory listing and the zip download are additions.',
+    summary: 'A one-file static file server with a directory index and a "download as zip" link. ' +
+      'Its file time is 2025-03-27, the one local file dated to the quiet months of 2025. It ' +
+      'stops on a missing path when there is no 404 page.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1666,12 +1685,14 @@ export const projects = [
     started: '2025-04',
     backupPath: 'projects/2025-04_sqlite',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
-    summary: 'Throwaway repository titled test.',
+    authorship: 'His repository and his one commit ("HI", 2025-04-05). The file in it is a ' +
+      'sample database (chinook.db, by its name), not his work.',
+    summary: 'A private GitHub repository described as "test", holding one sample SQLite ' +
+      'database. Agent\'s reading: a first look at SQLite in Node, which the ORM brief of that ' +
+      'summer ends on.',
     tier: 'archive',
     lenses: [],
-    privacy: 'public',
+    privacy: 'private',
     demo: 'none',
     lineage: [],
     questions: [],
@@ -1683,13 +1704,17 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2025-05_webview-app',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Webview desktop app experiment.',
+    authorship: 'His questions and direction (no Electron or Tauri, no dependencies, "closer to ' +
+      'the metal", Mac or Linux). All the code and the research guide are the assistants\'. He ' +
+      'pasted no code in either chat.',
+    summary: 'A native desktop app from plain JavaScript: first asked on 2025-05-29 and picked ' +
+      'up again on the evening of 2025-08-14, in ChatGPT and then Claude. What came back is a ' +
+      'single-file app that opens a browser window on a local server, and a guide to webviews ' +
+      'through FFI. Part of the summer\'s no-build questions (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1699,13 +1724,16 @@ export const projects = [
     started: '2025-06',
     backupPath: 'snippets/2025/2025-06-06_chatgpt_html-partials-dsd',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Buildless HTML partials with Declarative Shadow DOM and a small Node server.',
+    authorship: 'His brief ("I love JSX, but I hate build steps."), sent three times with ' +
+      'additions. The code is the assistant\'s.',
+    summary: 'Buildless HTML partials: an x-partial element that fetches a fragment into ' +
+      'Declarative Shadow DOM, a client router and a small server (June 2025). It needs Express ' +
+      'and its layout is wrong as saved, so it does not run. Part of the summer\'s no-build ' +
+      'questions (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1715,13 +1743,16 @@ export const projects = [
     started: '2025-06',
     backupPath: 'snippets/2025/2025-06-06_chatgpt_tree-shaking-no-bundler',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Dependency-free tree-shaking through server-trimmed modules.',
+    authorship: 'His design, in four messages: let the server send only the trimmed text, build ' +
+      'the dependency graph first, no dependencies, "No Regex either, please." The code is the ' +
+      'assistant\'s.',
+    summary: 'Tree-shaking without a bundler: an import and export scanner, a dependency graph ' +
+      'and a cycle check, which run, and a server route whose trimming function was never ' +
+      'written (June 2025). Part of the summer\'s no-build questions (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1732,14 +1763,17 @@ export const projects = [
     ended: '2025-08',
     backupPath: 'projects/2025-07_orm',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Dependency-free type-safe query builder on node:sqlite (chat, 2025-08-27); ' +
-      'recovery/ORM/1.js was empty.',
+    authorship: 'A real task at a job, by his word (sitting 10). His brief of 2025-07-15 asks ' +
+      'for a type-safe ORM on the Node standard library alone, typed in JSDoc. The six files of ' +
+      '2025-08-27 are the assistant\'s.',
+    summary: 'A dependency-free query builder on node:sqlite: a schema dump tool, a builder, a ' +
+      'printer and a runner (chat, 2025-07-15 and 08-27). It stops before the types, and the ' +
+      'example does not run as saved (an await outside an async function). recovery/ORM/1.js was ' +
+      'empty.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1749,9 +1783,10 @@ export const projects = [
     started: '2025-08',
     backupPath: 'snippets/2025/2025-08-27_chatgpt_webrtc-video-chat',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Dependency-free signaling server and page for WebRTC video chat.',
+    authorship: 'His two questions and his rule ("a simple Node server with no dependencies"). ' +
+      'The code is the assistant\'s.',
+    summary: 'A dependency-free signalling server over server-sent events, and a page for WebRTC ' +
+      'video chat (2025-08-26). The server answers today; the call itself was not tried.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1765,15 +1800,18 @@ export const projects = [
     started: '2025-08',
     backupPath: 'snippets/2025/2025-08-28_recovered_loose-files',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Hand-recovered loose files from the drive crash.',
+    authorship: 'Six files copied by hand out of chats that are gone, on 2025-08-14 and 08-28. ' +
+      'Who wrote each is not recorded. One is a re-save of the first 2023 async-series demo.',
+    summary: 'Loose files from the hand recovery. call-stack-demo.html and progressBar.html are ' +
+      'finished pages and live-demo candidates; the rest are a dynamic-import eval trick, a JSON ' +
+      'notes store, an event-object stringifier and a 2023 async demo. Named on the ' +
+      'drive-and-recovery line (sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'none',
+    demo: 'single-file',
     lineage: [],
-    questions: ['Which recovered files matter, and does the crash story link here?'],
+    questions: [],
   },
   {
     id: 'demoz',
@@ -1782,13 +1820,18 @@ export const projects = [
     backupPath: 'projects/2025-08_demoz',
     liveRepo: '~/repos/node/demoz',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Collection of small demos.',
+    authorship: 'His package, published to npm as demoz 1.0.1 and built on his own wowter. The ' +
+      'copy here was installed back from npm on 2025-08-20 (agent\'s reading of the lockfile in ' +
+      '~/repos/node). No chat survives, so nothing more is recorded.',
+    summary: 'A one-page demo runner: it shows a demo\'s code and runs it in the browser or, ' +
+      'through a /run endpoint on wowter, in Node, with the console copied into the page. ' +
+      'Written, in his words, "During the async article series. So, 2024ish?", for runnable ' +
+      'demos in the blog\'s articles (sitting 10). Its 2025-08 date is the day it came back from ' +
+      'npm. Its three demos are placeholders.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
+    demo: 'needs-server',
     lineage: [],
     questions: [],
   },
@@ -1798,13 +1841,15 @@ export const projects = [
     started: '2025-08',
     backupPath: 'projects/2025-08_jsx-loader',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Node loader for JSX without a build step.',
+    authorship: 'Six files copied out of a deleted chat on 2025-08-20 and 08-22, from his 2024 ' +
+      'React experiments by his word (sitting 10). One reads as an assistant\'s answer pasted ' +
+      'unchanged and the others as reworked (agent\'s reading).',
+    summary: 'Six tries at a Node loader hook for JSX and TSX, on esbuild and React\'s ' +
+      'experimental react-server-dom-esm loader. None runs as recovered.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1815,14 +1860,21 @@ export const projects = [
     ended: '2025-09',
     backupPath: 'projects/2025-08_reactive',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Reactivity core between myxa and statedom.',
+    authorship: 'Two of its chats survive. He set the brief (compare alien-signals and ' +
+      'Reactively, then "the single `reactive` interface", no dependencies, no compilation) and ' +
+      'pasted test results back. The engines read as assistant output that he saved, renamed and ' +
+      'ran against one test file. The page he pasted on 2025-09-15 carries the 2024 myxa ' +
+      'vocabulary.',
+    summary: 'September 2025: two signal engines behind one reactive() call (signal, computed, ' +
+      'effect, async and stores), then reactive.html, a template that renders on the server and ' +
+      'hydrates in the browser with handlers loaded when needed. Four of the five numbered files ' +
+      'pass test.js\'s 17 tests, and the first passes its own copy. The try before Reflect: ' +
+      'statedom\'s first commit carries none of its code.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['statedom', 'make-a/state'],
+    lineage: ['statedom'],
     questions: [],
   },
   {
@@ -1831,14 +1883,18 @@ export const projects = [
     started: '2025-08',
     backupPath: 'projects/2025-08_template-dsl',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Template DSL experiment.',
-    tier: 'timeline',
+    authorship: 'No chat survives. The first file reads as an assistant\'s draft and the later ' +
+      'ones as his rework: his no-semicolon style, his joke names, and the first file\'s ' +
+      'off-by-one fixed (agent\'s reading).',
+    summary: 'A Handlebars-style string template engine ({{#if}}, {{#each}}, expressions) in ' +
+      'Node, then a browser port with data-action hydration, and a benchmark of two ways to fill ' +
+      'placeholders (August 2025). one.js is the first file he copied out after the loss. Part ' +
+      'of the summer\'s no-build questions (sitting 10).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['make-a/view'],
+    lineage: [],
     questions: [],
   },
   {
@@ -1847,14 +1903,19 @@ export const projects = [
     started: '2025-08',
     backupPath: 'projects/2025-08_wiz',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Kernel experiment that fed make-a.',
+    authorship: 'No chat survives. Five files copied out on 2025-08-14 and 08-19, which read as ' +
+      'an assistant\'s answer (agent\'s reading).',
+    summary: 'A resumability experiment: buttons marked with data-action and data-module, and ' +
+      'one click listener that imports the handler\'s module when it is needed. Named, in his ' +
+      'words, for "The internal Google framework that inspired Misko to write Qwik" (sitting ' +
+      '10). It needs Express, so it was read and not run. The m-action attribute of his December ' +
+      '2025 design is an echo, with no code carried. Part of the summer\'s no-build questions ' +
+      '(sitting 10).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
-    lineage: ['make-a/kernel'],
+    demo: 'none',
+    lineage: [],
     questions: [],
   },
   {
@@ -1863,8 +1924,8 @@ export const projects = [
     started: '2025-09',
     backupPath: 'projects/2025-09_meagan-site',
     origin: 'original',
-    authorship: 'Original work by the owner; committed under the owner\'s GitHub account, not ' +
-      'audited line by line.',
+    authorship: 'His repository, two commits on 2025-09-15. Private by his decision ' +
+      '(2026-11-30), and not opened.',
     summary: 'Checklist site for someone else, kept private.',
     tier: 'archive',
     lenses: [],
@@ -1929,7 +1990,7 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'Buildless JavaScript framework, grown from myxa, wiz and the 2024 experiments. ' +
+    summary: 'Buildless JavaScript framework, grown from myxa and the 2024–25 experiments. ' +
       'Devtools tells its parser: zero regex, grammars compiled to JavaScript, and LSP servers ' +
       'to come, with optimization as the bundler\'s equivalent (sitting 4). AI tells all of ' +
       'its agent side: agent, harness, eval, devloop and sandbox (sitting 5); devloop and ' +
@@ -1949,13 +2010,16 @@ export const projects = [
     started: '2025-11',
     backupPath: 'snippets/2025/2025-11-07_chatgpt_webdriver-bidi-no-deps',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Dependency-free WebDriver BiDi demo driving headless Chrome.',
+    authorship: 'His two requests on the evening of 2025-11-06: a sourced article on the history ' +
+      'of web testing, then an example "with no external dependencies whatsoever". The article ' +
+      'and the code are the assistant\'s.',
+    summary: 'A WebDriver BiDi demo that starts headless Chrome and asks it for a page title, ' +
+      'with an article on web testing from the 1990s to BiDi. It imports the ws package despite ' +
+      'the brief, and was not run. An echo, at most, of make-a\'s runner, which uses CDP.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'needs-server',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -1964,10 +2028,12 @@ export const projects = [
     name: 'claude_readable-bookmarklet',
     started: '2025-12',
     backupPath: 'snippets/2025/2025-12-18_claude_readable-bookmarklet',
-    origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'Dark-theme Readable bookmarklet toggling an injected stylesheet.',
+    origin: 'mixed',
+    authorship: 'A bookmarklet he pasted, already edited by him, and asked to have improved. He ' +
+      'tuned the type size himself and corrected the assistant when it overwrote his change ("I ' +
+      'explicitly changed the 1.5-2.5 because it looked better").',
+    summary: 'A "make Readable" bookmarklet that toggles a dark, large-type reading stylesheet ' +
+      'on any page (2025-12-18, ten minutes).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -2026,10 +2092,11 @@ export const projects = [
     authorship: 'Built with agents (Claude Code and other harnesses, 2025–26) to Jesse\'s ' +
       'architecture and the decisions recorded in the repo; the design and the process are ' +
       'his, little of the code is hand-typed.',
-    summary: 'A draft protocol for publishing signed, self-hosted feeds, where your identity ' +
-      'is a key and a hub (even a static file server) stores your posts but never speaks for ' +
-      'you; with a zero-dependency Node reference implementation. Redesigned from the ' +
-      '2025-12 chat spec; 233 commits, 2026-07 to 09, all with Claude trailers.',
+    summary: 'A draft protocol for publishing signed, self-hosted feeds, where your identity is ' +
+      'a key and a hub (even a static file server) stores your posts but never speaks for you; ' +
+      'with a zero-dependency Node reference implementation. Redesigned from the 2025-12 chat ' +
+      'spec; 233 commits, 2026-07 to 09, all with Claude trailers. Reflection, the journaling ' +
+      'app it was first drawn for, is told inside it (sitting 10).',
     tier: 'portfolio',
     lenses: ['backend-security', 'fullstack'],
     privacy: 'public',
@@ -2044,15 +2111,19 @@ export const projects = [
     backupPath: 'projects/2025-12_reflection',
     liveRepo: '~/repos/reflection',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Plan for an AI journaling app (2025-12), to be built on Reflect, statedom\'s ' +
-      'first name.',
-    tier: 'timeline',
+    authorship: 'Three plan documents with file times of 2025-12-09, written for "Future Agents" ' +
+      'and reading as an assistant\'s (agent\'s reading). They follow his chat of 2025-12-07 on ' +
+      'feeds and self-hosting, where he steered an assistant\'s proposal ("this is really close ' +
+      'to my vision").',
+    summary: 'Plan for an AI journaling app with shared feeds (2025-12), with Reflect, ' +
+      'statedom\'s first name, as its UI framework. Never built: the repo\'s one commit, of ' +
+      '2026-11-06, adds the documents. open-feed\'s distribution model calls the app "an ' +
+      'ordinary Open Feed publisher". Named on open-feed\'s card (sitting 10).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: ['statedom'],
+    lineage: ['statedom', 'open-feed'],
     questions: [],
   },
   {
@@ -2067,7 +2138,8 @@ export const projects = [
       'his, little of the code is hand-typed.',
     summary: 'Zero-dependency, no-build reactive UI framework for the browser: signals, html ' +
       'templates, keyed lists, async status, routing. Reflect (2025-12-07), dom-signals ' +
-      '(2025-12-15), statedom since 2026-11-06; GitHub description "What a terrible name."',
+      '(2025-12-15), statedom since 2026-11-06; GitHub description "What a terrible name." The ' +
+      'benchmark he cloned 38 minutes before its first commit is told inside it (sitting 10).',
     tier: 'portfolio',
     lenses: ['frontend', 'devtools'],
     privacy: 'public',
@@ -2085,8 +2157,9 @@ export const projects = [
       'Match byte for byte; another shares two functions with the 2024-12-31 web-components-ssr ' +
       'parser. The 2025-12-23 rebuild is assistant-written.',
     summary: 'Regex-free streaming parser framework (Match, Stream, Lexer, Rule, Parser), the ' +
-      'direct ancestor of @make-a/parser\'s classic layer: make-a\'s parser began the next ' +
-      'day, 2025-12-24.',
+      'direct ancestor of @make-a/parser\'s classic layer: make-a\'s parser began the next day, ' +
+      '2025-12-24. The January 2025 cache, the same parser\'s token store in an earlier state, ' +
+      'is told inside it (sitting 10).',
     tier: 'portfolio',
     lenses: ['devtools'],
     privacy: 'public',
