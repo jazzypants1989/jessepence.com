@@ -292,7 +292,7 @@ the little things". How cards are drawn is the `app` unit's.
   vscode-theme (for his mild deutan colour-blindness), node-streams and deno-real-store.
 - **Inside other cards** (archived, named on the card, lineage pointing to it):
   - the blog's card: into-the-future (its demo repo), the async-JS chat plan, and
-    jessedit-prototype (the comments' prototype, after its scrub);
+    jessedit-prototype (the comments' prototype; its repo is private);
   - the React router's card: navigation-api-view-transitions (its first draft) and the two copies
     of Maxi Ferreira's View Transitions demo;
   - jessquery's card: droxy. rsc-from-scratch's card: tiny-rsc. fetch-upload-progress's line:
@@ -513,7 +513,7 @@ Settled on sitting 14 (`decisions.md`):
 - The launch waits on make-a being on npm, and then both sites install it by version.
 - Eight more write-ups are a step each: electric-larrys, the framework by year, promise-stream,
   websocket, crypto and cookies, the comment fix, make-a's security side and pairwork.
-- The Atlas check is off the road. The strings still come out of the repos.
+- The Atlas check is off the road, and the five repos it was about are private (after the sitting).
 - demoz gets a repo of its own.
 - The comment fixes go live only in jessedit.tech's rebuild.
 - Everything the wedding repo needs is in one document, `recovery/docs/prompts/wedding.md`.
@@ -561,31 +561,18 @@ Settled by the agent on the page, and not overruled:
 ## Cleanup before a piece is shown
 
 - **This repo's own docs, before it is pushed** (*agent's reading*, 2026-12-02; not asked yet).
-  jessepence.com is public, and `main` is 16 commits ahead of GitHub. Those commits hold the
-  catalog and these docs, which give the path and line of strings still public in other repos, and
-  name repos that stay out or stay private. The scrub should land before the push, and the docs
-  should be read once for what should not be public. homelab builds the site from GitHub, so the
-  push cannot be skipped.
-- **The exposed 2022 and 2023 strings** (sittings 7 and 8). His Atlas check came off the road on
-  sitting 14: "the atlas stuff hasn't been active for years." One session he clears:
-  - removes the Atlas string from terpene-api-demo's `server.js:6`;
-  - removes react-portfolio's phone number (`src/components/contact/Contact.jsx:45`) and its CV;
-  - rewrites them out of terpene-api-demo's, crud-example's and react-portfolio's histories,
-    and force-pushes.
+  jessepence.com is public, and the commits with the catalog and these docs are not on GitHub yet.
+  They name repos that stay out or stay private, so they should be read once for what should not
+  be public. homelab builds the site from GitHub, so the push cannot be skipped.
+- **The exposed 2022 and 2023 strings** (sittings 7 and 8): settled on 2026-12-02. He made the five
+  repos private (terpene-api-demo, crud-example, react-portfolio, nextjs-test and
+  jessedit-prototype), in place of the scrub. The sites do not link their code. If one is ever made
+  public again, it is scrubbed first. Never open jessedit-prototype's `.env` or `prisma/dev.db`.
 
-  The same session also takes the two 2023 repos (sitting 8):
-  - nextjs-test: the commented-out login with his email and a plaintext password
-    (`src/app/login/page.tsx:10-12`), and the shop's owners and town in its metadata
-    (`src/app/layout.tsx:8-13`). The password is not used anywhere any more (his
-    answer after sitting 14);
-  - jessedit-prototype: its tracked `.env` and `prisma/dev.db`, never opened here;
-  - and rewrites both histories.
+  The course's `config/.env` in quotebook and todo-mvc-auth-local and jessbook's Firebase web keys
+  stay as they are. Never open the `.env` files.
 
-  The backup keeps the originals. The course's `config/.env` in quotebook and todo-mvc-auth-local
-  and jessbook's Firebase web keys stay as they are. Never open the `.env` files.
-
-  jessepence.com's own phone number, gmail and CV stay public: the new site shows them (sitting
-  8). He chose that knowing react-portfolio's scrub then removes a number his site still shows.
+  jessepence.com's own phone number, gmail and CV stay public: the new site shows them (sitting 8).
 
 - **statedom's entry throws on import.** `src/match.js:9` imports `isReactiveGetter` from
   `./state.js`, but it lives in `./guards.js`, so `import "statedom"` fails (found on sitting 4,

@@ -83,8 +83,8 @@ export const projects = [
     origin: 'tutorial',
     authorship: 'A follow-along, likely the Star Wars quotes CRUD tutorial by its database ' +
       'names; the commits and their messages are his.',
-    summary: 'His first Express and MongoDB CRUD app: "I am learning so much!" Its history holds ' +
-      'an Atlas password, to be rewritten out (sitting 7).',
+    summary: 'His first Express and MongoDB CRUD app: "I am learning so much!" Its repo is ' +
+      'private since 2026-12-02.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -199,8 +199,8 @@ export const projects = [
     backupPath: 'projects/2022-08_react-portfolio',
     origin: 'tutorial',
     authorship: 'Built from a portfolio template video; the personal content is his.',
-    summary: 'His first React portfolio site, replaced by jessepence.com. Its phone number and ' +
-      'CV are to be scrubbed from it and its history (sitting 7).',
+    summary: 'His first React portfolio site, replaced by jessepence.com. Its repo is ' +
+      'private since 2026-12-02.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -652,7 +652,7 @@ export const projects = [
     authorship: 'His own, on create-next-app: a cut-down copy of the store\'s login and admin ' +
       'pages.',
     summary: 'Pushed as a Next.js bug report (2023-02-28 to 03-24); the bug is not recorded. Its ' +
-      'commented login and shop details are scrubbed first (sitting 8).',
+      'repo is private since 2026-12-02.',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -1077,7 +1077,7 @@ export const projects = [
       'calls. He met the idea in Ryan Carniato\'s streams, from early 2023 (sitting 8).',
     summary: 'SolidStart and Prisma prototype of the blog\'s threaded comments, built 2023-04-01 ' +
       'to 03 (by its migrations) and pushed 2023-11-06; CommentItem moved into the blog on ' +
-      '2023-04-04. Its tracked .env and dev.db are scrubbed first (sitting 8). Inside the ' +
+      '2023-04-04. Its repo is private since 2026-12-02. Inside the ' +
       'blog\'s card (sitting 8).',
     tier: 'archive',
     lenses: [],

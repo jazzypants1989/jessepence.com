@@ -1202,3 +1202,13 @@ crypto and cookies, the live demos, and open-feed's gaps.
 It was the other half of the Atlas card, and his note on the sitting covered Atlas only.
 
 > No.
+
+### Are the five repos with exposed strings scrubbed, or made private? (in chat after the sitting)
+
+He raised it himself:
+
+> Are those five repos even going to be public? None of those projects are very impressive.
+
+The agent proposed making all five private and skipping the scrub, with deleting them as the other
+way. He ran the command that made them private. That overturns the scrub he chose on sittings 7
+and 8.
