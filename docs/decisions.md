@@ -886,3 +886,159 @@ order or another; something else; can't say.
 He chose **All three, in that order or another**, and wrote:
 
 > The importance of backing up your stuff lol
+
+## Sitting 11: the 2026 timeline (2026-12-01, `sitting-1796171944253-ac55`)
+
+The decided rows on that page were the agent's archaeology. They covered:
+- naked-node's summary reversed: the wedding site came first, and naked-node is one afternoon
+  (2026-01-28) trying its patterns as a framework;
+- example moved from 2026-08 to 2026-09, as a second copy of the first four plans of the
+  2026-09-11 bake-off;
+- css-highlight-editor's lineage moved to make-a's `code` module, told as an echo;
+- css-reactive and css-layer-imports told as an assistant's work to a brief of a sentence or two,
+  css-layer-imports' demo set to none, and demos told as one page of unrecorded origin;
+- no new entries for the folders the catalog does not know (experiment, make-a-backups,
+  wedding-backup, recovery);
+- two cleanup notes.
+
+He overruled none. They are in `catalog/projects.js` and `CATALOG.md`, not here.
+
+### What does the timeline say about February to early June 2026?
+
+As asked: no commit in any of the 16 repos from January 29 to June 10, six prompts in Claude
+Code from February to May, and eight chats with text; the files give no reason for the quiet.
+The timeline is public. Options: time away from code, and what it was; time away from code,
+nothing named; the work only; work that is somewhere else; no line; something else, or can't
+say.
+
+He chose **Time away from code, and what it was**, and wrote:
+
+> Private Life emergency and getting married
+
+### When did "rarely happy with the result" change?
+
+As asked: on 2026-11-30 he said "I was rarely happy with the result that I got from the LLMs
+until this year and that the vast majority was me tweaking things until it made me happy." When
+in 2026 did that change? Options: by January 2026; in June and July, on coming back; in
+September, with the bake-off and verification; at another point in the year; no one moment; it
+was how he worked, more than which model; can't say.
+
+He chose no option, and wrote:
+
+> Last November, Opus 4.5
+
+(That is November 2025, before the year asked about. *Agent's reading:* it is the month Claude
+Code's prompt history begins, 2025-11-04, and make-a's scaffold is committed, 2025-11-07.)
+
+### Where do the six entries and the essay draft go?
+
+The board proposed two lines of their own (css-highlight-editor and the Child Actors draft),
+naked-node inside the wedding site's card, example inside pairwork's, and css-reactive,
+css-layer-imports and demos archived. Options: as proposed; as I moved them on the board; one
+line for January's pages; another way.
+
+He moved the Child Actors draft to the archive, and chose **As I moved them on the board**.
+
+### Was "Child Actors and the Theater of Emergence" published, and what happens to it now?
+
+As asked: draft 3 is 2,763 words, from one chat on 2026-02-04, and neither title phrase is in
+jesseddit's files or history.
+
+> No, it stayed a draft
+
+> Leave it off the timeline
+
+### What became of naked-node's idea?
+
+As asked: its notes call make-a the "parent framework", and no file in make-a or the wedding
+site names it. Options: it went into make-a; it stayed in the wedding site's own code; dropped;
+still planned; something else; can't say.
+
+He chose **Something else**, and wrote nothing more.
+
+### Which five models or tools made the five plans of September 11?
+
+> Deepseek Flash 4.1, Gemini Flash 3.8, Qwen Flash 3.8, GPT Terra 5.6, and GLM-flash-5-3 I
+> think
+
+### What is the 2026 section's opening sentence about?
+
+As asked: January has 34 commits in two repos, and June 11 to November 30 has 6,925 in 16.
+Options: how he works with agents; the range of what was built; make-a; coming back; something
+else; can't say.
+
+He chose **make-a**: the sentence is about the framework, with the rest told as in its orbit.
+
+(He left "What was the Responsive Table Patterns page for?" empty.)
+
+## Sitting 12: revive (2026-12-01, `sitting-1796181638855-c3a6`)
+
+The page put 18 cleanup and rebuild pieces on a board of four lanes (before January 1, in
+January, after January, not shown), with the agent's size guesses in days. Three decided rows:
+his own sessions are not on the board; a piece is published only once its listed gaps are
+fixed; the 2024–25 pieces are not put before January 1.
+
+### When is each piece ready?
+
+As asked: the proposal put ten cards before January 1, six in January and two after (the rest
+of the framework rebuild, the RSC drafts). Options: as proposed; everything before January 1;
+as I moved them on the board; another way, or can't say.
+
+He chose **Everything before January 1**, and wrote:
+
+> We'll get it all done, don't worry. :)
+
+That overrules the decided row that kept the 2024–25 pieces after January 1.
+
+### How does the rest of December go?
+
+As asked: split the 30 days from December 2 across the site, revive, his own sessions, make-a
+itself, and away or other. He set no split, and wrote:
+
+> I'm not a fan of time estimates like this. You always think things will take longer than they
+> will. We'll do it all, and we'll do it all thoroughly.
+
+### What does the framework rebuild become?
+
+As asked, with his sitting 9 idea: "Maybe we have a rebuilt version for each year where you see
+which parts were supposed to go where and the progression of my vision/ambition?" Options: one
+rebuild, its write-up told by year; a runnable version per year, in one repo; a small demo per
+year on the timeline; one rebuild now, per-year versions after January; something else, or not
+yet.
+
+He chose **A runnable version per year, in one repo**: tagged stages, 2023 (myxa as npm has it),
+2024 (wowter, rpc, validator, promise-stream and the websocket wired), 2025 (with Match,
+type-check and test-framework), each of which runs.
+
+### Who builds the revive work?
+
+Options: his own Claude Code sessions, with sub-agents; Pairwork milestones; a mix; undecided.
+
+He chose **A mix**, and wrote:
+
+> Starting with just CC because PW has some rough edges.
+
+### Three facts
+
+When the search starts, and whether January 1 is the day the site goes live:
+
+> Jan 2nd, and yes.
+
+Which portfolio has to be up first: **All five at once**.
+
+Which year demoz's line sits in: **2024, as I remember it**.
+
+### His own sessions (written on the "yours" row)
+
+The row said jessquery v4, the wedding anonymizing, the statedom import fix and finishing
+homelab stay off the board, in his own sessions. He wrote:
+
+> Just give me a markdown document for each with a prompt summarizing what you need.
+
+### Which date does demoz's line carry? (asked in chat after the sitting)
+
+As asked: on sitting 12 he placed it in 2024 "as I remember it", but npm shows demoz 1.0.0 and
+1.0.1 published on 2023-09-20, the month of the async series' demos, which the page had not
+shown. Options: 2023-09, by npm; 2024, as he remembers; both, noted.
+
+He chose **2023-09, by npm**.

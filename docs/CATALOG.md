@@ -33,7 +33,8 @@ reading*. Anything not marked as Jesse's decision is a proposal.
   AI assistance as far as I could because I knew where this field was heading... If you look at how
   the code progresses between conversations, you can see that I was rarely happy with the result
   that I got from the LLMs until this year and that the vast majority was me tweaking things until
-  it made me happy."
+  it made me happy." He dates the change to "Last November, Opus 4.5", that is November 2025
+  (sitting 11).
 - **Authorship is told in general terms**, not line by line. In his words: "this is going to be an
   exercise in futility. I have an awful memory. We don't need to be that specific. We can explain
   that stuff through generalities." The evidence for those generalities is already in the backup:
@@ -131,7 +132,7 @@ ideas came back anyway:
 | web-components-ssr: a component parser on a `TransformStream` (2024-12-31) | A second fragment in the 2025-12-23 streaming-parser chat (`recovered/original-parser-fragment.js`): the same `summarizeResources` and nested `processTemplate`, plus a `TemplateBoundaryFinder` that is also in make-a's archived `parser/prototypes/001.js:42`. *Agent's reading:* the same parser, further along. |
 | Match / type-check (Dec 2024 – Jan 2025) | The same habit (JSDoc-typed guards in plain JS) in statedom's `guards.js`. No shared names or API. |
 | test-framework over `node:test`, BrowserTestController | The same goal in make-a's `runner` (Chrome over CDP) and `@make-a/test` (runs `node --test`, reads TAP). No shared names or API. |
-| ai-plan: code in `~/repos/example` (2026-08-27, by the backup), then five plans and three syntheses in make-a's `docs/research/agents/ai-plan` (2026-09-11 to 09-13, by file times) | maestro (first commit 2026-09-13), renamed pairwork on 2026-11-07; make-a's agent modules, which pairwork is to move onto |
+| ai-plan: five plans by five models on 2026-09-11 and three syntheses on 09-12, in make-a's `docs/research/agents/ai-plan` (by file times). `~/repos/example` holds a second copy of the first four plans (sitting 11) | maestro (first commit 2026-09-13), renamed pairwork on 2026-11-07; make-a's agent modules, which pairwork is to move onto |
 
 *Agent's reading:* this is the strongest single story for the devtools and backend portfolios. In
 about a month in 2024 he built ideas by hand, lost them in the crash, rebuilt from scratch with
@@ -219,7 +220,10 @@ lens sittings redo the "Lead with" column on that basis.
   **wowter, rpc and validator join it** (his choice, sitting 9), so the rebuild gains a router,
   typed calls and schemas, each written from its 2024 version. He added an idea, as a question:
   "Maybe we have a rebuilt version for each year where you see which parts were supposed to go
-  where and the progression of my vision/ambition?" It is open, and the revive unit asks it.
+  where and the progression of my vision/ambition?" On sitting 12 he chose **a runnable version
+  per year, in one repo**: tagged stages, 2023 (myxa as npm has it), 2024 (wowter, rpc,
+  validator, promise-stream and the websocket wired), 2025 (with Match, type-check and
+  test-framework), each of which runs.
   concurrently is named on the rebuild's card (his choice, sitting 9); it is not rebuilt.
 - **Backend/security: settled on sitting 6.** He kept the proposed order and struck nothing:
   homelab, make-a, wedding, open-feed, jessedit.tech's comment fix, websocket, crypto and
@@ -401,9 +405,10 @@ which he took as proposed. How cards are drawn is the `app` unit's.
     renders on the server and hydrates. The try before Reflect: none of the names special to
     it is anywhere in statedom's history.
   - demoz: a one-page demo runner on wowter, written for "Runnable demos for the blog's
-    articles", "During the async article series. So, 2024ish?" (his answers). The backup dates
-    that series' demos to September 2023, so its year is asked again in the revive unit, where
-    it is a candidate.
+    articles", "During the async article series. So, 2024ish?" (his answers). npm's registry
+    has demoz 1.0.0 and 1.0.1 published on 2023-09-20 (`npm view demoz time`, checked
+    2026-12-01), the month of the async series' demos, so its line moves to 2023-09 (his choice
+    in chat, after sitting 12).
 - **Inside other cards** (archived, named on the card, lineage pointing to it):
   - the streaming parser's card: cache, as the same parser's token store in January 2025.
   - type-check's card: doc-sync, the same evening's idea for keeping tests, types and docs in
@@ -429,6 +434,75 @@ which he took as proposed. How cards are drawn is the `app` unit's.
   was never there. Where one survives, the pattern is a short brief of his with firm rules (no
   dependencies, no build, no regex) and an assistant's code. reactive, template-dsl and the
   bookmarklet show the most steering and reworking.
+
+## The 2026 timeline (settled on sitting 11)
+
+His answers are in `decisions.md`, under "Sitting 11". The placing is the agent's proposal with
+one card moved by him. How cards are drawn is the `app` unit's.
+
+- **The section opens on make-a** (his choice): the framework, with the rest of the year told as
+  in its orbit.
+- **The year, counted** (all branches, merges left out, January 1 to November 30; leetcode and
+  study left out, wedding-backup counted once as wedding): 16 repos hold 6,959 commits, 6,720 of
+  them signed by a model. 34 are in January, in make-a (the parser, to January 13) and the
+  wedding site (first commit January 26). None is dated from January 29 to June 10, 133 days.
+  Claude Code's prompt history agrees: 3,081 prompts in January, six from February to May, 536
+  in June.
+- **February to early June**, in his words: "Private Life emergency and getting married". What
+  the files hold from those months: the Child Actors draft, four chats about framework and
+  agent design, the highlight editor, one about WebRTC and a SQL fix.
+- **The turn he described on 2026-11-30** ("rarely happy with the result ... until this year")
+  came, in his words, "Last November, Opus 4.5": November 2025, when make-a began. So it belongs
+  to the 2025 section's restart, and 2026 is the first full year after it.
+- **From June.** The first commit back is electric-larrys on June 11. make-a resumes on the
+  parser on July 7, local-models begins on July 16 and open-feed on the 23rd, homelab on August
+  26. The bake-off of 2026-09-11 gave five plans by five models, in his words "Deepseek Flash
+  4.1, Gemini Flash 3.8, Qwen Flash 3.8, GPT Terra 5.6, and GLM-flash-5-3 I think"; maestro's
+  first commit is the 13th and chronicle's the 16th. maestro became pairwork on 2026-11-07.
+- **How the work was done** (*agent's reading* of the trailers): June's commits are signed Opus
+  4.8 and Fable 5, Opus 5 arrives in July, Opus 5.5 and Fable 5.1 in September, Fable 5.2 in
+  November. His brief of 2026-09-11 asks for a way of working "still keeping me involved in the
+  coding process from beginning to end so that I always feel a sense of ownership over the
+  codebase" (make-a, `docs/research/agents/ai-plan/INITIAL-PROMPT.md:7`).
+- **On the timeline, one line:** css-highlight-editor (May), a text editor painted with the CSS
+  Custom Highlight API, from his research question and eight messages of steering. make-a's
+  `code` module paints tokens the same way from 2026-11-30, with no text shared: an echo.
+- **Inside other cards** (archived, lineage pointing to the card):
+  - the wedding site's card: naked-node, one afternoon (2026-01-28) trying the wedding site's
+    patterns as a framework. The wedding site came first, so the catalog's old "the base for
+    the wedding site" was backwards. What became of the idea, he answered "Something else".
+  - pairwork's card: example, a second copy of the bake-off's first four plans, beside two
+    one-line files of August 27. No code went from the plans into maestro (*agent's reading*).
+- **Archive:** css-reactive and the Responsive Table Patterns page (both can still be live
+  demos), css-layer-imports (one answer, no demo), and the Child Actors draft, which stayed a
+  draft and is left off the timeline (his answers; he moved its card there).
+- **No new entries** for experiment (pairwork's trial output), make-a-backups, wedding-backup
+  and recovery.
+
+## The revive plan (settled on sitting 12)
+
+His answers are in `decisions.md`, under "Sitting 12".
+
+- **Everything before January 1.** Every piece on the cleanup list below is finished, its gaps
+  fixed, and published with the site. In his words: "We'll get it all done, don't worry. :)"
+- **The site goes live on January 1 and the search starts on January 2**, with all five
+  portfolios at once.
+- **No time estimates.** He set no split of December, and wrote: "I'm not a fan of time
+  estimates like this. You always think things will take longer than they will. We'll do it all,
+  and we'll do it all thoroughly." Later pages carry no size guesses.
+- **The work starts in Claude Code**, "because PW has some rough edges"; a mix with Pairwork
+  later.
+- **The framework rebuild is one repo with a runnable version per year** (devtools lens,
+  above).
+- **His own sessions** (jessquery v4, the wedding anonymizing, the statedom import fix,
+  finishing homelab) each get a prompt document, at `~/repos/recovery/docs/prompts/`.
+
+The 18 pieces the page sorted, all now before January 1: the exposed strings; jessedit.tech's
+comment fix; make-a cleaned and public; pairwork, chronicle and local-models made showable;
+statedom and the router public; homelab's fresh public repo; electric-larrys pushed; open-feed's
+two hub gaps; the wedding write-up; di and nobuild-ts pushed; invoicing with its demo; the live
+demos; the two Astro upgrades; promise-stream; websocket; crypto and cookies; the rest of the
+framework rebuild; the RSC drafts.
 
 ## Cleanup before a piece is shown
 
@@ -490,6 +564,11 @@ which he took as proposed. How cards are drawn is the `app` unit's.
   - demoz's `/run` takes any file name it is sent (`runScript.js:5-45`), so a name with `../`
     leaves the demos folder. Fix it before demoz is revived or shown running.
   - The January 2025 pastes carry the old machine's project path, as the 2024 ones do.
+- **Two from the 2026 folders** (sitting 11):
+  - naked-node: old home paths in `CLAUDE.md`, `HANDOFF.md` and the phase 1 document, and a
+    local settings file (`.claude/settings.local.json`). It is not a git repository.
+  - example: an env example file, a providers file and a harness settings file stay out of any
+    public copy.
 - **The AI lens, before any of it is public:**
   - local-models: the hard-coded home paths (`scripts/next_edit.js:15`,
     `scripts/fim_quality.js:14`), the ledger's transcript paths, and the mined eval tasks
@@ -662,18 +741,16 @@ Jesse asked for archaeology over recall ("your guess is going to be as good as m
 
 ## Waiting on Jesse
 
-1. **A rebuilt version for each year?** His idea on sitting 9, put as a question. The revive
-   unit asks it, against the time left before January.
+Nothing. demoz's year, the last item, was settled in chat after sitting 12 (2023-09, by npm).
 
 Q11 of the first list (whether the portfolio becomes a make-a driving app) is the first question
 of the `app` unit.
 
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 
-**About the data.** The 27 portfolio entries have their `authorship` and `summary` written from the
-surveys, and so do the 2022 to 2025 entries (sittings 7 to 10). The other 6 timeline and
-archive entries, from 2026, still carry one template sentence per `origin`, until their year's
-sitting. For
+**About the data.** Every entry has its `authorship` and `summary` written from the surveys and
+walked through with him: the portfolio entries on the lenses, the rest year by year (sittings 7
+to 11). For
 chat-era work, `origin: 'mixed'` means the work went back and forth between Jesse and an
 assistant. It is told in general terms, never line by line. Both should be corrected as he walks
 through them.

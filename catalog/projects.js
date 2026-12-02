@@ -1816,7 +1816,7 @@ export const projects = [
   {
     id: 'demoz',
     name: 'demoz',
-    started: '2025-08',
+    started: '2023-09',
     backupPath: 'projects/2025-08_demoz',
     liveRepo: '~/repos/node/demoz',
     origin: 'mixed',
@@ -1826,8 +1826,9 @@ export const projects = [
     summary: 'A one-page demo runner: it shows a demo\'s code and runs it in the browser or, ' +
       'through a /run endpoint on wowter, in Node, with the console copied into the page. ' +
       'Written, in his words, "During the async article series. So, 2024ish?", for runnable ' +
-      'demos in the blog\'s articles (sitting 10). Its 2025-08 date is the day it came back from ' +
-      'npm. Its three demos are placeholders.',
+      'demos in the blog\'s articles (sitting 10). npm has 1.0.0 and 1.0.1 published on ' +
+      '2023-09-20, and its line sits there (his choice, after sitting 12). The backup\'s ' +
+      '2025-08 is the day it came back from npm. Its three demos are placeholders.',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
@@ -2173,13 +2174,16 @@ export const projects = [
     started: '2026-01',
     backupPath: 'snippets/2026/2026-01-23_claude_css-layer-imports',
     origin: 'assistant-answer',
-    authorship: 'Code produced by a chat assistant from the owner\'s prompt; the owner\'s ' +
-      'paste is the baseline.',
-    summary: 'CSS @layer plus @import entry file without a build step.',
+    authorship: 'An assistant\'s answer to his one question of 2026-01-22 ("what\'s the best way ' +
+      'to organize and import your CSS files without a framework or a build step?"). The entry ' +
+      'file is copied from its code block.',
+    summary: 'One answer about organising CSS with no build step: a nine-line entry file of ' +
+      '@layer and @import that loads six stylesheets, none of which is in the backup. The ' +
+      'arrangement is in none of his repos today (sitting 11).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
-    demo: 'single-file',
+    demo: 'none',
     lineage: [],
     questions: [],
   },
@@ -2188,11 +2192,14 @@ export const projects = [
     name: 'css-reactive',
     started: '2026-01',
     backupPath: 'projects/2026-01_css-reactive',
-    origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'CSS-driven reactivity demo.',
-    tier: 'timeline',
+    origin: 'assistant-answer',
+    authorship: 'An assistant\'s page to his two prompts of 2026-01-30, 75 seconds apart: ' +
+      'examples of "reactive" CSS without JavaScript, then a single-file demo of "the most ' +
+      'exciting possible combination". No revision was asked for.',
+    summary: 'One page of 1,109 lines with no script: a theme switch, tabs, selectable cards, ' +
+      'form states, scroll-driven animations and container queries, all in CSS and HTML. ' +
+      'Archived; it can still be a live demo on jessedit.tech (sitting 11).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
@@ -2205,10 +2212,13 @@ export const projects = [
     started: '2026-01',
     backupPath: 'projects/2026-01_demos',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Collection of small demos.',
-    tier: 'timeline',
+    authorship: 'The backup records no origin: no chat about it is in the exports, and ' +
+      '~/repos/demos is gone. Its length and comments read as an assistant\'s (agent\'s ' +
+      'reading).',
+    summary: 'One page, not a collection: "Responsive Table Patterns" (file time 2026-01-29), ' +
+      'six ways to fit a table on a small screen, with a subgrid deep dive and a decision guide, ' +
+      'and one small script. Archived; it can still be a live demo (sitting 11).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
@@ -2222,9 +2232,14 @@ export const projects = [
     backupPath: 'projects/2026-01_naked-node',
     liveRepo: '~/repos/naked-node',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Node with no dependencies, the base for the wedding site.',
+    authorship: 'Built in one Claude Code afternoon to his rules (zero dependencies, no build, ' +
+      'no regex: "This isn\'t negotiable. Don\'t ask why."). The four spec documents and the ' +
+      'code read as an agent\'s; CLAUDE.md speaks of him in the third person.',
+    summary: 'One afternoon\'s try (2026-01-28) at turning the wedding site\'s patterns into a ' +
+      'zero-dependency framework with no regex: four spec documents, a sql tagged template, an ' +
+      'env reader and 46 passing tests, stopped at a handoff note with the type check failing. ' +
+      'The wedding site came first. Told inside the wedding site\'s card; what became of the ' +
+      'idea he answered "Something else" (sitting 11).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
@@ -2245,7 +2260,9 @@ export const projects = [
       'his, little of the code is hand-typed.',
     summary: 'Production RSVP site with zero npm dependencies and no regex, on node:sqlite and ' +
       'node:http: Resend email and Twilio texts over native https, a media pipeline, hourly ' +
-      'VACUUM INTO snapshots, Docker deploys. 272 commits, 219 with trailers.',
+      'VACUUM INTO snapshots, Docker deploys. 272 commits, 219 with trailers. naked-node, the ' +
+      'afternoon of 2026-01-28 its patterns were tried as a framework, is told inside it ' +
+      '(sitting 11).',
     tier: 'portfolio',
     lenses: ['fullstack', 'backend-security'],
     privacy: 'scrubbed',
@@ -2259,15 +2276,19 @@ export const projects = [
     started: '2026-02',
     backupPath: 'writing/2026-02-04_child-actors-blog-post',
     origin: 'mixed',
-    authorship: 'Blog post draft developed with Claude from a Reddit discussion; the owner\'s ' +
-      'share is not recorded.',
-    summary: 'Draft post, Child Actors and the Theater of Emergence.',
-    tier: 'timeline',
+    authorship: 'His argument and his metaphors, from a long Reddit comment of his: he proposed ' +
+      'the contrast with Hewitt\'s Actor model and the child-actors joke, chose the title and ' +
+      'answered two rounds of questions. An assistant wrote the three drafts.',
+    summary: 'Draft 3 of "Child Actors and the Theater of Emergence" (2026-02-04, 2,763 words): ' +
+      'the viral social network for AI agents read as theatre, not emergence, measured against ' +
+      'the Actor model. It stayed a draft, and is left off the timeline (his answers, sitting ' +
+      '11).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'none',
     lineage: [],
-    questions: ['Was the child actors post ever published, and where?'],
+    questions: [],
   },
   {
     id: 'css-highlight-editor',
@@ -2275,14 +2296,18 @@ export const projects = [
     started: '2026-05',
     backupPath: 'projects/2026-05_css-highlight-editor',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'Editor using the CSS Custom Highlight API.',
+    authorship: 'His research question and his steering over eight messages in 39 minutes on ' +
+      '2026-05-05 (a bug report, two rounds on the themes, search); an assistant\'s code.',
+    summary: 'A text editor painted with the CSS Custom Highlight API over a textarea: three ' +
+      'hand-written lexers with no regex (HTML hands style and script to the CSS and JS ones), ' +
+      'four themes, bracket matching and search, in one 1,483-line page. make-a\'s code module ' +
+      'paints tokens with the same API almost seven months later, with no text shared: an echo ' +
+      '(sitting 11).',
     tier: 'timeline',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: ['make-a/highlight'],
+    lineage: ['make-a/code'],
     questions: [],
   },
   {
@@ -2312,15 +2337,17 @@ export const projects = [
   {
     id: 'example',
     name: 'example',
-    started: '2026-08',
+    started: '2026-09',
     backupPath: 'projects/2026-08_example',
     origin: 'mixed',
-    authorship: 'Owner\'s pastes plus assistant output in chat-era history; the split is not ' +
-      'recorded in the backup.',
-    summary: 'AI-plan prototype of pairwork: the ai-plan folders of code (2026-08-27, by the ' +
-      'backup), before the five plans and syntheses in make-a/docs/research/agents/ai-plan ' +
-      '(2026-09-11 to 09-13, by file times).',
-    tier: 'timeline',
+    authorship: 'Copies of four plans that four models wrote to his brief of 2026-09-11; he ' +
+      'names the five models of the bake-off as "Deepseek Flash 4.1, Gemini Flash 3.8, Qwen ' +
+      'Flash 3.8, GPT Terra 5.6, and GLM-flash-5-3 I think" (sitting 11).',
+    summary: 'A second copy of the first four plans of the 2026-09-11 bake-off that made ' +
+      'maestro, file for file the same as make-a\'s ai-plan-1 to 4, beside two one-line files of ' +
+      '2026-08-27. No code went from the plans into maestro (agent\'s reading). Told inside ' +
+      'pairwork\'s card (sitting 11).',
+    tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'none',
@@ -2383,7 +2410,8 @@ export const projects = [
       'and verification, so that a human stays involved and can trust an agent\'s output ' +
       '(sitting 5). Parallel worktrees, mechanical and adversarial verification, a claims ' +
       'ratchet, a $0 mock run before any paid run, held to the owner\'s budget, sittings, a web ' +
-      'UI.',
+      'UI. Begun from a bake-off of five models\' plans on 2026-09-11; example, a second copy of ' +
+      'four of them, is told inside it (sitting 11).',
     tier: 'portfolio',
     lenses: ['ai', 'devtools'],
     privacy: 'public',
