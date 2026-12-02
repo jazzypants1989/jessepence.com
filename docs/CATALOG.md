@@ -393,8 +393,8 @@ which he took as proposed. How cards are drawn is the `app` unit's.
     49 of them on August 28. Only 16 match a chat that still exists. In his words on
     2025-12-22: "The stuff I could recover was unfortunately all from old conversations with
     LLMs and much of it is out of context."
-- **Two new lines, each without a catalog entry of its own** (the `app` unit decides whether
-  they become entries):
+- **Two lines that became entries** (his choice, sitting 13: `drive-and-recovery` and
+  `no-build-questions` in `catalog/projects.js`, each with `backupPath: ''`):
   - *The drive and the recovery.* The loose recovered files are named on it.
   - *The summer's no-build questions* (*agent's reading* of the thread): html-partials-dsd ("I
     love JSX, but I hate build steps."), tree-shaking-no-bundler, webview-app, template-dsl and
@@ -501,8 +501,49 @@ The 18 pieces the page sorted, all now before January 1: the exposed strings; je
 comment fix; make-a cleaned and public; pairwork, chronicle and local-models made showable;
 statedom and the router public; homelab's fresh public repo; electric-larrys pushed; open-feed's
 two hub gaps; the wedding write-up; di and nobuild-ts pushed; invoicing with its demo; the live
-demos; the two Astro upgrades; promise-stream; websocket; crypto and cookies; the rest of the
+demos; astro-docs-template's Astro upgrade (the blog's was dropped on sitting 13, since
+the blog is rebuilt on make-a); promise-stream; websocket; crypto and cookies; the rest of the
 framework rebuild; the RSC drafts.
+
+## The app (settled on sitting 13)
+
+His answers are in `decisions.md`, under "Sitting 13". Building starts after this, in its own
+Claude Code sessions, cleared for jessepence.com.
+
+- **The portfolio is a driving app of make-a's milestone 2**, beside the documentation site and
+  the study app. What it finds is filed in make-a's `docs/v1/FINDINGS.md` and `FRICTION.md` and
+  fixed in make-a, not worked around in the site. In his words: "We'll fix whatever you need
+  ASAP". Writing in make-a still needs his clearance for the session.
+- **It gets make-a by `file:` paths**, as study does, and make-a is published "around
+  Christmas" (his words). *Agent's reading:* until then homelab's build on vps1 has to fetch
+  make-a beside the site, and make-a is private, so the build needs a key or make-a public
+  first. Writing in homelab needs his clearance.
+- **Modules, as proposed:** app, markdown, code, the page for agents and MCP, graph-viz (the
+  lineage graph and `drawTimeline`), sandbox, and the contact form as an action in place of
+  EmailJS (*agent's idea*, which he took), all on January 1. agent (a model answering questions
+  about the work) comes after January. passkey is not on the portfolio. app brings in state,
+  kernel, view, router and transport itself.
+- **jessedit.tech is rebuilt on make-a before January 1**: blog, comments, demos and the
+  timeline. The blog's Astro upgrade is dropped. *Agent's reading:* comments need sign-in and a
+  database, which make-a's road puts in milestone 3 (`make-a/docs/ROADMAP.md:104-108`), so the
+  rebuild either pulls that work forward or keeps the comments on something smaller until
+  then. That is the first question of the rebuild's session. The comment fix and its OAuth
+  `state` still apply to the Astro site while it is live.
+- **The archive tier is not shown** on either site. Archive entries stay in the catalog and the
+  backup, and appear only where a card names them.
+- **The two timeline lines became entries** (2025 section, above).
+- **The revive pieces get one prompt document per group** (cleanups, write-ups, rebuilds, or
+  as the groups fall), in `~/repos/recovery/docs/prompts/`, as his own four did.
+
+Settled by the agent on the page, and not overruled:
+
+- Both sites draw the lenses, the timeline and the cards from `catalog/projects.js`. No page
+  keeps its own copy of an entry.
+- A small file beside the catalog lists each lens's entries in the settled order, with the line
+  each lens tells (make-a's parser on devtools, its agent side on AI, and so on), and a check
+  that every id in it exists.
+- jessepence.com becomes a Node service on vps1, like the blog, in place of static files.
+- The build runs in Claude Code sessions; Pairwork comes in later.
 
 ## Cleanup before a piece is shown
 
@@ -701,8 +742,9 @@ framework rebuild; the RSC drafts.
   He does not want to start the blog over, but "I could probably present a lot of that material in
   a better way now". Restoring and reworking these is a revive candidate.
 - **astro-docs-template:** three Claude commits (2026-09-23, Astro 7 and Tailwind 4) sit unmerged
-  on `origin/branch/gallant-turing-kxl2k6`. He wants that upgrade finished, and the blog upgraded
-  from Astro 3.5 the same way, both in their own sessions (`decisions.md`, sitting 3).
+  on `origin/branch/gallant-turing-kxl2k6`. He wants that upgrade finished in its own session
+  (`decisions.md`, sitting 3). The blog's own upgrade from Astro 3.5 was dropped on sitting 13:
+  jessedit.tech is rebuilt on make-a before January 1 instead.
 
 ## Live demos for jessedit.tech
 
@@ -743,8 +785,8 @@ Jesse asked for archaeology over recall ("your guess is going to be as good as m
 
 Nothing. demoz's year, the last item, was settled in chat after sitting 12 (2023-09, by npm).
 
-Q11 of the first list (whether the portfolio becomes a make-a driving app) is the first question
-of the `app` unit.
+Q11 of the first list (whether the portfolio becomes a make-a driving app) was answered on
+sitting 13: it is one.
 
 The per-project questions are in each entry's `questions` field in `catalog/projects.js`.
 

@@ -5,7 +5,8 @@
  *   name: string,
  *   started: string,       // 'YYYY-MM' from the folder prefix
  *   ended?: string,        // 'YYYY-MM' from the README's Active range when it says so
- *   backupPath: string,    // relative to the backup root, e.g. 'projects/2023-10_jessquery'
+ *   backupPath: string,    // relative to the backup root, e.g. 'projects/2023-10_jessquery';
+ *                          // '' for an entry that is a line across folders (sitting 13)
  *   liveRepo?: string,     // '~/repos/<name>' when one exists
  *   stars?: number,
  *   origin: 'original' | 'tutorial' | 'fork' | 'assistant-answer' | 'mixed',
@@ -1620,6 +1621,46 @@ export const projects = [
     questions: [],
   },
   {
+    id: 'drive-and-recovery',
+    name: 'The drive and the recovery',
+    started: '2025-01',
+    ended: '2025-09',
+    backupPath: '',
+    origin: 'original',
+    authorship: 'His own recovery: GitHub kept what was pushed, npm kept his published ' +
+      'packages, and he copied 108 files out of old chats by hand, 2025-08-14 to 09-25.',
+    summary: 'The drive failed in January 2025 (his answer), after the last chat of the 16th. ' +
+      'February to July, in his words: "A lot of weeping and cursing". The recovery drew on ' +
+      'GitHub, npm and chats, and turned into the October restart. What the year left him ' +
+      'with: "The importance of backing up your stuff lol". Told openly (2026-11-30); a card ' +
+      'of its own since sitting 13.',
+    tier: 'timeline',
+    lenses: [],
+    privacy: 'public',
+    demo: 'none',
+    lineage: [],
+    questions: [],
+  },
+  {
+    id: 'no-build-questions',
+    name: 'The summer\'s no-build questions',
+    started: '2025-05',
+    ended: '2025-08',
+    backupPath: '',
+    origin: 'mixed',
+    authorship: 'His briefs, with firm rules ("I love JSX, but I hate build steps.", no ' +
+      'dependencies, "No Regex either, please."); the code is the assistants\'.',
+    summary: 'A thread of questions from May to August 2025 (agent\'s reading of the thread): ' +
+      'html-partials-dsd, tree-shaking-no-bundler, webview-app, template-dsl and wiz, each ' +
+      'named on this card. A card of its own since sitting 13.',
+    tier: 'timeline',
+    lenses: [],
+    privacy: 'public',
+    demo: 'none',
+    lineage: [],
+    questions: [],
+  },
+  {
     id: 'js-reactivity-benchmark',
     name: 'js-reactivity-benchmark',
     started: '2025-12',
@@ -1715,7 +1756,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['no-build-questions'],
     questions: [],
   },
   {
@@ -1734,7 +1775,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['no-build-questions'],
     questions: [],
   },
   {
@@ -1753,7 +1794,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['no-build-questions'],
     questions: [],
   },
   {
@@ -1805,12 +1846,12 @@ export const projects = [
     summary: 'Loose files from the hand recovery. call-stack-demo.html and progressBar.html are ' +
       'finished pages and live-demo candidates; the rest are a dynamic-import eval trick, a JSON ' +
       'notes store, an event-object stringifier and a 2023 async demo. Named on the ' +
-      'drive-and-recovery line (sitting 10).',
+      'drive-and-recovery card (sittings 10 and 13).',
     tier: 'archive',
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['drive-and-recovery'],
     questions: [],
   },
   {
@@ -1895,7 +1936,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'single-file',
-    lineage: [],
+    lineage: ['no-build-questions'],
     questions: [],
   },
   {
@@ -1916,7 +1957,7 @@ export const projects = [
     lenses: [],
     privacy: 'public',
     demo: 'none',
-    lineage: [],
+    lineage: ['no-build-questions'],
     questions: [],
   },
   {

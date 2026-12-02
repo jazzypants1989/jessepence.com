@@ -1042,3 +1042,73 @@ As asked: on sitting 12 he placed it in 2024 "as I remember it", but npm shows d
 shown. Options: 2023-09, by npm; 2024, as he remembers; both, noted.
 
 He chose **2023-09, by npm**.
+
+## Sitting 13: the app (2026-12-01, `sitting-1796182762112-4f09`)
+
+The page showed where each piece stands today, four decided rows (both sites drawn from the one
+catalog; a file beside the catalog for each lens's order and line; jessepence.com as a Node
+service on vps1; the build in its own Claude Code sessions), and seven questions. He overruled
+no row. The rows are recorded in `CATALOG.md`, not here.
+
+### Does the portfolio become one of make-a's driving apps? (Q11)
+
+As asked: in make-a's road, what a driving app finds is filed in FINDINGS.md and FRICTION.md and
+mended in make-a by a sweep. Options: a driving app of milestone 2; a driver, with a January
+exception (a gap that would hold back January 1 worked around in the site, fixed in make-a
+after); built on make-a, but not a driver; something else, or not yet. The agent's lean was the
+January exception.
+
+He chose **A driving app of milestone 2**, and wrote:
+
+> We'll fix whatever you need ASAP
+
+### How does the site get make-a, given that homelab builds it from GitHub?
+
+As asked: make-a is private on GitHub and not on npm. Options: publish make-a to npm as an
+alpha; a git dependency on public make-a, pinned to a commit; `file:` paths, as study chose,
+with homelab's build taught to fetch make-a beside the site; packed files; a copy of the modules
+inside the site's repo; something else.
+
+He chose **`file:` paths, as study chose**, and wrote:
+
+> Well publish around Christmas
+
+### Which make-a modules the site imports, and when
+
+As asked: a board of nine cards. On January 1: app, markdown, code, the page for agents and MCP,
+graph-viz, the contact form as an action in place of EmailJS (the agent's idea), sandbox. After
+January: agent (a model that answers questions about the work). Not on the portfolio: passkey.
+Options: as proposed; as I moved them on the board; another way.
+
+He chose **As proposed** and moved no card.
+
+### Where does jessedit.tech fit?
+
+Options: it stays Astro, upgraded as planned; Astro for January, make-a after; rebuilt on make-a
+before January 1 (the Astro upgrade chosen on sitting 3 dropped); one make-a app answering both
+domains; something else.
+
+He chose **Rebuilt on make-a before January 1**, without comment. That overturns the blog's
+Astro upgrade (sitting 3). astro-docs-template's upgrade stands.
+
+### Do the 70 archive entries appear anywhere public?
+
+Options: not shown; a short list under each year on the timeline; one archive page on
+jessedit.tech; something else, or can't say.
+
+He chose **Not shown**.
+
+### Do the two timeline lines without an entry become entries?
+
+As asked: "The drive and the recovery" and "The summer's no-build questions", from sitting 10.
+Options: both become entries; only the drive and the recovery; only the no-build questions;
+both stay lines; something else, or can't say.
+
+He chose **Both become entries**.
+
+### Do the 18 revive pieces get prompt documents, like his own four?
+
+Options: one prompt document per piece; one per group (such as the cleanups, the write-ups and
+the rebuilds); none; something else.
+
+He chose **One per group**.
